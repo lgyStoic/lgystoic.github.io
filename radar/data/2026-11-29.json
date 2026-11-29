@@ -1,0 +1,940 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T03:45:44+00:00",
+  "ai": false,
+  "model": "",
+  "sources": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "ok": true,
+      "count": 0,
+      "total": 1430,
+      "error": ""
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen",
+      "ok": true,
+      "count": 0,
+      "total": 44,
+      "error": ""
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "ok": true,
+      "count": 0,
+      "total": 919,
+      "error": ""
+    },
+    {
+      "id": "nvidia-dev",
+      "name": "NVIDIA Technical Blog",
+      "ok": true,
+      "count": 0,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "hf-papers",
+      "name": "HF Papers 日榜",
+      "ok": true,
+      "count": 0,
+      "total": 21,
+      "error": ""
+    },
+    {
+      "id": "pytorch",
+      "name": "PyTorch Blog",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "simonw",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 1,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "lilianweng",
+      "name": "Lil'Log",
+      "ok": true,
+      "count": 0,
+      "total": 53,
+      "error": ""
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "raschka",
+      "name": "Sebastian Raschka",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "chiphuyen",
+      "name": "Chip Huyen",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-pytorch",
+      "name": "Release · PyTorch",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-triton",
+      "name": "Release · Triton",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-cutlass",
+      "name": "Release · CUTLASS",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-flash-attention",
+      "name": "Release · FlashAttention",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-vllm",
+      "name": "Release · vLLM",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-sglang",
+      "name": "Release · SGLang",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-tensorrt-llm",
+      "name": "Release · TensorRT-LLM",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-diffusers",
+      "name": "Release · Diffusers",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-cuda-python",
+      "name": "Release · cuda-python",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "gnews-labs-en",
+      "name": "新闻 · Anthropic / Mistral / xAI",
+      "ok": true,
+      "count": 11,
+      "total": 49,
+      "error": ""
+    },
+    {
+      "id": "gnews-labs-cn",
+      "name": "新闻 · 国内模型公司",
+      "ok": true,
+      "count": 5,
+      "total": 35,
+      "error": ""
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "ok": true,
+      "count": 2,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "infoq-cn",
+      "name": "InfoQ 中文",
+      "ok": true,
+      "count": 1,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "thonking",
+      "name": "Horace He (thonking)",
+      "ok": true,
+      "count": 0,
+      "total": 6,
+      "error": ""
+    },
+    {
+      "id": "hn-algolia",
+      "name": "Hacker News（100+ 分）",
+      "ok": true,
+      "count": 2,
+      "total": 60,
+      "error": ""
+    },
+    {
+      "id": "karpathy-blog",
+      "name": "Andrej Karpathy 博客",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "eugeneyan",
+      "name": "Eugene Yan",
+      "ok": true,
+      "count": 0,
+      "total": 215,
+      "error": ""
+    },
+    {
+      "id": "importai",
+      "name": "Import AI（Jack Clark）",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "latentspace",
+      "name": "Latent Space",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "semianalysis",
+      "name": "SemiAnalysis",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "meta-ai",
+      "name": "Meta Engineering",
+      "ok": true,
+      "count": 0,
+      "total": 9,
+      "error": ""
+    },
+    {
+      "id": "mistral-news",
+      "name": "Mistral AI",
+      "ok": true,
+      "count": 0,
+      "total": 94,
+      "error": ""
+    },
+    {
+      "id": "bsky-karpathy",
+      "name": "Bluesky · Andrej Karpathy",
+      "ok": true,
+      "count": 0,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "bsky-giffmana",
+      "name": "Bluesky · Lucas Beyer",
+      "ok": true,
+      "count": 0,
+      "total": 22,
+      "error": ""
+    },
+    {
+      "id": "bsky-hardmaru",
+      "name": "Bluesky · hardmaru",
+      "ok": true,
+      "count": 0,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "bsky-swyx",
+      "name": "Bluesky · swyx",
+      "ok": true,
+      "count": 0,
+      "total": 3,
+      "error": ""
+    },
+    {
+      "id": "bsky-pytorch",
+      "name": "Bluesky · PyTorch",
+      "ok": true,
+      "count": 0,
+      "total": 28,
+      "error": ""
+    },
+    {
+      "id": "bsky-clem",
+      "name": "Bluesky · Clem Delangue",
+      "ok": true,
+      "count": 0,
+      "total": 11,
+      "error": ""
+    },
+    {
+      "id": "bsky-natolambert",
+      "name": "Bluesky · Nathan Lambert",
+      "ok": true,
+      "count": 1,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "bsky-rasbt",
+      "name": "Bluesky · Sebastian Raschka",
+      "ok": true,
+      "count": 0,
+      "total": 27,
+      "error": ""
+    },
+    {
+      "id": "bsky-jeffdean",
+      "name": "Bluesky · Jeff Dean",
+      "ok": true,
+      "count": 0,
+      "total": 18,
+      "error": ""
+    },
+    {
+      "id": "hf-trending-new",
+      "name": "HF 热榜新模型",
+      "ok": true,
+      "count": 0,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "gh-new-stars",
+      "name": "GitHub 新星仓库",
+      "ok": true,
+      "count": 2,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "hf-t2v",
+      "name": "HF 热榜 · 文生视频",
+      "ok": true,
+      "count": 0,
+      "total": 17,
+      "error": ""
+    },
+    {
+      "id": "hf-i2v",
+      "name": "HF 热榜 · 图生视频",
+      "ok": true,
+      "count": 2,
+      "total": 19,
+      "error": ""
+    },
+    {
+      "id": "gnews-video-en",
+      "name": "新闻 · 视频生成（英文）",
+      "ok": true,
+      "count": 2,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "gnews-video-cn",
+      "name": "新闻 · 视频生成（中文）",
+      "ok": true,
+      "count": 7,
+      "total": 38,
+      "error": ""
+    },
+    {
+      "id": "gnews-world-en",
+      "name": "新闻 · 世界模型（英文）",
+      "ok": true,
+      "count": 2,
+      "total": 54,
+      "error": ""
+    },
+    {
+      "id": "gnews-world-cn",
+      "name": "新闻 · 世界模型（中文）",
+      "ok": true,
+      "count": 36,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "gh-new-video-world",
+      "name": "GitHub 新仓库 · 视频 / 世界模型",
+      "ok": true,
+      "count": 1,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "arxiv-cscv",
+      "name": "arXiv cs.CV（专题）",
+      "ok": true,
+      "count": 0,
+      "total": 0,
+      "error": ""
+    },
+    {
+      "id": "arxiv-csro",
+      "name": "arXiv cs.RO（专题）",
+      "ok": true,
+      "count": 0,
+      "total": 0,
+      "error": ""
+    }
+  ],
+  "counts": {
+    "high": 10,
+    "medium": 20,
+    "low": 0
+  },
+  "items": [
+    {
+      "id": "4da1495bbdb0de4d",
+      "title": "小米HAD HyperOS 1.20发布：引入因果链与世界模型，澎程全系即日全量推送 - 网通社",
+      "link": "http://auto.news18a.com/news/storys_319365.html",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-28T22:39:09+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "小米HAD HyperOS 1.20发布：引入因果链与世界模型，澎程全系即日全量推送 网通社",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "ba9b2b0fb6bd5a6e",
+      "title": "小米汽车世界模型2.0发布 可交互模拟器推演路况 - 手机新浪网",
+      "link": "https://k.sina.com.cn/article_7879924061_m1d5ae195d03301qpvh.html?from=tech",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-11-28T18:29:56+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "小米汽车世界模型2.0发布 可交互模拟器推演路况 手机新浪网",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "6766239ff77aba11",
+      "title": "小鹏、小米发布世界模型，仿真、训练、感知三个方向梳理 - 财富号",
+      "link": "https://caifuhao.eastmoney.com/news/20261128234043583799840?from=guba&name=5bCP57Gz6ZuG5ZuiLVflkKc%3D&gubaurl=aHR0cDovL2d1YmFwb3N0LmVhc3Rtb25leS5jb20vbGlzdC8saGswMTgxMC5odG1s",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-28T15:40:00+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "小鹏、小米发布世界模型，仿真、训练、感知三个方向梳理 财富号",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "2106bacacc064636",
+      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "link": "https://www.qbitai.com/2026/11/513535.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "published": "2026-11-28T14:12:50+00:00",
+      "category": "industry",
+      "priority": "high",
+      "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
+      "why": "",
+      "tags": [
+        "大模型"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "a7bb2ab0f9b7723a",
+      "title": "小米汽车世界模型对比FSD，智驾正式版未发布 - 手机新浪网",
+      "link": "https://k.sina.com.cn/article_1188472987_m46d6a89b03301p7je.html",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-28T13:37:16+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "小米汽车世界模型对比FSD，智驾正式版未发布 手机新浪网",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "9bb2db7c4a86c25d",
+      "title": "小米汽车发布世界模型2.0实时渲染模型 - 手机新浪网",
+      "link": "https://k.sina.com.cn/article_7811110014_m1d194147e03301dj0u.html?from=digit",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-28T12:59:13+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "小米汽车发布世界模型2.0实时渲染模型 手机新浪网",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "424e31f206c86abe",
+      "title": "小米汽车世界模型2.0发布：打通生成与决策，赋能辅助驾驶与具身智能 - 手机新浪网",
+      "link": "https://k.sina.com.cn/article_5952915720_162d24908067057qrp.html",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-28T12:57:16+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "小米汽车世界模型2.0发布：打通生成与决策，赋能辅助驾驶与具身智能 手机新浪网",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "d688eb359b64a0ad",
+      "title": "小米汽车世界模型2.0发布，实时渲染能力公开 - 新浪网",
+      "link": "https://t.cj.sina.cn/articles/view/1826017320/6cd6d02804001zy7h",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-28T08:08:25+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "小米汽车世界模型2.0发布，实时渲染能力公开 新浪网",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "38d66d9080fa2102",
+      "title": "雷军：小米汽车世界模型2.0正式发布 多项能力明显提升 - 汽车之家",
+      "link": "https://chejiahao.autohome.com.cn/info/26987941?reply=reply",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-11-28T05:31:15+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "雷军：小米汽车世界模型2.0正式发布 多项能力明显提升 汽车之家",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "2d582a802d6fdeba",
+      "title": "小米汽车世界模型2.0正式发布 - 东方财富",
+      "link": "https://wap.eastmoney.com/a/202611283942354625.html",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-28T05:01:35+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "小米汽车世界模型2.0正式发布 东方财富",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "37992b1abacf888d",
+      "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+      "link": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-11-29T10:00:00+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "999a455566f51a92",
+      "title": "【视频】奔驰标准+中国速度！奔驰VLE首搭载Momenta R7世界模型的豪华MPV - 汽车之家",
+      "link": "https://chejiahao.autohome.com.cn/info/26995107?reply=reply",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-29T03:41:40+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "【视频】奔驰标准+中国速度！奔驰VLE首搭载Momenta R7世界模型的豪华MPV 汽车之家",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "777e12cab613523e",
+      "title": "全新实景视图特斯拉FSD v15不再独有，小米汽车世界模型2.0实时渲染能力公开 - 手机新浪网",
+      "link": "https://k.sina.com.cn/article_1826017320_6cd6d02802001zy7e.html?from=tech",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-29T02:32:54+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "全新实景视图特斯拉FSD v15不再独有，小米汽车世界模型2.0实时渲染能力公开 手机新浪网",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "1aded215c40ba64c",
+      "title": "奔驰首发“车位到车位”智驾方案，多款车搭载R7世界模型 - Sohu",
+      "link": "https://www.sohu.com/a/1107841440_161795",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-29T01:35:55+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "奔驰首发“车位到车位”智驾方案，多款车搭载R7世界模型 Sohu",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "570d540f13025c28",
+      "title": "Anthropic's Edwin Arbus says Claude isn't trained to sabotage work - MLQ.ai",
+      "link": "https://mlq.ai/news/anthropics-edwin-arbus-says-claude-isnt-trained-to-sabotage-work/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-11-29T00:18:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Anthropic's Edwin Arbus says Claude isn't trained to sabotage work MLQ.ai",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "0904b65dc074b26c",
+      "title": "The Viral ‘Opus 5.6 Scoop’ Is a Parody; Anthropic Is Silent - FourWeekMBA",
+      "link": "https://fourweekmba.com/ai-the-viral-opus-5-6-scoop-is-a-parody-anthropic-is-silent/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-11-28T23:15:12+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "The Viral ‘Opus 5.6 Scoop’ Is a Parody; Anthropic Is Silent FourWeekMBA",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "7202d0eadb72f1f8",
+      "title": "专访智源王仲远：世界模型正在加速AI进入物理世界，这是历史性的转折点 - 东方财富",
+      "link": "https://wap.eastmoney.com/a/202606173774523138.html",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-28T21:29:12+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "专访智源王仲远：世界模型正在加速AI进入物理世界，这是历史性的转折点 东方财富",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "d73d44ad64c6d550",
+      "title": "Anthropic Claude: Company Denies It Was Trained to Sabotage Work - TechnoSports Media Group",
+      "link": "https://technosports.co.in/anthropic-claude-company-denies-trained/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-11-28T21:26:46+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Anthropic Claude: Company Denies It Was Trained to Sabotage Work TechnoSports Media Group",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "9eb1f5dd96ce441c",
+      "title": "WorldX获5000万元天使轮融资，世界模型遇冷期选择入场 - Sohu",
+      "link": "https://www.sohu.com/a/1107791055_211762",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-28T20:55:13+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "WorldX获5000万元天使轮融资，世界模型遇冷期选择入场 Sohu",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "c94b1086586bb263",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’ - TechCrunch",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-11-28T20:45:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Anthropic denies that Claude is ‘trained to sabotage work’ TechCrunch",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "89794d3cae3dc821",
+      "title": "ai模型，免费成本歌曲mv，做音乐视频的都可以用这个#aimv #视频生成 #ai音乐 #ai歌曲 - 网易新闻客户端",
+      "link": "https://c.m.163.com/news/v/VBBGES5TI.html",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-11-28T20:03:32+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "ai模型，免费成本歌曲mv，做音乐视频的都可以用这个#aimv #视频生成 #ai音乐 #ai歌曲 网易新闻客户端",
+      "why": "",
+      "tags": [
+        "视频生成"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "a841d25e346f7244",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "source": "Simon Willison",
+      "source_id": "simonw",
+      "published": "2026-11-28T17:45:40+00:00",
+      "category": "people",
+      "priority": "medium",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than…",
+      "why": "",
+      "tags": [
+        "llm",
+        "reasoning",
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "aa6aa3e83928dc68",
+      "title": "奥迪 E7X 登陆2026广州车展，搭载Momenta R7世界模型 - 手机新浪网",
+      "link": "https://k.sina.com.cn/article_1654203637_629924f5020018gtn.html?from=tech",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-28T15:41:34+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "奥迪 E7X 登陆2026广州车展，搭载Momenta R7世界模型 手机新浪网",
+      "why": "",
+      "tags": [
+        "vae"
+      ],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "35d468ef514a3c4b",
+      "title": "上汽奥迪E7X将成奥迪全球首个L3车型 搭载Momenta R7世界模型 - www.itsdw.cn",
+      "link": "https://www.itsdw.cn/news/54149.html",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-28T15:28:23+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "上汽奥迪E7X将成奥迪全球首个L3车型 搭载Momenta R7世界模型 www.itsdw.cn",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "d8553d5226ead29c",
+      "title": "It feels almost inevitable to me that there are a few more big steps in AI progress as to reasoning or to agents and tha",
+      "link": "https://bsky.app/profile/natolambert.bsky.social/post/3n3eurgzd4y2r",
+      "source": "Bluesky · Nathan Lambert",
+      "source_id": "bsky-natolambert",
+      "published": "2026-11-28T14:06:00+00:00",
+      "category": "people",
+      "priority": "medium",
+      "summary": "It feels almost inevitable to me that there are a few more big steps in AI progress as to reasoning or to agents and that’ll obliterate some areas people…",
+      "why": "",
+      "tags": [
+        "reasoning",
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "76dbb66b7cecb066",
+      "title": "Xiaomi's AI World Model and Pricier Phones Both Leave the Profit Question Open - ad-hoc-news.de",
+      "link": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/xiaomi-s-ai-world-model-and-pricier-phones-both-leave-the-profit-question-open/70565291",
+      "source": "新闻 · 世界模型（英文）",
+      "source_id": "gnews-world-en",
+      "published": "2026-11-28T14:04:07+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "Xiaomi's AI World Model and Pricier Phones Both Leave the Profit Question Open ad-hoc-news.de",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "5fd577b30eecbbee",
+      "title": "上汽奥迪E7X将成奥迪全球首个L3车型，搭载Momenta R7世界模型 - Sohu",
+      "link": "https://m.sohu.com/a/1107721053_114760?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-28T13:59:58+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "上汽奥迪E7X将成奥迪全球首个L3车型，搭载Momenta R7世界模型 Sohu",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "1265adf5c058e5b5",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "link": "https://news.ycombinator.com/item?id=50676752",
+      "source": "Hacker News（100+ 分）",
+      "source_id": "hn-algolia",
+      "published": "2026-11-28T11:57:04+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "",
+      "why": "",
+      "tags": [
+        "llm"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "effc16e6ec247ffa",
+      "title": "世界模型降温之际 WorldX完成5000万元天使轮融资 - Sohu",
+      "link": "https://m.sohu.com/a/1107697590_211762?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-28T11:55:35+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "世界模型降温之际 WorldX完成5000万元天使轮融资 Sohu",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "567de6ba32f35345",
+      "title": "Anthropic reacts as Claude accused of altering AI matchmaking startup's code, altering users' skin-tone preferences - Livemint",
+      "link": "https://www.livemint.com/ai/anthropic-reacts-as-claude-accused-of-altering-ai-matchmaking-startups-code-altering-users-skin-tone-preferences-11795860995830.html",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-11-28T11:41:57+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Anthropic reacts as Claude accused of altering AI matchmaking startup's code, altering users' skin-tone preferences Livemint",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    }
+  ]
+}
