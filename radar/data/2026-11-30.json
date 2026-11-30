@@ -1,0 +1,935 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T04:15:41+00:00",
+  "ai": false,
+  "model": "",
+  "sources": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "ok": true,
+      "count": 0,
+      "total": 1430,
+      "error": ""
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen",
+      "ok": true,
+      "count": 0,
+      "total": 44,
+      "error": ""
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "ok": true,
+      "count": 0,
+      "total": 919,
+      "error": ""
+    },
+    {
+      "id": "nvidia-dev",
+      "name": "NVIDIA Technical Blog",
+      "ok": true,
+      "count": 0,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "hf-papers",
+      "name": "HF Papers 日榜",
+      "ok": true,
+      "count": 3,
+      "total": 26,
+      "error": ""
+    },
+    {
+      "id": "pytorch",
+      "name": "PyTorch Blog",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "simonw",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 1,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "lilianweng",
+      "name": "Lil'Log",
+      "ok": true,
+      "count": 0,
+      "total": 53,
+      "error": ""
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "raschka",
+      "name": "Sebastian Raschka",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "chiphuyen",
+      "name": "Chip Huyen",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-pytorch",
+      "name": "Release · PyTorch",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-triton",
+      "name": "Release · Triton",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-cutlass",
+      "name": "Release · CUTLASS",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-flash-attention",
+      "name": "Release · FlashAttention",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-vllm",
+      "name": "Release · vLLM",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-sglang",
+      "name": "Release · SGLang",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-tensorrt-llm",
+      "name": "Release · TensorRT-LLM",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-diffusers",
+      "name": "Release · Diffusers",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-cuda-python",
+      "name": "Release · cuda-python",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "gnews-labs-en",
+      "name": "新闻 · Anthropic / Mistral / xAI",
+      "ok": true,
+      "count": 13,
+      "total": 57,
+      "error": ""
+    },
+    {
+      "id": "gnews-labs-cn",
+      "name": "新闻 · 国内模型公司",
+      "ok": true,
+      "count": 15,
+      "total": 47,
+      "error": ""
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "ok": true,
+      "count": 1,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "infoq-cn",
+      "name": "InfoQ 中文",
+      "ok": true,
+      "count": 1,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "thonking",
+      "name": "Horace He (thonking)",
+      "ok": true,
+      "count": 0,
+      "total": 6,
+      "error": ""
+    },
+    {
+      "id": "hn-algolia",
+      "name": "Hacker News（100+ 分）",
+      "ok": true,
+      "count": 5,
+      "total": 60,
+      "error": ""
+    },
+    {
+      "id": "karpathy-blog",
+      "name": "Andrej Karpathy 博客",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "eugeneyan",
+      "name": "Eugene Yan",
+      "ok": true,
+      "count": 0,
+      "total": 215,
+      "error": ""
+    },
+    {
+      "id": "importai",
+      "name": "Import AI（Jack Clark）",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "latentspace",
+      "name": "Latent Space",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "semianalysis",
+      "name": "SemiAnalysis",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "meta-ai",
+      "name": "Meta Engineering",
+      "ok": true,
+      "count": 0,
+      "total": 9,
+      "error": ""
+    },
+    {
+      "id": "mistral-news",
+      "name": "Mistral AI",
+      "ok": true,
+      "count": 0,
+      "total": 94,
+      "error": ""
+    },
+    {
+      "id": "bsky-karpathy",
+      "name": "Bluesky · Andrej Karpathy",
+      "ok": true,
+      "count": 0,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "bsky-giffmana",
+      "name": "Bluesky · Lucas Beyer",
+      "ok": true,
+      "count": 0,
+      "total": 22,
+      "error": ""
+    },
+    {
+      "id": "bsky-hardmaru",
+      "name": "Bluesky · hardmaru",
+      "ok": true,
+      "count": 0,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "bsky-swyx",
+      "name": "Bluesky · swyx",
+      "ok": true,
+      "count": 0,
+      "total": 3,
+      "error": ""
+    },
+    {
+      "id": "bsky-pytorch",
+      "name": "Bluesky · PyTorch",
+      "ok": true,
+      "count": 0,
+      "total": 28,
+      "error": ""
+    },
+    {
+      "id": "bsky-clem",
+      "name": "Bluesky · Clem Delangue",
+      "ok": true,
+      "count": 0,
+      "total": 11,
+      "error": ""
+    },
+    {
+      "id": "bsky-natolambert",
+      "name": "Bluesky · Nathan Lambert",
+      "ok": true,
+      "count": 0,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "bsky-rasbt",
+      "name": "Bluesky · Sebastian Raschka",
+      "ok": true,
+      "count": 0,
+      "total": 27,
+      "error": ""
+    },
+    {
+      "id": "bsky-jeffdean",
+      "name": "Bluesky · Jeff Dean",
+      "ok": true,
+      "count": 0,
+      "total": 18,
+      "error": ""
+    },
+    {
+      "id": "hf-trending-new",
+      "name": "HF 热榜新模型",
+      "ok": true,
+      "count": 1,
+      "total": 29,
+      "error": ""
+    },
+    {
+      "id": "gh-new-stars",
+      "name": "GitHub 新星仓库",
+      "ok": true,
+      "count": 1,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "hf-t2v",
+      "name": "HF 热榜 · 文生视频",
+      "ok": true,
+      "count": 0,
+      "total": 17,
+      "error": ""
+    },
+    {
+      "id": "hf-i2v",
+      "name": "HF 热榜 · 图生视频",
+      "ok": true,
+      "count": 0,
+      "total": 19,
+      "error": ""
+    },
+    {
+      "id": "gnews-video-en",
+      "name": "新闻 · 视频生成（英文）",
+      "ok": true,
+      "count": 0,
+      "total": 8,
+      "error": ""
+    },
+    {
+      "id": "gnews-video-cn",
+      "name": "新闻 · 视频生成（中文）",
+      "ok": true,
+      "count": 1,
+      "total": 17,
+      "error": ""
+    },
+    {
+      "id": "gnews-world-en",
+      "name": "新闻 · 世界模型（英文）",
+      "ok": true,
+      "count": 1,
+      "total": 57,
+      "error": ""
+    },
+    {
+      "id": "gnews-world-cn",
+      "name": "新闻 · 世界模型（中文）",
+      "ok": true,
+      "count": 19,
+      "total": 45,
+      "error": ""
+    },
+    {
+      "id": "gh-new-video-world",
+      "name": "GitHub 新仓库 · 视频 / 世界模型",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "arxiv-cscv",
+      "name": "arXiv cs.CV（专题）",
+      "ok": true,
+      "count": 0,
+      "total": 0,
+      "error": ""
+    },
+    {
+      "id": "arxiv-csro",
+      "name": "arXiv cs.RO（专题）",
+      "ok": true,
+      "count": 0,
+      "total": 0,
+      "error": ""
+    }
+  ],
+  "counts": {
+    "high": 10,
+    "medium": 20,
+    "low": 0
+  },
+  "items": [
+    {
+      "id": "26a90000ef9063f4",
+      "title": "阶跃星辰即将发布新一代基座模型Step 5 - Sohu",
+      "link": "https://www.sohu.com/a/1108231337_115060?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-11-30T03:10:02+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "阶跃星辰即将发布新一代基座模型Step 5 Sohu",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "6e36dd0caf04f1fb",
+      "title": "小米发布世界模型2.0实时渲染模型，延迟低 - 手机新浪网",
+      "link": "https://k.sina.com.cn/article_7811110014_m1d194147e03301djn4.html?from=digit",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-30T01:43:46+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "小米发布世界模型2.0实时渲染模型，延迟低 手机新浪网",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "0e727e3b8dc97ca1",
+      "title": "Cardano Founder Charles Hoskinson Calls for Open-Source Anthropic Claude Models - Hokanews",
+      "link": "https://www.hokanews.com/2026/11/cardano-founder-charles-hoskinson-calls.html",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-11-29T17:39:00+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "Cardano Founder Charles Hoskinson Calls for Open-Source Anthropic Claude Models Hokanews",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "0f98d18f53a2bac9",
+      "title": "小米汽车发布世界模型2.0实时渲染模型，延迟低效果佳 - 手机新浪网",
+      "link": "https://k.sina.com.cn/article_7879924057_m1d5ae195903301uhq0.html",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-29T14:22:23+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "小米汽车发布世界模型2.0实时渲染模型，延迟低效果佳 手机新浪网",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "02a8b331b724c202",
+      "title": "Charles Hoskinson Urges Anthropic to Open-Source Claude Model - www.tokenpost.com",
+      "link": "https://www.tokenpost.com/news/technology/64426",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-11-29T09:00:34+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "Charles Hoskinson Urges Anthropic to Open-Source Claude Model www.tokenpost.com",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "b9729179672d2ca0",
+      "title": "小米世界模型2.0实时渲染，多路摄像头重构3D立体场景 - 手机新浪网",
+      "link": "https://k.sina.com.cn/article_7879923942_m1d5ae18e603302h9y9.html?from=digit",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-29T08:00:14+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "小米世界模型2.0实时渲染，多路摄像头重构3D立体场景 手机新浪网",
+      "why": "",
+      "tags": [
+        "moe",
+        "3D"
+      ],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "3e8edebe1543ae01",
+      "title": "计算机行业周报：智谱发布GLM‑5.4，Loop Transformer开辟模型迭代新路径_行业研究_研报 - 证券之星",
+      "link": "https://stock.stockstar.com/JC2026112900002846.shtml",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-11-29T06:24:00+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "计算机行业周报：智谱发布GLM‑5.4，Loop Transformer开辟模型迭代新路径_行业研究_研报 证券之星",
+      "why": "",
+      "tags": [
+        "transformer"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "a8a39df343680b16",
+      "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+      "link": "https://huggingface.co/papers/2611.36088",
+      "source": "HF Papers 日榜",
+      "source_id": "hf-papers",
+      "published": "2026-11-25T19:00:00+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use…",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "e82724b259720014",
+      "title": "Agent Learning from Single-Feedback Deployment Experience",
+      "link": "https://huggingface.co/papers/2611.35765",
+      "source": "HF Papers 日榜",
+      "source_id": "hf-papers",
+      "published": "2026-11-25T19:00:00+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "The success of LLM agents has attracted growing interest in deploying small-size, self-hosted models to serve as user assistants for everyday work…",
+      "why": "",
+      "tags": [
+        "llm",
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "51ba7e3976525a76",
+      "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+      "link": "https://huggingface.co/papers/2611.34703",
+      "source": "HF Papers 日榜",
+      "source_id": "hf-papers",
+      "published": "2026-11-25T19:00:00+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate…",
+      "why": "",
+      "tags": [
+        "reinforcement learning",
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "bdc53cf0076cfacb",
+      "title": "从可信身份到可控访问：AI Agent 访问企业资源的身份、权限与审计实践｜AICon北京",
+      "link": "https://www.infoq.cn/article/YUzfNZZD8CZQqfJAGBl6",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-11-30T10:00:00+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "362266eaa7d9aa99",
+      "title": "全新一代冠道首次亮相广州车展搭载Momenta R7世界模型_滚动新闻 - 证券之星",
+      "link": "https://finance.stockstar.com/SS2026113000011085.shtml",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-30T03:53:19+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "全新一代冠道首次亮相广州车展搭载Momenta R7世界模型_滚动新闻 证券之星",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "453a094aa1b860b0",
+      "title": "中国大模型周调用量达美国11.9倍 DeepSeek单款达100万亿Token - www.itsdw.cn",
+      "link": "https://www.itsdw.cn/news/54833.html",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-11-30T03:47:04+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "中国大模型周调用量达美国11.9倍 DeepSeek单款达100万亿Token www.itsdw.cn",
+      "why": "",
+      "tags": [
+        "大模型"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "39484edfc0dc164c",
+      "title": "DeepSeek开始“算细账”：AI大模型免费换流量的时代正在收尾 - 新浪财经_金融信息服务商",
+      "link": "https://finance.sina.cn/stock/jdts/2026-11-30/detail-inkanstk8024339.d.html?vt=4&cid=76993&node_id=76993",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-11-30T03:25:16+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "DeepSeek开始“算细账”：AI大模型免费换流量的时代正在收尾 新浪财经_金融信息服务商",
+      "why": "",
+      "tags": [
+        "大模型"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "21df5057d9357d8f",
+      "title": "Vidu Q4 Preview限时免费！SkyProduction × Vidu联合活动开启！ - 新浪财经",
+      "link": "https://finance.sina.com.cn/tech/roll/2026-11-30/doc-inkanstk3598440.shtml",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-11-30T03:21:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Vidu Q4 Preview限时免费！SkyProduction × Vidu联合活动开启！ 新浪财经",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "c0ff60222eb3e2df",
+      "title": "中国AI大模型周调用量环比增近50%：DeepSeek单款模型达100万亿Token创历史新高 - Sohu",
+      "link": "https://m.sohu.com/a/1108236764_121157270?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-11-30T03:12:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "中国AI大模型周调用量环比增近50%：DeepSeek单款模型达100万亿Token创历史新高 Sohu",
+      "why": "",
+      "tags": [
+        "大模型",
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "6461358f79e2f5f4",
+      "title": "【视频】零跑自研世界模型方案 - 汽车之家",
+      "link": "https://chejiahao.autohome.com.cn/info/27000046?reply=reply",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-30T02:55:15+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "【视频】零跑自研世界模型方案 汽车之家",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "98d78a7072d8a27c",
+      "title": "世界模型之下，国产芯片的两场硬仗-36氪 - 36kr",
+      "link": "https://www.36kr.com/p/4091573577054592",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-30T02:44:52+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "世界模型之下，国产芯片的两场硬仗-36氪 36kr",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "c3fc89bdc858a864",
+      "title": "中国AI大模型周调用量环比增近50%：DeepSeek单款模型达100万亿Token创历史新高 - 新浪网",
+      "link": "https://wap.cj.sina.cn/pc/7x24/5246935",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-11-30T02:44:10+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "中国AI大模型周调用量环比增近50%：DeepSeek单款模型达100万亿Token创历史新高 新浪网",
+      "why": "",
+      "tags": [
+        "大模型"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "8c1399337ef4d6fa",
+      "title": "让技术和需求见面：第五届琶洲算法大赛世界模型SuperLink 大会闭幕 - CSDN",
+      "link": "https://www.csdn.net/article/2026-11-30/171647374",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-30T02:02:31+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "让技术和需求见面：第五届琶洲算法大赛世界模型SuperLink 大会闭幕 CSDN",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "3d9422bfac364f98",
+      "title": "Character.AI破产后，计划拍卖用户聊天记录 - 21财经",
+      "link": "https://www.21jingji.com/article/20261130/herald/51cf2cdfd1aa93ac4a6f66f78c8b6092.html",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-11-30T01:44:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Character.AI破产后，计划拍卖用户聊天记录 21财经",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "4e9b883090422a60",
+      "title": "给油车装上世界模型，看奔驰智能化反攻的底层逻辑 - 汽车之家",
+      "link": "https://chejiahao.autohome.com.cn/info/27001527",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-30T01:40:55+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "给油车装上世界模型，看奔驰智能化反攻的底层逻辑 汽车之家",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "a4c02dfff3a5d2f7",
+      "title": "乐道L80搭载蔚来世界模型实测北京早晚高峰 - 手机新浪网",
+      "link": "https://k.sina.com.cn/article_7879923946_m1d5ae18ea0330427po.html?from=tech",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-29T22:57:24+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "乐道L80搭载蔚来世界模型实测北京早晚高峰 手机新浪网",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "5e80699665bac4c9",
+      "title": "小米汽车世界模型2.0这事你怎么看？辅助驾驶背后的门道 - 网通社",
+      "link": "http://auto.news18a.com/news/storys_319650.html",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-29T20:17:10+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "小米汽车世界模型2.0这事你怎么看？辅助驾驶背后的门道 网通社",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "9c8ca5e09b233448",
+      "title": "零跑2027产品大年：当“世界模型”成为全系标配，车企拼的是体系力 - 网通社",
+      "link": "https://auto.news18a.com/news/storys_319649.html",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-29T19:53:09+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "零跑2027产品大年：当“世界模型”成为全系标配，车企拼的是体系力 网通社",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "81ae5d16a151778c",
+      "title": "品胜大规模召回充电宝，小米汽车世界模型2.0，AI魔改短视频被官方通报，我国两颗智能SAR卫星发射成功，这就是今天的其他大新闻！ - 新浪财经",
+      "link": "https://finance.sina.cn/stock/jdts/2026-11-30/detail-inkamrfw8349537.d.html?vt=4&cid=76993&node_id=76993",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-11-29T16:41:15+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "品胜大规模召回充电宝，小米汽车世界模型2.0，AI魔改短视频被官方通报，我国两颗智能SAR卫星发射成功，这就是今天的其他大新闻！ 新浪财经",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "250b87931dc5c392",
+      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+      "link": "https://www.qbitai.com/2026/11/513753.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "published": "2026-11-29T14:27:14+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "4f7e1167ebf7c114",
+      "title": "Anthropic's Disclosure Test: A Quiet Restriction, a Wide Price Target Gap, and a Japan Power Play St - ad-hoc-news.de",
+      "link": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/anthropic-s-disclosure-test-a-quiet-restriction-a-wide-price-target-gap-and-a-japan-power-play-still/70567347",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-11-29T14:05:05+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Anthropic's Disclosure Test: A Quiet Restriction, a Wide Price Target Gap, and a Japan Power Play St ad-hoc-news.de",
+      "why": "",
+      "tags": [
+        "llm"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "a689e099003145d4",
+      "title": "Anthropic Denies Claims That Claude is Trained To Sabotage Work - Deccan Chronicle",
+      "link": "https://www.deccanchronicle.com/technology/anthropic-denies-claims-that-claude-is-sabotaging-users-work-2009121",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-11-29T13:09:22+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Anthropic Denies Claims That Claude is Trained To Sabotage Work Deccan Chronicle",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "a031706ec082676e",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "link": "https://news.ycombinator.com/item?id=50687448",
+      "source": "Hacker News（100+ 分）",
+      "source_id": "hn-algolia",
+      "published": "2026-11-29T12:51:39+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "",
+      "why": "",
+      "tags": [
+        "compiler"
+      ],
+      "tracks": []
+    }
+  ]
+}
