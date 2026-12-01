@@ -1,0 +1,937 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-01T16:37:44+00:00",
+  "ai": false,
+  "model": "",
+  "sources": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "ok": true,
+      "count": 0,
+      "total": 1433,
+      "error": ""
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen",
+      "ok": true,
+      "count": 0,
+      "total": 44,
+      "error": ""
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "ok": true,
+      "count": 2,
+      "total": 922,
+      "error": ""
+    },
+    {
+      "id": "nvidia-dev",
+      "name": "NVIDIA Technical Blog",
+      "ok": true,
+      "count": 0,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "hf-papers",
+      "name": "HF Papers 日榜",
+      "ok": true,
+      "count": 4,
+      "total": 23,
+      "error": ""
+    },
+    {
+      "id": "pytorch",
+      "name": "PyTorch Blog",
+      "ok": true,
+      "count": 1,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "simonw",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 0,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "lilianweng",
+      "name": "Lil'Log",
+      "ok": true,
+      "count": 0,
+      "total": 53,
+      "error": ""
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "raschka",
+      "name": "Sebastian Raschka",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "chiphuyen",
+      "name": "Chip Huyen",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-pytorch",
+      "name": "Release · PyTorch",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-triton",
+      "name": "Release · Triton",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-cutlass",
+      "name": "Release · CUTLASS",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-flash-attention",
+      "name": "Release · FlashAttention",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-vllm",
+      "name": "Release · vLLM",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-sglang",
+      "name": "Release · SGLang",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-tensorrt-llm",
+      "name": "Release · TensorRT-LLM",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-diffusers",
+      "name": "Release · Diffusers",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-cuda-python",
+      "name": "Release · cuda-python",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "gnews-labs-en",
+      "name": "新闻 · Anthropic / Mistral / xAI",
+      "ok": true,
+      "count": 10,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "gnews-labs-cn",
+      "name": "新闻 · 国内模型公司",
+      "ok": true,
+      "count": 9,
+      "total": 45,
+      "error": ""
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "ok": true,
+      "count": 2,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "infoq-cn",
+      "name": "InfoQ 中文",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "thonking",
+      "name": "Horace He (thonking)",
+      "ok": true,
+      "count": 0,
+      "total": 6,
+      "error": ""
+    },
+    {
+      "id": "hn-algolia",
+      "name": "Hacker News（100+ 分）",
+      "ok": true,
+      "count": 2,
+      "total": 60,
+      "error": ""
+    },
+    {
+      "id": "karpathy-blog",
+      "name": "Andrej Karpathy 博客",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "eugeneyan",
+      "name": "Eugene Yan",
+      "ok": true,
+      "count": 0,
+      "total": 215,
+      "error": ""
+    },
+    {
+      "id": "importai",
+      "name": "Import AI（Jack Clark）",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "latentspace",
+      "name": "Latent Space",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "semianalysis",
+      "name": "SemiAnalysis",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "meta-ai",
+      "name": "Meta Engineering",
+      "ok": true,
+      "count": 0,
+      "total": 9,
+      "error": ""
+    },
+    {
+      "id": "mistral-news",
+      "name": "Mistral AI",
+      "ok": true,
+      "count": 1,
+      "total": 96,
+      "error": ""
+    },
+    {
+      "id": "bsky-karpathy",
+      "name": "Bluesky · Andrej Karpathy",
+      "ok": true,
+      "count": 0,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "bsky-giffmana",
+      "name": "Bluesky · Lucas Beyer",
+      "ok": true,
+      "count": 0,
+      "total": 22,
+      "error": ""
+    },
+    {
+      "id": "bsky-hardmaru",
+      "name": "Bluesky · hardmaru",
+      "ok": true,
+      "count": 0,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "bsky-swyx",
+      "name": "Bluesky · swyx",
+      "ok": true,
+      "count": 0,
+      "total": 3,
+      "error": ""
+    },
+    {
+      "id": "bsky-pytorch",
+      "name": "Bluesky · PyTorch",
+      "ok": true,
+      "count": 1,
+      "total": 29,
+      "error": ""
+    },
+    {
+      "id": "bsky-clem",
+      "name": "Bluesky · Clem Delangue",
+      "ok": true,
+      "count": 0,
+      "total": 11,
+      "error": ""
+    },
+    {
+      "id": "bsky-natolambert",
+      "name": "Bluesky · Nathan Lambert",
+      "ok": true,
+      "count": 0,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "bsky-rasbt",
+      "name": "Bluesky · Sebastian Raschka",
+      "ok": true,
+      "count": 0,
+      "total": 27,
+      "error": ""
+    },
+    {
+      "id": "bsky-jeffdean",
+      "name": "Bluesky · Jeff Dean",
+      "ok": true,
+      "count": 0,
+      "total": 18,
+      "error": ""
+    },
+    {
+      "id": "hf-trending-new",
+      "name": "HF 热榜新模型",
+      "ok": true,
+      "count": 1,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "gh-new-stars",
+      "name": "GitHub 新星仓库",
+      "ok": true,
+      "count": 0,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "hf-t2v",
+      "name": "HF 热榜 · 文生视频",
+      "ok": true,
+      "count": 0,
+      "total": 18,
+      "error": ""
+    },
+    {
+      "id": "hf-i2v",
+      "name": "HF 热榜 · 图生视频",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "gnews-video-en",
+      "name": "新闻 · 视频生成（英文）",
+      "ok": true,
+      "count": 4,
+      "total": 14,
+      "error": ""
+    },
+    {
+      "id": "gnews-video-cn",
+      "name": "新闻 · 视频生成（中文）",
+      "ok": true,
+      "count": 2,
+      "total": 14,
+      "error": ""
+    },
+    {
+      "id": "gnews-world-en",
+      "name": "新闻 · 世界模型（英文）",
+      "ok": true,
+      "count": 1,
+      "total": 49,
+      "error": ""
+    },
+    {
+      "id": "gnews-world-cn",
+      "name": "新闻 · 世界模型（中文）",
+      "ok": true,
+      "count": 13,
+      "total": 68,
+      "error": ""
+    },
+    {
+      "id": "gh-new-video-world",
+      "name": "GitHub 新仓库 · 视频 / 世界模型",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "arxiv-cscv",
+      "name": "arXiv cs.CV（专题）",
+      "ok": true,
+      "count": 2,
+      "total": 778,
+      "error": ""
+    },
+    {
+      "id": "arxiv-csro",
+      "name": "arXiv cs.RO（专题）",
+      "ok": true,
+      "count": 1,
+      "total": 359,
+      "error": ""
+    }
+  ],
+  "counts": {
+    "high": 10,
+    "medium": 20,
+    "low": 0
+  },
+  "items": [
+    {
+      "id": "8ce253a3f85cd04a",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "Hugging Face Blog",
+      "source_id": "hf-blog",
+      "published": "2026-12-01T15:56:55+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "29c523a0463df037",
+      "title": "DeepSeek开源生产级昇腾推理代码 加速技术普惠 - 中华网",
+      "link": "https://news.china.com/socialgd/10000169/20261201/49925758.html",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-01T15:18:45+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "DeepSeek开源生产级昇腾推理代码 加速技术普惠 中华网",
+      "why": "",
+      "tags": [
+        "gpu"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "7e30908d16971c55",
+      "title": "DeepSeek开源在华为昇腾端生产级推理代码 - Sohu",
+      "link": "https://www.sohu.com/a/1109014277_120988576?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-01T14:09:39+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "DeepSeek开源在华为昇腾端生产级推理代码 Sohu",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "58800812cce12f97",
+      "title": "Former xAI founders launch Epochal to predict the future - jawlah.co",
+      "link": "https://jawlah.co/en/68935",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-01T14:07:05+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "Former xAI founders launch Epochal to predict the future jawlah.co",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "1c7c0fcbfce07a62",
+      "title": "TLX.ops: Bridging Kernel Research and Real-World Performance",
+      "link": "https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance",
+      "source": "PyTorch Blog",
+      "source_id": "pytorch",
+      "published": "2026-12-01T13:45:53+00:00",
+      "category": "infra",
+      "priority": "high",
+      "summary": "High-performance GPU kernels are rarely one-size-fits-all. Their optimization strategies are impacted by GPU architectures, tensor shapes and evolving…",
+      "why": "",
+      "tags": [
+        "kernel",
+        "gpu",
+        "pytorch"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "1d306d8615c9aca9",
+      "title": "大的没来老的复活了 DeepSeek官网闹乌龙：V3.2大模型又发布一次 - 驱动之家",
+      "link": "https://news.mydrivers.com/1/1170/1170066.htm",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-01T12:44:00+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "大的没来老的复活了 DeepSeek官网闹乌龙：V3.2大模型又发布一次 驱动之家",
+      "why": "",
+      "tags": [
+        "大模型"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "b91f9eaaf5e18046",
+      "title": "国产算力换挡提速：DeepSeek开源生产级昇腾推理代码，实现全球第一梯队低延迟和经济性 - 凤凰网科技",
+      "link": "https://tech.ifeng.com/c/8yVYJGyvwNU",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-01T12:41:23+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "国产算力换挡提速：DeepSeek开源生产级昇腾推理代码，实现全球第一梯队低延迟和经济性 凤凰网科技",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "6676f853a003b1c1",
+      "title": "'A complete nothingburger': Anthropic releases lattice cryptography research, says findings pose no practical threat today - The Block",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-01T12:34:00+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "'A complete nothingburger': Anthropic releases lattice cryptography research, says findings pose no practical threat today The Block",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "4dd6d519c3fb78af",
+      "title": "DeepSeek开源DeepInfer昇腾平台生产级推理代码 - TradingView",
+      "link": "https://fr.tradingview.com/news/panews:2a34c8802acdf:0/",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-01T12:33:28+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "DeepSeek开源DeepInfer昇腾平台生产级推理代码 TradingView",
+      "why": "",
+      "tags": [
+        "moe"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "1fca1a6ea4409010",
+      "title": "实测音频版Seedance！6分钟影视级声景直出，已上线即梦 - 智东西",
+      "link": "https://m.zhidx.com/p/615952.html",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-01T11:01:26+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "实测音频版Seedance！6分钟影视级声景直出，已上线即梦 智东西",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "4e921ef291b31694",
+      "title": "Can world models help CIOs reduce risk? - TechTarget",
+      "link": "https://www.techtarget.com/news/can-world-models-help-cios-reduce-risk/875971/",
+      "source": "新闻 · 世界模型（英文）",
+      "source_id": "gnews-world-en",
+      "published": "2026-12-01T16:19:28+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "Can world models help CIOs reduce risk? TechTarget",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "c8368f0ddada3674",
+      "title": "Anthropic shares rise 4% amid speculation on revenue potential - Crypto Briefing",
+      "link": "https://cryptobriefing.com/anthropic-shares-rise-4-amid-speculation-on-revenue-potential/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-01T16:10:15+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Anthropic shares rise 4% amid speculation on revenue potential Crypto Briefing",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "36dd305eb815ec97",
+      "title": "Kling AI Integrates Dolby Vision for AI Video Creation - DagangNews",
+      "link": "https://www.dagangnews.com/article/english/kling-ai-integrates-dolby-vision-ai-video-creation-78631",
+      "source": "新闻 · 视频生成（英文）",
+      "source_id": "gnews-video-en",
+      "published": "2026-12-01T16:01:14+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Kling AI Integrates Dolby Vision for AI Video Creation DagangNews",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "9481c9bad7bc5229",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "source": "Hugging Face Blog",
+      "source_id": "hf-blog",
+      "published": "2026-12-01T15:50:26+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "",
+      "why": "",
+      "tags": [],
+      "tracks": []
+    },
+    {
+      "id": "68c9f3cbf1156e6e",
+      "title": "第六代eDrive+Momenta R7世界模型，新世代BMW i3& iX3，人驾够劲！智驾够稳！ - Sohu",
+      "link": "https://m.sohu.com/a/1109024945_122982?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-01T15:17:39+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "第六代eDrive+Momenta R7世界模型，新世代BMW i3& iX3，人驾够劲！智驾够稳！ Sohu",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "0ffdb77547c6608b",
+      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+      "link": "https://www.qbitai.com/2026/12/514312.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "published": "2026-12-01T15:03:19+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "“造车不是主要瓶颈了”",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "d252c8f154bbf644",
+      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头” - 量子位",
+      "link": "https://www.qbitai.com/2026/12/514312.html",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-01T15:03:19+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头” 量子位",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "11d4c3b00430c8f6",
+      "title": "英伟达，大利好！DeepSeek放大招，国产算力提速 - 21财经",
+      "link": "https://www.21jingji.com/article/20261201/herald/1a0251f9b0491b6a270f8023203a42e8.html",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-01T14:13:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "英伟达，大利好！DeepSeek放大招，国产算力提速 21财经",
+      "why": "",
+      "tags": [
+        "vae",
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "a1c0d0631d9339f4",
+      "title": "In this blog post, engineers from Meta and AMD share a first-principles look at optimizing GEMM and LayerNorm kernels ac",
+      "link": "https://bsky.app/profile/pytorch.org/post/3n3mftx6de42f",
+      "source": "Bluesky · PyTorch",
+      "source_id": "bsky-pytorch",
+      "published": "2026-12-01T14:00:00+00:00",
+      "category": "people",
+      "priority": "medium",
+      "summary": "In this blog post, engineers from Meta and AMD share a first-principles look at optimizing GEMM and LayerNorm kernels across NVIDIA (Blackwell, Hopper) and AMD…",
+      "why": "",
+      "tags": [
+        "kernel",
+        "gpu",
+        "blackwell",
+        "hopper"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "a977666872833f39",
+      "title": "Anthropic will test a two-week wait before new AI helps build more powerful models - CryptoSlate",
+      "link": "https://cryptoslate.com/anthropic-will-test-a-two-week-wait-before-new-ai-helps-build-more-powerful-models/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-01T13:50:45+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Anthropic will test a two-week wait before new AI helps build more powerful models CryptoSlate",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "446327ff132639ee",
+      "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+      "link": "https://www.qbitai.com/2026/12/514272.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "published": "2026-12-01T13:33:08+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "技术红利正在向建模之外的制作链条扩散。",
+      "why": "",
+      "tags": [
+        "扩散"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "0c2f3931e2548db3",
+      "title": "新浪网· - 新浪网",
+      "link": "https://www.sina.cn/news/detail/5371424470472506.html",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-01T13:14:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "新浪网· 新浪网",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "b389007c26bedeb1",
+      "title": "引入语义强制用于交互式流视频生成 - blockchain.news",
+      "link": "https://blockchain.news/news/semantic-forcing-streaming-video-generation-zh",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-01T13:10:50+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "引入语义强制用于交互式流视频生成 blockchain.news",
+      "why": "",
+      "tags": [
+        "视频生成"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "17c89d7a2edad5de",
+      "title": "Ethereum researcher says Anthropic AI vindicates Bitcoin’s hash strategy - Crypto Briefing",
+      "link": "https://cryptobriefing.com/anthropic-ai-quantum-lattice-bitcoin-hash/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-01T13:00:29+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Ethereum researcher says Anthropic AI vindicates Bitcoin’s hash strategy Crypto Briefing",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "af349419c226a084",
+      "title": "Anthropic delays next AI model training to meet a “higher standard of safety” - Storyboard18",
+      "link": "https://www.storyboard18.com/amp/digital/anthropic-delays-next-ai-model-training-to-meet-a-higher-standard-of-safety-115829.htm",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-01T12:31:02+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Anthropic delays next AI model training to meet a “higher standard of safety” Storyboard18",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "90b02761ada3163c",
+      "title": "Forbes Daily: Anthropic Surges Despite Delaying Its Next Model - Forbes",
+      "link": "https://www.forbes.com/sites/daniellechemtob/2026/12/01/forbes-daily-anthropic-surges-despite-delaying-its-next-model/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-01T12:30:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Forbes Daily: Anthropic Surges Despite Delaying Its Next Model Forbes",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "df7978377c0c98a4",
+      "title": "Voxtral Transcribe 3: Under the hood.",
+      "link": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
+      "source": "Mistral AI",
+      "source_id": "mistral-news",
+      "published": "2026-12-01T12:00:23+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages…",
+      "why": "",
+      "tags": [],
+      "tracks": []
+    },
+    {
+      "id": "10eda52cd9bee049",
+      "title": "Semantic Forcing Introduced for Interactive Streaming Video Generation - Blockchain News",
+      "link": "https://blockchain.news/news/semantic-forcing-streaming-video-generation",
+      "source": "新闻 · 视频生成（英文）",
+      "source_id": "gnews-video-en",
+      "published": "2026-12-01T11:56:31+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Semantic Forcing Introduced for Interactive Streaming Video Generation Blockchain News",
+      "why": "",
+      "tags": [
+        "video generation"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "9600a6c9725f67d5",
+      "title": "AI Cinematic Video Tools: HitPaw Edimakor Introduces Multi-Reference Video Generation - Trend Hunter",
+      "link": "https://www.trendhunter.com/trends/ai-cinematic-video-tools",
+      "source": "新闻 · 视频生成（英文）",
+      "source_id": "gnews-video-en",
+      "published": "2026-12-01T11:35:38+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "AI Cinematic Video Tools: HitPaw Edimakor Introduces Multi-Reference Video Generation Trend Hunter",
+      "why": "",
+      "tags": [
+        "video generation"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "d54f1ef9568d2034",
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "link": "https://news.ycombinator.com/item?id=50713581",
+      "source": "Hacker News（100+ 分）",
+      "source_id": "hn-algolia",
+      "published": "2026-12-01T11:29:50+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    }
+  ]
+}
