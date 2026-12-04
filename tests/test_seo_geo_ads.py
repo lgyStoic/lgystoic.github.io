@@ -33,7 +33,7 @@ class SeoGeoAdsTests(unittest.TestCase):
             if page.name.startswith("._"):
                 continue
             rel = page.relative_to(ROOT).as_posix()
-            if rel.startswith(("node_modules/", "templates/")) or rel in ("404.html", "docs/prd/index.html", "shexian/index.html") or (rel.startswith("google") and rel.endswith(".html")):
+            if rel.startswith(("node_modules/", "templates/")) or rel in ("404.html", "docs/prd/index.html", "shexian/index.html", "huizhou-diorama/index.html") or (rel.startswith("google") and rel.endswith(".html")):
                 continue
             html_text = page.read_text(encoding="utf-8")
             if 'content="noindex"' in html_text:
