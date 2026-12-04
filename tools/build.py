@@ -237,6 +237,7 @@ RADAR_DAY_TEMPLATE = """<!doctype html>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>AI 信息雷达 {date} | Anaxagore</title>
     <meta name="description" content="{description}" />
+    <meta name="robots" content="noindex, follow" />
     <link rel="canonical" href="{site_url}/radar/{date}/" />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="AI 信息雷达 {date}" />
@@ -272,7 +273,7 @@ RADAR_DAY_TEMPLATE = """<!doctype html>
     <footer class="site-footer">
       <div class="wrap">
         <span>© 2026 {site_name} · 自动汇总，摘要仅供快速筛选，请以原文为准</span>
-        <span><a href="../">全部往期</a> · <a href="../feed.xml">RSS</a></span>
+        <span><a href="../">全部往期</a> · <a href="../../privacy/">隐私政策</a> · <a href="../feed.xml">RSS</a></span>
       </div>
     </footer>
     <script src="../../site.js" defer></script>
@@ -787,7 +788,7 @@ def write_llms_txt(site: dict, notes: list[dict], guides: list[dict], days: list
               f"- {SITE_URL}/radar/data/jobs.json 岗位（title, company, location, region, level, tags, reasons）",
               f"- {SITE_URL}/radar/data/contributions.json 开源贡献分析与任务卡",
               f"- {SITE_URL}/radar/data/tracks/<id>.json 专题累积时间线（entries, threads, digest, sota）",
-              "", "## 其他", "", f"- [关于]({SITE_URL}/about/)", f"- [运行状态]({SITE_URL}/status/)", f"- [站点地图]({SITE_URL}/sitemap.xml)", f"- [笔记 RSS]({SITE_URL}/feed.xml)", ""]
+              "", "## 其他", "", f"- [关于]({SITE_URL}/about/)", f"- [隐私政策]({SITE_URL}/privacy/)", f"- [运行状态]({SITE_URL}/status/)", f"- [站点地图]({SITE_URL}/sitemap.xml)", f"- [笔记 RSS]({SITE_URL}/feed.xml)", ""]
     (ROOT / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
 
 
@@ -1629,7 +1630,7 @@ def write_feed(notes: list[dict]) -> None:
 
 def write_sitemap(notes: list[dict], days: list[dict], guides: list[dict] | None = None, track_urls: list[str] | None = None) -> None:
     latest = notes[0].get("updated") if notes else None
-    urls = [(f"{SITE_URL}/", latest), (f"{SITE_URL}/notes/", latest), (f"{SITE_URL}/about/", None)]
+    urls = [(f"{SITE_URL}/", latest), (f"{SITE_URL}/notes/", latest), (f"{SITE_URL}/about/", None), (f"{SITE_URL}/privacy/", None)]
     urls.append((f"{SITE_URL}/radar/jobs/", None))
     urls.append((f"{SITE_URL}/radar/contributions/", None))
     contribution_data = ROOT / "radar/data/contributions.json"
@@ -1650,7 +1651,6 @@ def write_sitemap(notes: list[dict], days: list[dict], guides: list[dict] | None
     if days:
         urls.append((f"{SITE_URL}/radar/", days[0]["date"]))
         urls.append((f"{SITE_URL}/radar/events/", days[0]["date"]))
-        urls += [(f"{SITE_URL}/radar/{d['date']}/", d["date"]) for d in days]
     body = "\n".join(
         f"  <url>\n    <loc>{esc(loc)}</loc>\n"
         + (f"    <lastmod>{esc(mod)}</lastmod>\n" if mod else "")
