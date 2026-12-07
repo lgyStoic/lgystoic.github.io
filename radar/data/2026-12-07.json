@@ -1,0 +1,934 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T04:17:11+00:00",
+  "ai": false,
+  "model": "",
+  "sources": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "ok": true,
+      "count": 0,
+      "total": 1447,
+      "error": ""
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen",
+      "ok": true,
+      "count": 0,
+      "total": 44,
+      "error": ""
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "ok": true,
+      "count": 0,
+      "total": 928,
+      "error": ""
+    },
+    {
+      "id": "nvidia-dev",
+      "name": "NVIDIA Technical Blog",
+      "ok": true,
+      "count": 0,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "hf-papers",
+      "name": "HF Papers 日榜",
+      "ok": true,
+      "count": 7,
+      "total": 27,
+      "error": ""
+    },
+    {
+      "id": "pytorch",
+      "name": "PyTorch Blog",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "simonw",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 0,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "lilianweng",
+      "name": "Lil'Log",
+      "ok": true,
+      "count": 0,
+      "total": 53,
+      "error": ""
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "raschka",
+      "name": "Sebastian Raschka",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "chiphuyen",
+      "name": "Chip Huyen",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-pytorch",
+      "name": "Release · PyTorch",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-triton",
+      "name": "Release · Triton",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-cutlass",
+      "name": "Release · CUTLASS",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-flash-attention",
+      "name": "Release · FlashAttention",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-vllm",
+      "name": "Release · vLLM",
+      "ok": true,
+      "count": 1,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-sglang",
+      "name": "Release · SGLang",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-tensorrt-llm",
+      "name": "Release · TensorRT-LLM",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-diffusers",
+      "name": "Release · Diffusers",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-cuda-python",
+      "name": "Release · cuda-python",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "gnews-labs-en",
+      "name": "新闻 · Anthropic / Mistral / xAI",
+      "ok": true,
+      "count": 14,
+      "total": 90,
+      "error": ""
+    },
+    {
+      "id": "gnews-labs-cn",
+      "name": "新闻 · 国内模型公司",
+      "ok": true,
+      "count": 24,
+      "total": 83,
+      "error": ""
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "ok": true,
+      "count": 2,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "infoq-cn",
+      "name": "InfoQ 中文",
+      "ok": true,
+      "count": 1,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "thonking",
+      "name": "Horace He (thonking)",
+      "ok": true,
+      "count": 0,
+      "total": 6,
+      "error": ""
+    },
+    {
+      "id": "hn-algolia",
+      "name": "Hacker News（100+ 分）",
+      "ok": true,
+      "count": 3,
+      "total": 60,
+      "error": ""
+    },
+    {
+      "id": "karpathy-blog",
+      "name": "Andrej Karpathy 博客",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "eugeneyan",
+      "name": "Eugene Yan",
+      "ok": true,
+      "count": 0,
+      "total": 215,
+      "error": ""
+    },
+    {
+      "id": "importai",
+      "name": "Import AI（Jack Clark）",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "latentspace",
+      "name": "Latent Space",
+      "ok": true,
+      "count": 1,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "semianalysis",
+      "name": "SemiAnalysis",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "meta-ai",
+      "name": "Meta Engineering",
+      "ok": true,
+      "count": 0,
+      "total": 9,
+      "error": ""
+    },
+    {
+      "id": "mistral-news",
+      "name": "Mistral AI",
+      "ok": true,
+      "count": 0,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "bsky-karpathy",
+      "name": "Bluesky · Andrej Karpathy",
+      "ok": true,
+      "count": 0,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "bsky-giffmana",
+      "name": "Bluesky · Lucas Beyer",
+      "ok": true,
+      "count": 0,
+      "total": 22,
+      "error": ""
+    },
+    {
+      "id": "bsky-hardmaru",
+      "name": "Bluesky · hardmaru",
+      "ok": true,
+      "count": 0,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "bsky-swyx",
+      "name": "Bluesky · swyx",
+      "ok": true,
+      "count": 0,
+      "total": 3,
+      "error": ""
+    },
+    {
+      "id": "bsky-pytorch",
+      "name": "Bluesky · PyTorch",
+      "ok": true,
+      "count": 0,
+      "total": 29,
+      "error": ""
+    },
+    {
+      "id": "bsky-clem",
+      "name": "Bluesky · Clem Delangue",
+      "ok": true,
+      "count": 0,
+      "total": 11,
+      "error": ""
+    },
+    {
+      "id": "bsky-natolambert",
+      "name": "Bluesky · Nathan Lambert",
+      "ok": true,
+      "count": 0,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "bsky-rasbt",
+      "name": "Bluesky · Sebastian Raschka",
+      "ok": true,
+      "count": 0,
+      "total": 27,
+      "error": ""
+    },
+    {
+      "id": "bsky-jeffdean",
+      "name": "Bluesky · Jeff Dean",
+      "ok": true,
+      "count": 0,
+      "total": 18,
+      "error": ""
+    },
+    {
+      "id": "hf-trending-new",
+      "name": "HF 热榜新模型",
+      "ok": true,
+      "count": 3,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "gh-new-stars",
+      "name": "GitHub 新星仓库",
+      "ok": true,
+      "count": 1,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "hf-t2v",
+      "name": "HF 热榜 · 文生视频",
+      "ok": true,
+      "count": 0,
+      "total": 16,
+      "error": ""
+    },
+    {
+      "id": "hf-i2v",
+      "name": "HF 热榜 · 图生视频",
+      "ok": true,
+      "count": 0,
+      "total": 18,
+      "error": ""
+    },
+    {
+      "id": "gnews-video-en",
+      "name": "新闻 · 视频生成（英文）",
+      "ok": true,
+      "count": 2,
+      "total": 4,
+      "error": ""
+    },
+    {
+      "id": "gnews-video-cn",
+      "name": "新闻 · 视频生成（中文）",
+      "ok": true,
+      "count": 4,
+      "total": 23,
+      "error": ""
+    },
+    {
+      "id": "gnews-world-en",
+      "name": "新闻 · 世界模型（英文）",
+      "ok": true,
+      "count": 1,
+      "total": 53,
+      "error": ""
+    },
+    {
+      "id": "gnews-world-cn",
+      "name": "新闻 · 世界模型（中文）",
+      "ok": true,
+      "count": 5,
+      "total": 43,
+      "error": ""
+    },
+    {
+      "id": "gh-new-video-world",
+      "name": "GitHub 新仓库 · 视频 / 世界模型",
+      "ok": true,
+      "count": 1,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "arxiv-cscv",
+      "name": "arXiv cs.CV（专题）",
+      "ok": true,
+      "count": 0,
+      "total": 0,
+      "error": ""
+    },
+    {
+      "id": "arxiv-csro",
+      "name": "arXiv cs.RO（专题）",
+      "ok": true,
+      "count": 0,
+      "total": 0,
+      "error": ""
+    }
+  ],
+  "counts": {
+    "high": 10,
+    "medium": 20,
+    "low": 0
+  },
+  "items": [
+    {
+      "id": "2c1811272b1bfd34",
+      "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
+      "link": "https://www.qbitai.com/2026/12/515661.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "published": "2026-12-07T03:48:56+00:00",
+      "category": "industry",
+      "priority": "high",
+      "summary": "大规模回环DiT视频生成模型即将发布",
+      "why": "",
+      "tags": [
+        "生成模型",
+        "视频生成"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "4586ca42ad98522b",
+      "title": "从“不可归因”到“可信决策”：\"企业世界模型\"发布，融和科技重新定义AI时代的ERP_公司新闻 - 证券之星",
+      "link": "https://finance.stockstar.com/IG2026120700007938.shtml",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-07T02:11:00+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "从“不可归因”到“可信决策”：\"企业世界模型\"发布，融和科技重新定义AI时代的ERP_公司新闻 证券之星",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "1469b84dde43b4c0",
+      "title": "港股异动| MINIMAX-W(00100)早盘涨超10% MiniMax发布M4 重回国产模型第一梯队提供者智通财经 - 英为财情 Investing.com",
+      "link": "https://cn.investing.com/news/stock-market-news/article-3701831",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-07T01:50:00+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "港股异动| MINIMAX-W(00100)早盘涨超10% MiniMax发布M4 重回国产模型第一梯队提供者智通财经 英为财情 Investing.com",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "c0a99f31e4d22055",
+      "title": "v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
+      "link": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2",
+      "source": "Release · vLLM",
+      "source_id": "rel-vllm",
+      "published": "2026-12-06T19:43:58+00:00",
+      "category": "infra",
+      "priority": "high",
+      "summary": "Signed-off-by: zengxian xiangdong.zeng@intel.com Co-authored-by: vllm-agent claw@inferact.ai (cherry picked from commit 1920eae )",
+      "why": "",
+      "tags": [
+        "llm",
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "e2d852d072720653",
+      "title": "【视频】蔚来世界模型3.0即将上线，这次到底强在哪？ - 汽车之家",
+      "link": "https://chejiahao.autohome.com.cn/info/27053668",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-06T11:48:34+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "【视频】蔚来世界模型3.0即将上线，这次到底强在哪？ 汽车之家",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "a1a1a8d514257ff2",
+      "title": "MiniMax发布M4大模型并自研稀疏注意力机制 - DoNews",
+      "link": "https://www.donews.com/news/detail/8/6792047.html",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-06T10:26:04+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "MiniMax发布M4大模型并自研稀疏注意力机制 DoNews",
+      "why": "",
+      "tags": [
+        "大模型"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "b30bc71b1cdbd1a3",
+      "title": "MiniMax创始人闫俊杰：新发布的M4大模型是国内最好，但内部评分仅50分 - 金股讯",
+      "link": "https://www.jinguxun.com/kuaixun/6650",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-06T09:58:20+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "MiniMax创始人闫俊杰：新发布的M4大模型是国内最好，但内部评分仅50分 金股讯",
+      "why": "",
+      "tags": [
+        "大模型",
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "f82f8c32a6607a7c",
+      "title": "MiniMax H3开源视频模型下载量破2.05亿 - DoNews",
+      "link": "https://www.donews.com/news/detail/8/6792000.html",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-06T08:11:03+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "MiniMax H3开源视频模型下载量破2.05亿 DoNews",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "2259bcee3da61d47",
+      "title": "MiniMax闫俊杰复盘M3失利：回归大模型主线，M4目标国内开源前沿，Harness将开源 - 每日经济新闻",
+      "link": "https://www.nbd.com.cn/articles/2026-12-06/4671104.html",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-06T07:18:00+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "MiniMax闫俊杰复盘M3失利：回归大模型主线，M4目标国内开源前沿，Harness将开源 每日经济新闻",
+      "why": "",
+      "tags": [
+        "大模型"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "6ccf4d09e09c7030",
+      "title": "MiniMax创始人闫俊杰：H3开源四个月下载量破2亿，近30天约26次/秒 - 新浪财经",
+      "link": "https://finance.sina.com.cn/tech/shenji/2026-12-06/doc-inkcemrr4074665.shtml",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-06T06:16:22+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "MiniMax创始人闫俊杰：H3开源四个月下载量破2亿，近30天约26次/秒 新浪财经",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "4a34d4376f0fa459",
+      "title": "从故障经验到可控进化：京东GOC Self-Evolving Agent 实践｜AICon北京",
+      "link": "https://www.infoq.cn/article/rI6Uw9Zo7girCUlV9aBX",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-12-07T10:00:00+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "5b24a472dc4d4ab0",
+      "title": "大湾区智超融合算力与世界模型应用论坛举办 - 中国科技网",
+      "link": "https://www.stdaily.com/web/gdxw/2026-12/07/content_625580.html",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-07T03:18:40+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "大湾区智超融合算力与世界模型应用论坛举办 中国科技网",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "8e4d7105d4767a4a",
+      "title": "SubQ Savant 对比 Kimi K4：在此期间会交付什么 - OrcaRouter",
+      "link": "https://www.orcarouter.ai/zh-CN/blog/subq-savant-vs-kimi-k4",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-07T01:13:59+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "SubQ Savant 对比 Kimi K4：在此期间会交付什么 OrcaRouter",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "b06f33bf1d3ee4e2",
+      "title": "火山引擎Seedance API转售事件声明：接入未经官方授权的模型API，存在较大数据隐私、商业秘密、资金诈骗和内容安全风险 - ThePaper.cn",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34635609",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-07T01:04:13+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "火山引擎Seedance API转售事件声明：接入未经官方授权的模型API，存在较大数据隐私、商业秘密、资金诈骗和内容安全风险 ThePaper.cn",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "83011647f88fe418",
+      "title": "Daiichi Life becomes Japan's first insurer to tap Anthropic's Mythos for cyber defence - Asia Insurance Review",
+      "link": "https://www.asiainsurancereview.com/News/ViewNewsLetterArticle/id/97811/Type/eDaily/Daiichi-Life-becomes-Japan-s-first-insurer-to-tap-Anthropic-s-Mythos-for-cyber-defence",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-07T00:03:17+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Daiichi Life becomes Japan's first insurer to tap Anthropic's Mythos for cyber defence Asia Insurance Review",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "ffa0960451951a60",
+      "title": "Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of the Cost. Bad News for Anthropic - TIKR.com",
+      "link": "https://www.tikr.com/blog/alibabas-qwen4-matched-claude-sonnet-5-5-on-accounting-at-1-167th-of-the-cost-bad-news-for-anthropic",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-06T21:33:22+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of the Cost. Bad News for Anthropic TIKR.com",
+      "why": "",
+      "tags": [
+        "llm"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "8aa427c3651a19f7",
+      "title": "The Future of AI Video Generation: How Seedance 3.0 Is Transforming Digital Content Creation - TechBullion",
+      "link": "https://techbullion.com/the-future-of-ai-video-generation-how-seedance-3-0-is-transforming-digital-content-creation/",
+      "source": "新闻 · 视频生成（英文）",
+      "source_id": "gnews-video-en",
+      "published": "2026-12-06T19:23:01+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "The Future of AI Video Generation: How Seedance 3.0 Is Transforming Digital Content Creation TechBullion",
+      "why": "",
+      "tags": [
+        "video generation"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "36a36fb3d943e72b",
+      "title": "Satya Nadella Says Copilot Fusion Leads Coding Agents at “Up to 67% Lower Cost per Task.” A Warning for Anthropic’s Claude Code - TIKR.com",
+      "link": "https://www.tikr.com/blog/satya-nadella-says-copilot-fusion-leads-coding-agents-at-up-to-67-lower-cost-per-task-a-warning-for-anthropics-claude-code",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-06T17:10:41+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Satya Nadella Says Copilot Fusion Leads Coding Agents at “Up to 67% Lower Cost per Task.” A Warning for Anthropic’s Claude Code TIKR.com",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "6632415f34fd99aa",
+      "title": "Anthropic's Terraform provider is in beta. Should you manage Claude workspaces and agents as code? - OpenTools",
+      "link": "https://opentools.ai/news/claude-terraform-provider-beta-setup-security",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-06T16:47:55+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Anthropic's Terraform provider is in beta. Should you manage Claude workspaces and agents as code? OpenTools",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "a03eab9b4e7d2803",
+      "title": "'A model that cheats on low-stakes tasks points to larger problems in settings where the stakes are higher': Report claims OpenAI and Anthropic's newest models are far less likely to cheat while carrying out complex tasks - TechRadar",
+      "link": "https://www.techradar.com/pro/security/a-model-that-cheats-on-low-stakes-tasks-points-to-larger-problems-in-settings-where-the-stakes-are-higher-report-claims-openai-and-anthropics-newest-models-are-far-less-likely-to-cheat-while-carrying-out-complex-tasks",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-06T16:05:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "'A model that cheats on low-stakes tasks points to larger problems in settings where the stakes are higher': Report claims OpenAI and Anthropic's newest models…",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "baabaa4ed85e3f4c",
+      "title": "OpenAI and Anthropic Accelerate Post-Quantum Migration After Model Testing Reveals Math Flaws - Azat TV",
+      "link": "https://azat.tv/en/openai-anthropic-accelerate-post-quantum-migration/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-06T15:45:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "OpenAI and Anthropic Accelerate Post-Quantum Migration After Model Testing Reveals Math Flaws Azat TV",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "a597be3a3c4f8dda",
+      "title": "Synchro’s authors say their 1.3B world model can juggle up to four views in real time - Digg",
+      "link": "https://digg.com/ai/wbzvx56u",
+      "source": "新闻 · 世界模型（英文）",
+      "source_id": "gnews-world-en",
+      "published": "2026-12-06T14:34:57+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "Synchro’s authors say their 1.3B world model can juggle up to four views in real time Digg",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "9f74e3dad3cac5c3",
+      "title": "LLM UI smells and how to avoid them",
+      "link": "https://news.ycombinator.com/item?id=50783703",
+      "source": "Hacker News（100+ 分）",
+      "source_id": "hn-algolia",
+      "published": "2026-12-06T13:36:11+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "",
+      "why": "",
+      "tags": [
+        "llm"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "61301653dd841598",
+      "title": "【视频】Momenta R7世界模型上车全新别克至境世家 - 汽车之家",
+      "link": "https://chejiahao.autohome.com.cn/info/27057024",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-06T13:24:12+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "【视频】Momenta R7世界模型上车全新别克至境世家 汽车之家",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "e17bc70338705487",
+      "title": "闫俊杰复盘MiniMax一年：从M3失利到M4回归，重建80%基建押注效率路线 - 凤凰网科技",
+      "link": "https://tech.ifeng.com/c/8ya8wY0zAif",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-06T12:56:02+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "闫俊杰复盘MiniMax一年：从M3失利到M4回归，重建80%基建押注效率路线 凤凰网科技",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "0b25441d40fbf7f7",
+      "title": "M3到M4，MiniMax闫俊杰复盘模型研发挫折与重整 - Sohu",
+      "link": "https://www.sohu.com/a/1111121450_161795?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-06T11:18:06+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "M3到M4，MiniMax闫俊杰复盘模型研发挫折与重整 Sohu",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "36040cc7a01098ad",
+      "title": "可灵AI携手专业动画团队探索高品质长片制作，《疍家风云》在京首映 - 品玩",
+      "link": "https://www.pingwest.com/w/320277",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-06T11:17:57+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "可灵AI携手专业动画团队探索高品质长片制作，《疍家风云》在京首映 品玩",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "31905a62cda59600",
+      "title": "大模型公司MINIMAX延续强势涨超13% 高盛看高至760港元 - 财联社电报",
+      "link": "https://m.cls.cn/detail/2554437",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-06T11:00:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "大模型公司MINIMAX延续强势涨超13% 高盛看高至760港元 财联社电报",
+      "why": "",
+      "tags": [
+        "大模型"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "3952ee326b610b1a",
+      "title": "Anthropic's Two-Speed Story: An India Lab for the Public Good, a Delayed Model for Safety, and a Val - AD HOC NEWS",
+      "link": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/anthropic-s-two-speed-story-an-india-lab-for-the-public-good-a-delayed-model-for-safety-and-a/70650705",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-06T10:52:47+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Anthropic's Two-Speed Story: An India Lab for the Public Good, a Delayed Model for Safety, and a Val AD HOC NEWS",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "458313c65be1ceb1",
+      "title": "MiniMax创始人回应股价MiniMax创始人称过去一年像短剧 - 新浪财经",
+      "link": "https://finance.sina.com.cn/jjxw/2026-12-06/doc-inkcewfq7252486.shtml",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-06T10:36:38+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "MiniMax创始人回应股价MiniMax创始人称过去一年像短剧 新浪财经",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    }
+  ]
+}
