@@ -1,0 +1,951 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T08:12:49+00:00",
+  "ai": false,
+  "model": "",
+  "sources": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "ok": true,
+      "count": 0,
+      "total": 1447,
+      "error": ""
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "ok": true,
+      "count": 1,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen",
+      "ok": true,
+      "count": 0,
+      "total": 44,
+      "error": ""
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "ok": true,
+      "count": 2,
+      "total": 930,
+      "error": ""
+    },
+    {
+      "id": "nvidia-dev",
+      "name": "NVIDIA Technical Blog",
+      "ok": true,
+      "count": 0,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "hf-papers",
+      "name": "HF Papers 日榜",
+      "ok": true,
+      "count": 14,
+      "total": 22,
+      "error": ""
+    },
+    {
+      "id": "pytorch",
+      "name": "PyTorch Blog",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "simonw",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 3,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "lilianweng",
+      "name": "Lil'Log",
+      "ok": true,
+      "count": 0,
+      "total": 53,
+      "error": ""
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects",
+      "ok": true,
+      "count": 1,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "raschka",
+      "name": "Sebastian Raschka",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "chiphuyen",
+      "name": "Chip Huyen",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-pytorch",
+      "name": "Release · PyTorch",
+      "ok": true,
+      "count": 1,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-triton",
+      "name": "Release · Triton",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-cutlass",
+      "name": "Release · CUTLASS",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-flash-attention",
+      "name": "Release · FlashAttention",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-vllm",
+      "name": "Release · vLLM",
+      "ok": true,
+      "count": 1,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-sglang",
+      "name": "Release · SGLang",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-tensorrt-llm",
+      "name": "Release · TensorRT-LLM",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-diffusers",
+      "name": "Release · Diffusers",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-cuda-python",
+      "name": "Release · cuda-python",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "gnews-labs-en",
+      "name": "新闻 · Anthropic / Mistral / xAI",
+      "ok": true,
+      "count": 23,
+      "total": 99,
+      "error": ""
+    },
+    {
+      "id": "gnews-labs-cn",
+      "name": "新闻 · 国内模型公司",
+      "ok": true,
+      "count": 30,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "ok": true,
+      "count": 3,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "infoq-cn",
+      "name": "InfoQ 中文",
+      "ok": true,
+      "count": 9,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "thonking",
+      "name": "Horace He (thonking)",
+      "ok": true,
+      "count": 0,
+      "total": 6,
+      "error": ""
+    },
+    {
+      "id": "hn-algolia",
+      "name": "Hacker News（100+ 分）",
+      "ok": true,
+      "count": 9,
+      "total": 60,
+      "error": ""
+    },
+    {
+      "id": "karpathy-blog",
+      "name": "Andrej Karpathy 博客",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "eugeneyan",
+      "name": "Eugene Yan",
+      "ok": true,
+      "count": 0,
+      "total": 215,
+      "error": ""
+    },
+    {
+      "id": "importai",
+      "name": "Import AI（Jack Clark）",
+      "ok": true,
+      "count": 1,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "latentspace",
+      "name": "Latent Space",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "semianalysis",
+      "name": "SemiAnalysis",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "meta-ai",
+      "name": "Meta Engineering",
+      "ok": true,
+      "count": 1,
+      "total": 9,
+      "error": ""
+    },
+    {
+      "id": "mistral-news",
+      "name": "Mistral AI",
+      "ok": true,
+      "count": 0,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "bsky-karpathy",
+      "name": "Bluesky · Andrej Karpathy",
+      "ok": true,
+      "count": 0,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "bsky-giffmana",
+      "name": "Bluesky · Lucas Beyer",
+      "ok": true,
+      "count": 0,
+      "total": 22,
+      "error": ""
+    },
+    {
+      "id": "bsky-hardmaru",
+      "name": "Bluesky · hardmaru",
+      "ok": true,
+      "count": 0,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "bsky-swyx",
+      "name": "Bluesky · swyx",
+      "ok": true,
+      "count": 0,
+      "total": 3,
+      "error": ""
+    },
+    {
+      "id": "bsky-pytorch",
+      "name": "Bluesky · PyTorch",
+      "ok": true,
+      "count": 1,
+      "total": 29,
+      "error": ""
+    },
+    {
+      "id": "bsky-clem",
+      "name": "Bluesky · Clem Delangue",
+      "ok": true,
+      "count": 0,
+      "total": 11,
+      "error": ""
+    },
+    {
+      "id": "bsky-natolambert",
+      "name": "Bluesky · Nathan Lambert",
+      "ok": true,
+      "count": 1,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "bsky-rasbt",
+      "name": "Bluesky · Sebastian Raschka",
+      "ok": true,
+      "count": 0,
+      "total": 27,
+      "error": ""
+    },
+    {
+      "id": "bsky-jeffdean",
+      "name": "Bluesky · Jeff Dean",
+      "ok": true,
+      "count": 0,
+      "total": 18,
+      "error": ""
+    },
+    {
+      "id": "hf-trending-new",
+      "name": "HF 热榜新模型",
+      "ok": true,
+      "count": 2,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "gh-new-stars",
+      "name": "GitHub 新星仓库",
+      "ok": true,
+      "count": 1,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "hf-t2v",
+      "name": "HF 热榜 · 文生视频",
+      "ok": true,
+      "count": 1,
+      "total": 17,
+      "error": ""
+    },
+    {
+      "id": "hf-i2v",
+      "name": "HF 热榜 · 图生视频",
+      "ok": true,
+      "count": 0,
+      "total": 19,
+      "error": ""
+    },
+    {
+      "id": "gnews-video-en",
+      "name": "新闻 · 视频生成（英文）",
+      "ok": true,
+      "count": 14,
+      "total": 25,
+      "error": ""
+    },
+    {
+      "id": "gnews-video-cn",
+      "name": "新闻 · 视频生成（中文）",
+      "ok": true,
+      "count": 32,
+      "total": 35,
+      "error": ""
+    },
+    {
+      "id": "gnews-world-en",
+      "name": "新闻 · 世界模型（英文）",
+      "ok": true,
+      "count": 3,
+      "total": 54,
+      "error": ""
+    },
+    {
+      "id": "gnews-world-cn",
+      "name": "新闻 · 世界模型（中文）",
+      "ok": true,
+      "count": 12,
+      "total": 39,
+      "error": ""
+    },
+    {
+      "id": "gh-new-video-world",
+      "name": "GitHub 新仓库 · 视频 / 世界模型",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "arxiv-cscv",
+      "name": "arXiv cs.CV（专题）",
+      "ok": true,
+      "count": 0,
+      "total": 0,
+      "error": ""
+    },
+    {
+      "id": "arxiv-csro",
+      "name": "arXiv cs.RO（专题）",
+      "ok": true,
+      "count": 0,
+      "total": 0,
+      "error": ""
+    }
+  ],
+  "counts": {
+    "high": 10,
+    "medium": 20,
+    "low": 0
+  },
+  "items": [
+    {
+      "id": "4110d1e3c373ec72",
+      "title": "阿里发布HappyWan视频大模型：单次生成45秒， 超越Seedance 2.5_财经报道_财经 - 证券之星",
+      "link": "https://wap.stockstar.com/detail/IG2026120800021769",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-08T07:23:30+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "阿里发布HappyWan视频大模型：单次生成45秒， 超越Seedance 2.5_财经报道_财经 证券之星",
+      "why": "",
+      "tags": [
+        "大模型"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "b887e0335879ba19",
+      "title": "阿里巴巴发布新一代视频生成大模型 - 21财经",
+      "link": "https://www.21jingji.com/article/20261208/herald/f647b1c82a6207c49b35b5c60ff42433.html",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-08T07:10:00+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "阿里巴巴发布新一代视频生成大模型 21财经",
+      "why": "",
+      "tags": [
+        "大模型",
+        "视频生成"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "7dbe4e24a1d817da",
+      "title": "MiniMax开源MFlashKV，让SSD承担长任务的缓存存储 - 动点科技",
+      "link": "https://cn.technode.com/post/2026-12-08/minimax-mflashkv-open-source-ssd-cache/",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-08T06:11:00+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "MiniMax开源MFlashKV，让SSD承担长任务的缓存存储 动点科技",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "16cd90128b762448",
+      "title": "阿里巴巴发布视频生成模型HappyWan12月8日，阿里巴巴发布新一代视频生成大模型HappyWan… - 禁闻网",
+      "link": "https://www.bannedbook.org/bnews/itnews/20261208/2389233.html",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-08T05:59:00+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "阿里巴巴发布视频生成模型HappyWan12月8日，阿里巴巴发布新一代视频生成大模型HappyWan… 禁闻网",
+      "why": "",
+      "tags": [
+        "生成模型",
+        "大模型",
+        "视频生成"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "a28ca9c49789f69a",
+      "title": "AI 视频生成45 秒成片，参考素材能喂70 个，离直接发又近了一步|HappyWan|阿里|视频生成模型_新浪新闻 - 新浪网",
+      "link": "https://www.sina.cn/news/detail/5373818849200782.html",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-08T03:48:00+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "AI 视频生成45 秒成片，参考素材能喂70 个，离直接发又近了一步|HappyWan|阿里|视频生成模型_新浪新闻 新浪网",
+      "why": "",
+      "tags": [
+        "生成模型",
+        "视频生成"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "152a73a446f8d078",
+      "title": "Vidu S3 Unveiled With Open-Source Real-Time AI Models - www.tokenpost.com",
+      "link": "https://www.tokenpost.com/news/technology/70889",
+      "source": "新闻 · 视频生成（英文）",
+      "source_id": "gnews-video-en",
+      "published": "2026-12-08T03:45:00+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "Vidu S3 Unveiled With Open-Source Real-Time AI Models www.tokenpost.com",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "ed93d9b3db4769d4",
+      "title": "SkyProduction与阿里联合首发接入全新旗舰视频生成模型HappyWan|昆仑万维|Qwen|千问|工作台|创作者_手机新浪网 - 新浪财经_金融信息服务商",
+      "link": "https://finance.sina.cn/2026-12-08/detail-inkckpfy2949505.d.html?vt=4&pos=108&his=0",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-08T03:37:10+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "SkyProduction与阿里联合首发接入全新旗舰视频生成模型HappyWan|昆仑万维|Qwen|千问|工作台|创作者_手机新浪网 新浪财经_金融信息服务商",
+      "why": "",
+      "tags": [
+        "生成模型",
+        "视频生成"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "61ff1b37e6bd0b64",
+      "title": "MiniMax开源SSD推理方案：算力成本喊出降99％ - BT财经",
+      "link": "https://businesstimescn.com/articles/634691.html",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-08T03:10:32+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "MiniMax开源SSD推理方案：算力成本喊出降99％ BT财经",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "e58ac07f6ea5f6f7",
+      "title": "阿里巴巴视频生成大模型HappyWan发布，45秒视频一次性直出，最低价0.3元/秒|标准版|价格|材质|皮肤|方言_手机新浪网 - 新浪财经_金融信息服务商",
+      "link": "https://finance.sina.cn/2026-12-08/detail-inkckpft3106674.d.html?vt=4&pos=108&his=0",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-08T02:57:59+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "阿里巴巴视频生成大模型HappyWan发布，45秒视频一次性直出，最低价0.3元/秒|标准版|价格|材质|皮肤|方言_手机新浪网 新浪财经_金融信息服务商",
+      "why": "",
+      "tags": [
+        "大模型",
+        "视频生成"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "e0a193af4ecbb532",
+      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "link": "https://www.qbitai.com/2026/12/515914.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "published": "2026-12-08T02:50:12+00:00",
+      "category": "industry",
+      "priority": "high",
+      "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+      "why": "",
+      "tags": [
+        "多模态"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "c2a49f8d0ccda2dd",
+      "title": "Agent不下班，服务器不能只拼峰值：HPE ProLiant Gen13开始算“长期稳定+Token经济”",
+      "link": "https://www.infoq.cn/article/JQNQkMy5oOPLO8q1CjbH",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-12-08T16:02:43+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "7af09d7b8b750948",
+      "title": "AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京",
+      "link": "https://www.infoq.cn/article/eKxYqr30hqcMN2NLGf2g",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-12-08T15:00:00+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "5283c4ae7c88e862",
+      "title": "使用Amazon Bedrock AgentCore可观察性优化生产代理",
+      "link": "https://www.infoq.cn/article/IZvINEkLzbW61GYEWYfR",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-12-08T14:52:41+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "c00e2b4376c30fb4",
+      "title": "AGENTCOST02-BP02 通过高效的提示工程优化成本令牌消耗",
+      "link": "https://www.infoq.cn/article/GjsXfPHYx1ArQwQCmJix",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-12-08T14:41:04+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "e7a28c2aa9264dc0",
+      "title": "从给人用到给 Agent 用，OpenCloudOS 如何重做 AI 时代的 OS？",
+      "link": "https://www.infoq.cn/article/m8S12ZOpLQAYHG1LZ7wE",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-12-08T14:18:16+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "c73f4d885a11d1b4",
+      "title": "GPU 没凑齐，训练就先等？KubeRay 如何借助 Kubernetes 调度器让一组 Pod 一起启动",
+      "link": "https://www.infoq.cn/article/lgTyMLzTRCiI008NNck2",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-12-08T12:00:00+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "gpu"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "141fc9053916a082",
+      "title": "Tecan Is Up 96% in 2026, Helped in Part by an Anthropic Link - FourWeekMBA",
+      "link": "https://fourweekmba.com/ai-tecan-up-96-in-2026-helped-in-part-by-an-anthropic-link/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-08T07:54:58+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Tecan Is Up 96% in 2026, Helped in Part by an Anthropic Link FourWeekMBA",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "3b7bd33b95dc6bb0",
+      "title": "摩尔线程2万卡GPU集群全部点亮，单体智算交付规模上台阶- 创新 - Forbes China",
+      "link": "https://www.forbeschina.com/innovation/innovation/72480",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-08T07:11:59+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "摩尔线程2万卡GPU集群全部点亮，单体智算交付规模上台阶- 创新 Forbes China",
+      "why": "",
+      "tags": [
+        "gpu"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "97ae171ec4077087",
+      "title": "TCS Selected As Systems Integrator To Bring Mistral’S Crash Dynamics Model To Global Auto-Makers - TradingView",
+      "link": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47I23V:0",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-08T06:55:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "TCS Selected As Systems Integrator To Bring Mistral’S Crash Dynamics Model To Global Auto-Makers TradingView",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "0c5c5bc2f3d0da0e",
+      "title": "昆仑万维(300418.SZ)：公司Matrix-Game系列游戏世界模型持续迭代更新_公司新闻_财经 - 证券之星",
+      "link": "https://wap.stockstar.com/detail/IG2026120800020504",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-08T06:28:23+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "昆仑万维(300418.SZ)：公司Matrix-Game系列游戏世界模型持续迭代更新_公司新闻_财经 证券之星",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "41bc669515dd3a9d",
+      "title": "TCS selected as first systems integrator for Mistral's Crash Dynamics model - scanx.trade",
+      "link": "https://scanx.trade/stock-market-news/companies/tcs-selected-first-systems-integrator-mistral-s-crash-dynamics-model/58255690",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-08T06:13:39+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "TCS selected as first systems integrator for Mistral's Crash Dynamics model scanx.trade",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "148bcaa6503c351d",
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "link": "https://www.qbitai.com/2026/12/515954.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "published": "2026-12-08T05:59:40+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "87美元搓出复杂3D大作",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "aacb64df29ced20a",
+      "title": "Anthropic CEO says he would pause AI development if China joins verifiable global halt - 디지털투데이",
+      "link": "https://www.digitaltoday.co.kr/en/view/136529/anthropic-ceo-says-he-would-pause-ai-development-if-china-joins-verifiable-global-halt",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-08T04:27:05+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Anthropic CEO says he would pause AI development if China joins verifiable global halt 디지털투데이",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "f262333a61d87955",
+      "title": "Alibaba vs ByteDance's Seedance: Intensifying Competition for Global Business Growth - 36Kr",
+      "link": "https://eu.36kr.com/en/p/4102873354819207",
+      "source": "新闻 · 视频生成（英文）",
+      "source_id": "gnews-video-en",
+      "published": "2026-12-08T03:34:53+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Alibaba vs ByteDance's Seedance: Intensifying Competition for Global Business Growth 36Kr",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "13803d1deb81d003",
+      "title": "港股大模型相关个股走强 智谱涨超13% - 东方财富网",
+      "link": "https://finance.eastmoney.com/a/202612083949884083.html",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-08T03:25:19+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "港股大模型相关个股走强 智谱涨超13% 东方财富网",
+      "why": "",
+      "tags": [
+        "大模型"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "f36fd106caef1796",
+      "title": "DeepSeek再投一家机器人公司，大模型厂商集体盯上具身智能 - 财联社",
+      "link": "https://www.cls.cn/detail/2555847",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-08T03:13:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "DeepSeek再投一家机器人公司，大模型厂商集体盯上具身智能 财联社",
+      "why": "",
+      "tags": [
+        "大模型"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "80a05e3cbf787b8b",
+      "title": "阿里来跟字节的Seedance抢生意了 - 36Kr",
+      "link": "http://www.36kr.com/p/4102873354819207",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-08T02:55:16+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "阿里来跟字节的Seedance抢生意了 36Kr",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "c4ea2781bce1e27d",
+      "title": "Nvidia, Microsoft, OpenAI join hands to connect AI agents, invite others to join consortium - ETHRWorld.com",
+      "link": "https://hr.economictimes.indiatimes.com/news/trends/nvidia-microsoft-openai-join-hands-to-connect-ai-agents-invite-others-to-join-consortium/136546190?utm_source=top_story&utm_medium=latestNews",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-08T02:45:49+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Nvidia, Microsoft, OpenAI join hands to connect AI agents, invite others to join consortium ETHRWorld.com",
+      "why": "",
+      "tags": [
+        "agent",
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "5bae8d2ecd3f2829",
+      "title": "Anthropic pushes AI guardrails as EU readies rogue-agent probe - Yahoo Finance",
+      "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-pushes-ai-guardrails-eu-023700049.html",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-08T02:37:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Anthropic pushes AI guardrails as EU readies rogue-agent probe Yahoo Finance",
+      "why": "",
+      "tags": [
+        "agent",
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "37514c5e10060cbb",
+      "title": "Alibaba unveils HappyWan AI video model with up to 45 seconds of video generation in a single run - TechNode",
+      "link": "https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/",
+      "source": "新闻 · 视频生成（英文）",
+      "source_id": "gnews-video-en",
+      "published": "2026-12-08T02:35:28+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Alibaba unveils HappyWan AI video model with up to 45 seconds of video generation in a single run TechNode",
+      "why": "",
+      "tags": [
+        "video generation"
+      ],
+      "tracks": [
+        "video"
+      ]
+    }
+  ]
+}
