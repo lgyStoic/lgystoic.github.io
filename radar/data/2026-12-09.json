@@ -1,0 +1,966 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:41:20+00:00",
+  "ai": false,
+  "model": "",
+  "sources": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "ok": true,
+      "count": 3,
+      "total": 1450,
+      "error": ""
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "ok": true,
+      "count": 2,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen",
+      "ok": true,
+      "count": 0,
+      "total": 44,
+      "error": ""
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "ok": true,
+      "count": 1,
+      "total": 930,
+      "error": ""
+    },
+    {
+      "id": "nvidia-dev",
+      "name": "NVIDIA Technical Blog",
+      "ok": true,
+      "count": 2,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "hf-papers",
+      "name": "HF Papers 日榜",
+      "ok": true,
+      "count": 18,
+      "total": 22,
+      "error": ""
+    },
+    {
+      "id": "pytorch",
+      "name": "PyTorch Blog",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "simonw",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 0,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "lilianweng",
+      "name": "Lil'Log",
+      "ok": true,
+      "count": 0,
+      "total": 53,
+      "error": ""
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "raschka",
+      "name": "Sebastian Raschka",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "chiphuyen",
+      "name": "Chip Huyen",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-pytorch",
+      "name": "Release · PyTorch",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-triton",
+      "name": "Release · Triton",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-cutlass",
+      "name": "Release · CUTLASS",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-flash-attention",
+      "name": "Release · FlashAttention",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-vllm",
+      "name": "Release · vLLM",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-sglang",
+      "name": "Release · SGLang",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-tensorrt-llm",
+      "name": "Release · TensorRT-LLM",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-diffusers",
+      "name": "Release · Diffusers",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-cuda-python",
+      "name": "Release · cuda-python",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "gnews-labs-en",
+      "name": "新闻 · Anthropic / Mistral / xAI",
+      "ok": true,
+      "count": 20,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "gnews-labs-cn",
+      "name": "新闻 · 国内模型公司",
+      "ok": true,
+      "count": 16,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "ok": true,
+      "count": 1,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "infoq-cn",
+      "name": "InfoQ 中文",
+      "ok": true,
+      "count": 9,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "thonking",
+      "name": "Horace He (thonking)",
+      "ok": true,
+      "count": 0,
+      "total": 6,
+      "error": ""
+    },
+    {
+      "id": "hn-algolia",
+      "name": "Hacker News（100+ 分）",
+      "ok": true,
+      "count": 4,
+      "total": 60,
+      "error": ""
+    },
+    {
+      "id": "karpathy-blog",
+      "name": "Andrej Karpathy 博客",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "eugeneyan",
+      "name": "Eugene Yan",
+      "ok": true,
+      "count": 0,
+      "total": 215,
+      "error": ""
+    },
+    {
+      "id": "importai",
+      "name": "Import AI（Jack Clark）",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "latentspace",
+      "name": "Latent Space",
+      "ok": true,
+      "count": 2,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "semianalysis",
+      "name": "SemiAnalysis",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "meta-ai",
+      "name": "Meta Engineering",
+      "ok": true,
+      "count": 0,
+      "total": 9,
+      "error": ""
+    },
+    {
+      "id": "mistral-news",
+      "name": "Mistral AI",
+      "ok": true,
+      "count": 0,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "bsky-karpathy",
+      "name": "Bluesky · Andrej Karpathy",
+      "ok": true,
+      "count": 0,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "bsky-giffmana",
+      "name": "Bluesky · Lucas Beyer",
+      "ok": true,
+      "count": 0,
+      "total": 22,
+      "error": ""
+    },
+    {
+      "id": "bsky-hardmaru",
+      "name": "Bluesky · hardmaru",
+      "ok": true,
+      "count": 1,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "bsky-swyx",
+      "name": "Bluesky · swyx",
+      "ok": true,
+      "count": 0,
+      "total": 3,
+      "error": ""
+    },
+    {
+      "id": "bsky-pytorch",
+      "name": "Bluesky · PyTorch",
+      "ok": true,
+      "count": 1,
+      "total": 29,
+      "error": ""
+    },
+    {
+      "id": "bsky-clem",
+      "name": "Bluesky · Clem Delangue",
+      "ok": true,
+      "count": 0,
+      "total": 11,
+      "error": ""
+    },
+    {
+      "id": "bsky-natolambert",
+      "name": "Bluesky · Nathan Lambert",
+      "ok": true,
+      "count": 2,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "bsky-rasbt",
+      "name": "Bluesky · Sebastian Raschka",
+      "ok": true,
+      "count": 0,
+      "total": 27,
+      "error": ""
+    },
+    {
+      "id": "bsky-jeffdean",
+      "name": "Bluesky · Jeff Dean",
+      "ok": true,
+      "count": 0,
+      "total": 18,
+      "error": ""
+    },
+    {
+      "id": "hf-trending-new",
+      "name": "HF 热榜新模型",
+      "ok": true,
+      "count": 3,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "gh-new-stars",
+      "name": "GitHub 新星仓库",
+      "ok": true,
+      "count": 1,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "hf-t2v",
+      "name": "HF 热榜 · 文生视频",
+      "ok": true,
+      "count": 2,
+      "total": 19,
+      "error": ""
+    },
+    {
+      "id": "hf-i2v",
+      "name": "HF 热榜 · 图生视频",
+      "ok": true,
+      "count": 0,
+      "total": 17,
+      "error": ""
+    },
+    {
+      "id": "gnews-video-en",
+      "name": "新闻 · 视频生成（英文）",
+      "ok": true,
+      "count": 11,
+      "total": 24,
+      "error": ""
+    },
+    {
+      "id": "gnews-video-cn",
+      "name": "新闻 · 视频生成（中文）",
+      "ok": true,
+      "count": 48,
+      "total": 77,
+      "error": ""
+    },
+    {
+      "id": "gnews-world-en",
+      "name": "新闻 · 世界模型（英文）",
+      "ok": true,
+      "count": 7,
+      "total": 59,
+      "error": ""
+    },
+    {
+      "id": "gnews-world-cn",
+      "name": "新闻 · 世界模型（中文）",
+      "ok": true,
+      "count": 23,
+      "total": 57,
+      "error": ""
+    },
+    {
+      "id": "gh-new-video-world",
+      "name": "GitHub 新仓库 · 视频 / 世界模型",
+      "ok": true,
+      "count": 1,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "arxiv-cscv",
+      "name": "arXiv cs.CV（专题）",
+      "ok": true,
+      "count": 41,
+      "total": 339,
+      "error": ""
+    },
+    {
+      "id": "arxiv-csro",
+      "name": "arXiv cs.RO（专题）",
+      "ok": true,
+      "count": 10,
+      "total": 165,
+      "error": ""
+    }
+  ],
+  "counts": {
+    "high": 10,
+    "medium": 20,
+    "low": 0
+  },
+  "items": [
+    {
+      "id": "68ca408cff441cb7",
+      "title": "AgentCore 现已推出代理质量优化功能，目前处于预览阶段",
+      "link": "https://www.infoq.cn/article/ruCp5dFRECoLSTqSI3d9",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-12-09T11:31:29+00:00",
+      "category": "industry",
+      "priority": "high",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "agent",
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "f06b65197ed25570",
+      "title": "Amazon Bedrock AgentCore Identity 正式推出：为 AI Agent 规模化应用提供身份安全保障",
+      "link": "https://www.infoq.cn/article/CaeqbkGbTJ8qbeHOBdeI",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-12-09T11:31:23+00:00",
+      "category": "industry",
+      "priority": "high",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "b04d75115e99ad59",
+      "title": "首个为物理智能体原生设计的世界动作模型，大晓机器人开源开悟世界模型 3.2 - 潮起网",
+      "link": "https://www.ichaoqi.com/caijing/2026/1209/91681.html",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-09T06:44:36+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "首个为物理智能体原生设计的世界动作模型，大晓机器人开源开悟世界模型 3.2 潮起网",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "aa3fc88836b6e411",
+      "title": "大晓机器人开源开悟世界模型3.2 宇树G1倒咖啡成功率70% - 观点网",
+      "link": "https://www.guandian.cn/article/20261209/639679.html",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-09T06:19:03+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "大晓机器人开源开悟世界模型3.2 宇树G1倒咖啡成功率70% 观点网",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "23e93d1d7a40012e",
+      "title": "大晓机器人发布并开源开悟世界模型3.2 - 富途牛牛",
+      "link": "https://news.futunn.com/flash/1006869593/daxiao-robotics-has-released-and-open-sourced-the-kaiwu-world",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-09T05:52:26+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "大晓机器人发布并开源开悟世界模型3.2 富途牛牛",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "b939335e20455777",
+      "title": "大晓机器人发布并开源开悟世界模型3.2 - 证券之星",
+      "link": "http://stock.stockstar.com/IG2026120900020753.shtml",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-09T05:47:38+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "大晓机器人发布并开源开悟世界模型3.2 证券之星",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "15104d2bd355b450",
+      "title": "Plan2Stream: Real-Time Long Audio-Video Generation with Continuous Planning",
+      "link": "https://arxiv.org/abs/2612.12018",
+      "source": "arXiv cs.CV（专题）",
+      "source_id": "arxiv-cscv",
+      "published": "2026-12-09T05:00:00+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "arXiv:2612.12018v1 Announce Type: new Abstract: Streaming generation faces a trade-off: larger temporal chunks can improve temporal coherence, while smaller…",
+      "why": "",
+      "tags": [
+        "video generation",
+        "latency"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "9bcef81c05750c91",
+      "title": "RfM: Zero-Shot Rigging from Video Diffusion Models",
+      "link": "https://arxiv.org/abs/2612.12264",
+      "source": "arXiv cs.CV（专题）",
+      "source_id": "arxiv-cscv",
+      "published": "2026-12-09T05:00:00+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "arXiv:2612.12264v1 Announce Type: new Abstract: We present Rig-from-Motion (RfM), a zero-shot framework that rigs a static 3D mesh using motion priors from a…",
+      "why": "",
+      "tags": [
+        "diffusion",
+        "3D"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "97cfd997ce09bdbe",
+      "title": "ARMem: Autoregressive Latent Memory for Streaming Video Generation",
+      "link": "https://arxiv.org/abs/2612.12341",
+      "source": "arXiv cs.CV（专题）",
+      "source_id": "arxiv-cscv",
+      "published": "2026-12-09T05:00:00+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "arXiv:2612.12341v1 Announce Type: new Abstract: Long-horizon autoregressive (AR) video generation requires compact memory that preserves persistent information…",
+      "why": "",
+      "tags": [
+        "video generation",
+        "latent"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "3de75d767cad3976",
+      "title": "Hybrid3D-RL: Hybrid-Space Reinforcement Learning for High-Fidelity 3D Generation",
+      "link": "https://arxiv.org/abs/2612.12430",
+      "source": "arXiv cs.CV（专题）",
+      "source_id": "arxiv-cscv",
+      "published": "2026-12-09T05:00:00+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "arXiv:2612.12430v1 Announce Type: new Abstract: Reinforcement-learning post-training has become a standard approach for improving image and video generation,…",
+      "why": "",
+      "tags": [
+        "video generation",
+        "3d generation",
+        "image generation",
+        "reinforcement learning"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "97a1a1a27e8a1be3",
+      "title": "从使用插件到创造插件，体验 JiuwenAgentOS 的自我扩展能力",
+      "link": "https://www.infoq.cn/article/w5ANeToYmfJ3vmkF2WGJ",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-12-09T15:25:31+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "3a0cedc5d04720de",
+      "title": "从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+      "link": "https://www.infoq.cn/article/VoTkApP0QAOtEV39F1xr",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-12-09T15:00:00+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "c2a2e493c6c8ac45",
+      "title": "AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+      "link": "https://www.infoq.cn/article/xO2db4iKuCfm1XISKOBh",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-12-09T14:08:00+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "agent",
+        "agentic"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "b93e05c732fc3ba7",
+      "title": "基于 Amazon Bedrock AgentCore，SailPoint 如何实现 AI Agent 的身份安全治理",
+      "link": "https://www.infoq.cn/article/4f6lMwhr64pRY1hEo9FZ",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-12-09T14:07:45+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "8d6aed60a10cb651",
+      "title": "当 Agent 轨迹成为核心数据：蚂蚁 Stargazer 数据引擎实践｜AICon北京",
+      "link": "https://www.infoq.cn/article/1aiAhllDfNvmrdI7eAmg",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-12-09T10:00:00+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "ebb6e256d141b409",
+      "title": "合兵力攻！阿里推HappyWan：视频模型混战，高性价比能否弯道超车？ - https://www.mrjjxw.com/",
+      "link": "https://www.mrjjxw.com/articles/2026-12-09/4673600.html",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-09T07:32:05+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "合兵力攻！阿里推HappyWan：视频模型混战，高性价比能否弯道超车？ https://www.mrjjxw.com/",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "583269dfb3e07164",
+      "title": "WeRide Unveils GENESIS 2.0 World Model to Advance Physical AI Simulation for Autonomous Driving - Quiver Quantitative",
+      "link": "https://www.quiverquant.com/news/WeRide+Unveils+GENESIS+2.0+World+Model+to+Advance+Physical+AI+Simulation+for+Autonomous+Driving",
+      "source": "新闻 · 世界模型（英文）",
+      "source_id": "gnews-world-en",
+      "published": "2026-12-09T07:30:00+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "WeRide Unveils GENESIS 2.0 World Model to Advance Physical AI Simulation for Autonomous Driving Quiver Quantitative",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "889b0b796f98d245",
+      "title": "[Brokerage Focus] Zheshang Securities Maintains \"Buy\" Rating on Kuaishou, Bullish on Kling AI Commercialization Potential - Moomoo",
+      "link": "https://www.moomoo.com/news/post/1007056269/brokerage-focus-zheshang-securities-maintains-buy-rating-on-kuaishou-bullish",
+      "source": "新闻 · 视频生成（英文）",
+      "source_id": "gnews-video-en",
+      "published": "2026-12-09T05:56:24+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "[Brokerage Focus] Zheshang Securities Maintains \"Buy\" Rating on Kuaishou, Bullish on Kling AI Commercialization Potential Moomoo",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "60ab659ace982554",
+      "title": "Excited to share AutoSim from our team at #NeurIPS2026! Instead of fitting black-box neural weights to physics data, Aut",
+      "link": "https://bsky.app/profile/hardmaru.bsky.social/post/3n47mpcjlr22b",
+      "source": "Bluesky · hardmaru",
+      "source_id": "bsky-hardmaru",
+      "published": "2026-12-09T05:23:00+00:00",
+      "category": "people",
+      "priority": "medium",
+      "summary": "Excited to share AutoSim from our team at #NeurIPS2026! Instead of fitting black-box neural weights to physics data, AutoSim uses coding agents + open-ended…",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "5aecd1d2765fcf18",
+      "title": "Born of the Tide Showcases a New Hybrid Approach to Animated Feature Production with Kling AI - DagangNews",
+      "link": "https://www.dagangnews.com/article/english/born-tide-showcases-new-hybrid-approach-animated-feature-production-kling-ai-79073",
+      "source": "新闻 · 视频生成（英文）",
+      "source_id": "gnews-video-en",
+      "published": "2026-12-09T05:17:35+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Born of the Tide Showcases a New Hybrid Approach to Animated Feature Production with Kling AI DagangNews",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "658ca18ab6f64db6",
+      "title": "CoWorld: Expanding World Modeling to Diverse and Realistic Multi-Agent Environments",
+      "link": "https://arxiv.org/abs/2612.11927",
+      "source": "arXiv cs.CV（专题）",
+      "source_id": "arxiv-cscv",
+      "published": "2026-12-09T05:00:00+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "arXiv:2612.11927v1 Announce Type: new Abstract: Video world models hold strong promise for physical AI, interactive simulation, and human-AI collaboration, yet…",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "f15208e753082e62",
+      "title": "AGT: Amodal 4D Reconstruction from Obstructed Driving Videos",
+      "link": "https://arxiv.org/abs/2612.12136",
+      "source": "arXiv cs.CV（专题）",
+      "source_id": "arxiv-cscv",
+      "published": "2026-12-09T05:00:00+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "arXiv:2612.12136v1 Announce Type: new Abstract: With the recent advancement of 4D Gaussian Splatting (4DGS) reconstruction, autonomous driving policies are…",
+      "why": "",
+      "tags": [
+        "transformer"
+      ],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "f21754cba7a23da7",
+      "title": "MotionID: Motion-Aware Identity Anchoring for Identity-Preserving Video Generation",
+      "link": "https://arxiv.org/abs/2612.12409",
+      "source": "arXiv cs.CV（专题）",
+      "source_id": "arxiv-cscv",
+      "published": "2026-12-09T05:00:00+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "arXiv:2612.12409v1 Announce Type: new Abstract: Identity-preserving video generation (IPVG) requires synthesizing prompt-aligned videos while maintaining a…",
+      "why": "",
+      "tags": [
+        "video generation"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "d2a76eb1e9934da2",
+      "title": "Truth from Dreams: Reconciling Generated and Real Views for Monocular Dynamic Gaussian Splatting",
+      "link": "https://arxiv.org/abs/2612.12859",
+      "source": "arXiv cs.CV（专题）",
+      "source_id": "arxiv-cscv",
+      "published": "2026-12-09T05:00:00+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "arXiv:2612.12859v1 Announce Type: new Abstract: Monocular dynamic reconstruction is severely ill-posed, as each dynamic region is observed from a single…",
+      "why": "",
+      "tags": [
+        "video generation"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "476b1b4477cd05f2",
+      "title": "MoBridge: Learning Transferable Latent Actions for Cross-Embodiment World Modeling",
+      "link": "https://arxiv.org/abs/2612.13011",
+      "source": "arXiv cs.CV（专题）",
+      "source_id": "arxiv-cscv",
+      "published": "2026-12-09T05:00:00+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "arXiv:2612.13011v1 Announce Type: new Abstract: Transferring manipulation motion between human hands and robot arms requires preserving movement while adapting…",
+      "why": "",
+      "tags": [
+        "latent"
+      ],
+      "tracks": [
+        "video",
+        "world"
+      ]
+    },
+    {
+      "id": "0cd6d5d89445e7b8",
+      "title": "ExoRoute: Activity-Aware Exocentric Conditioning for Exocentric-to-Egocentric Video Generation",
+      "link": "https://arxiv.org/abs/2612.13049",
+      "source": "arXiv cs.CV（专题）",
+      "source_id": "arxiv-cscv",
+      "published": "2026-12-09T05:00:00+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "arXiv:2612.13049v1 Announce Type: new Abstract: Exocentric-to-egocentric video generation aims to synthesize first-person videos from corresponding…",
+      "why": "",
+      "tags": [
+        "video generation"
+      ],
+      "tracks": [
+        "video",
+        "world"
+      ]
+    },
+    {
+      "id": "126c21a4261fb6f6",
+      "title": "L4Re:Low-Rank Motion Fields for Pose-Free Reconstruction of Editable 4D Gaussian Assets",
+      "link": "https://arxiv.org/abs/2612.13131",
+      "source": "arXiv cs.CV（专题）",
+      "source_id": "arxiv-cscv",
+      "published": "2026-12-09T05:00:00+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "arXiv:2612.13131v1 Announce Type: new Abstract: Reconstructing renderable 4D scenes from videos with unknown camera poses is challenging because camera…",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "e65b94d5f6e6e550",
+      "title": "ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models",
+      "link": "https://arxiv.org/abs/2612.13170",
+      "source": "arXiv cs.CV（专题）",
+      "source_id": "arxiv-cscv",
+      "published": "2026-12-09T05:00:00+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "arXiv:2612.13170v1 Announce Type: new Abstract: World models learn real-world causal dynamics from action-conditioned videos…",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "bac01f79fc482d47",
+      "title": "WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis",
+      "link": "https://arxiv.org/abs/2612.13258",
+      "source": "arXiv cs.CV（专题）",
+      "source_id": "arxiv-cscv",
+      "published": "2026-12-09T05:00:00+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "arXiv:2612.13258v1 Announce Type: new Abstract: World modeling is increasingly pursued across diverse model paradigms, including general world models, world…",
+      "why": "",
+      "tags": [
+        "video generation"
+      ],
+      "tracks": [
+        "video",
+        "world"
+      ]
+    },
+    {
+      "id": "2a365f3fe386701c",
+      "title": "Robust, Then Precise: Making Video Models Great Point Trackers",
+      "link": "https://arxiv.org/abs/2612.13468",
+      "source": "arXiv cs.CV（专题）",
+      "source_id": "arxiv-cscv",
+      "published": "2026-12-09T05:00:00+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "arXiv:2612.13468v1 Announce Type: new Abstract: Video models can now generate remarkably complex motion and plausible dynamic scenes, yet such motion remains…",
+      "why": "",
+      "tags": [
+        "diffusion"
+      ],
+      "tracks": [
+        "video"
+      ]
+    }
+  ]
+}
