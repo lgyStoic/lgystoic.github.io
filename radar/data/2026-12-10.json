@@ -1,0 +1,936 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-09T16:27:10+00:00",
+  "ai": false,
+  "model": "",
+  "sources": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "ok": true,
+      "count": 1,
+      "total": 1451,
+      "error": ""
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "ok": true,
+      "count": 1,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen",
+      "ok": true,
+      "count": 0,
+      "total": 44,
+      "error": ""
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "ok": true,
+      "count": 1,
+      "total": 931,
+      "error": ""
+    },
+    {
+      "id": "nvidia-dev",
+      "name": "NVIDIA Technical Blog",
+      "ok": true,
+      "count": 0,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "hf-papers",
+      "name": "HF Papers 日榜",
+      "ok": true,
+      "count": 11,
+      "total": 33,
+      "error": ""
+    },
+    {
+      "id": "pytorch",
+      "name": "PyTorch Blog",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "simonw",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 0,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "lilianweng",
+      "name": "Lil'Log",
+      "ok": true,
+      "count": 0,
+      "total": 53,
+      "error": ""
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "raschka",
+      "name": "Sebastian Raschka",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "chiphuyen",
+      "name": "Chip Huyen",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-pytorch",
+      "name": "Release · PyTorch",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-triton",
+      "name": "Release · Triton",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-cutlass",
+      "name": "Release · CUTLASS",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-flash-attention",
+      "name": "Release · FlashAttention",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-vllm",
+      "name": "Release · vLLM",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-sglang",
+      "name": "Release · SGLang",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-tensorrt-llm",
+      "name": "Release · TensorRT-LLM",
+      "ok": true,
+      "count": 1,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-diffusers",
+      "name": "Release · Diffusers",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-cuda-python",
+      "name": "Release · cuda-python",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "gnews-labs-en",
+      "name": "新闻 · Anthropic / Mistral / xAI",
+      "ok": true,
+      "count": 12,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "gnews-labs-cn",
+      "name": "新闻 · 国内模型公司",
+      "ok": true,
+      "count": 14,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "ok": true,
+      "count": 2,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "infoq-cn",
+      "name": "InfoQ 中文",
+      "ok": true,
+      "count": 1,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "thonking",
+      "name": "Horace He (thonking)",
+      "ok": true,
+      "count": 0,
+      "total": 6,
+      "error": ""
+    },
+    {
+      "id": "hn-algolia",
+      "name": "Hacker News（100+ 分）",
+      "ok": true,
+      "count": 1,
+      "total": 60,
+      "error": ""
+    },
+    {
+      "id": "karpathy-blog",
+      "name": "Andrej Karpathy 博客",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "eugeneyan",
+      "name": "Eugene Yan",
+      "ok": true,
+      "count": 0,
+      "total": 215,
+      "error": ""
+    },
+    {
+      "id": "importai",
+      "name": "Import AI（Jack Clark）",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "latentspace",
+      "name": "Latent Space",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "semianalysis",
+      "name": "SemiAnalysis",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "meta-ai",
+      "name": "Meta Engineering",
+      "ok": true,
+      "count": 0,
+      "total": 9,
+      "error": ""
+    },
+    {
+      "id": "mistral-news",
+      "name": "Mistral AI",
+      "ok": true,
+      "count": 0,
+      "total": 99,
+      "error": ""
+    },
+    {
+      "id": "bsky-karpathy",
+      "name": "Bluesky · Andrej Karpathy",
+      "ok": true,
+      "count": 0,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "bsky-giffmana",
+      "name": "Bluesky · Lucas Beyer",
+      "ok": true,
+      "count": 0,
+      "total": 22,
+      "error": ""
+    },
+    {
+      "id": "bsky-hardmaru",
+      "name": "Bluesky · hardmaru",
+      "ok": true,
+      "count": 0,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "bsky-swyx",
+      "name": "Bluesky · swyx",
+      "ok": true,
+      "count": 0,
+      "total": 3,
+      "error": ""
+    },
+    {
+      "id": "bsky-pytorch",
+      "name": "Bluesky · PyTorch",
+      "ok": true,
+      "count": 0,
+      "total": 29,
+      "error": ""
+    },
+    {
+      "id": "bsky-clem",
+      "name": "Bluesky · Clem Delangue",
+      "ok": true,
+      "count": 0,
+      "total": 11,
+      "error": ""
+    },
+    {
+      "id": "bsky-natolambert",
+      "name": "Bluesky · Nathan Lambert",
+      "ok": true,
+      "count": 0,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "bsky-rasbt",
+      "name": "Bluesky · Sebastian Raschka",
+      "ok": true,
+      "count": 0,
+      "total": 27,
+      "error": ""
+    },
+    {
+      "id": "bsky-jeffdean",
+      "name": "Bluesky · Jeff Dean",
+      "ok": true,
+      "count": 0,
+      "total": 18,
+      "error": ""
+    },
+    {
+      "id": "hf-trending-new",
+      "name": "HF 热榜新模型",
+      "ok": true,
+      "count": 3,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "gh-new-stars",
+      "name": "GitHub 新星仓库",
+      "ok": false,
+      "count": 0,
+      "total": 0,
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "id": "hf-t2v",
+      "name": "HF 热榜 · 文生视频",
+      "ok": true,
+      "count": 0,
+      "total": 18,
+      "error": ""
+    },
+    {
+      "id": "hf-i2v",
+      "name": "HF 热榜 · 图生视频",
+      "ok": true,
+      "count": 0,
+      "total": 17,
+      "error": ""
+    },
+    {
+      "id": "gnews-video-en",
+      "name": "新闻 · 视频生成（英文）",
+      "ok": true,
+      "count": 2,
+      "total": 22,
+      "error": ""
+    },
+    {
+      "id": "gnews-video-cn",
+      "name": "新闻 · 视频生成（中文）",
+      "ok": true,
+      "count": 17,
+      "total": 86,
+      "error": ""
+    },
+    {
+      "id": "gnews-world-en",
+      "name": "新闻 · 世界模型（英文）",
+      "ok": true,
+      "count": 5,
+      "total": 56,
+      "error": ""
+    },
+    {
+      "id": "gnews-world-cn",
+      "name": "新闻 · 世界模型（中文）",
+      "ok": true,
+      "count": 28,
+      "total": 74,
+      "error": ""
+    },
+    {
+      "id": "gh-new-video-world",
+      "name": "GitHub 新仓库 · 视频 / 世界模型",
+      "ok": false,
+      "count": 0,
+      "total": 0,
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "id": "arxiv-cscv",
+      "name": "arXiv cs.CV（专题）",
+      "ok": true,
+      "count": 2,
+      "total": 339,
+      "error": ""
+    },
+    {
+      "id": "arxiv-csro",
+      "name": "arXiv cs.RO（专题）",
+      "ok": true,
+      "count": 0,
+      "total": 165,
+      "error": ""
+    }
+  ],
+  "counts": {
+    "high": 10,
+    "medium": 20,
+    "low": 0
+  },
+  "items": [
+    {
+      "id": "cb517d005a384349",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "published": "2026-12-09T16:00:00+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "99ea6a2ffe0a9196",
+      "title": "地平线发布HWM-0具身基座世界模型：让机器人拿着衣架自主挂衣服，八项仿真评测领跑 - Sohu",
+      "link": "https://m.sohu.com/a/1112605567_114760?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-09T15:20:18+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "地平线发布HWM-0具身基座世界模型：让机器人拿着衣架自主挂衣服，八项仿真评测领跑 Sohu",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "0f48508ed05c43be",
+      "title": "v1.4.0rc6",
+      "link": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc6",
+      "source": "Release · TensorRT-LLM",
+      "source_id": "rel-tensorrt-llm",
+      "published": "2026-12-09T15:19:16+00:00",
+      "category": "infra",
+      "priority": "high",
+      "summary": "Highlights Known Issues Serving with the default KV cache manager V2 may crash and stop serving all requests when a request outgrows the KV cache capacity with…",
+      "why": "",
+      "tags": [
+        "gpu",
+        "attention"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "b8b3ccf0e41a3e7b",
+      "title": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees - VentureBeat",
+      "link": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-09T15:01:49+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees VentureBeat",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "a69d32278cc880a8",
+      "title": "Punctua Announces Its Launch, Funding Round Led By Lightspeed, With Anthropic As Investor - TradingView",
+      "link": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47K0RD:0-punctua-announces-its-launch-funding-round-led-by-lightspeed-with-anthropic-as-investor/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-09T14:22:34+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "Punctua Announces Its Launch, Funding Round Led By Lightspeed, With Anthropic As Investor TradingView",
+      "why": "",
+      "tags": [
+        "moe"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "c4f8255a6308612d",
+      "title": "World Labs宣布2027年初开源世界模型Atlas，李飞飞加盟AMD任首席科学家 - https://zgeo.net/",
+      "link": "https://zgeo.net/news/world-labs-atlas-open-source-lifefei-amd",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-09T13:59:15+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "World Labs宣布2027年初开源世界模型Atlas，李飞飞加盟AMD任首席科学家 https://zgeo.net/",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "c1acea25dcf3f9fa",
+      "title": "Open-source Chinese AI found to be as good at cyber-attacks as restricted US models - The Guardian",
+      "link": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-09T13:41:00+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "Open-source Chinese AI found to be as good at cyber-attacks as restricted US models The Guardian",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "89e84757f489dc2e",
+      "title": "绿盟科技(300369.SZ)：目前与智谱保持产品级合作，2026年7月依托智谱GLM-5.2大模型发布了新一代智能渗透测试系统AI-PTS2.0 - 证券之星",
+      "link": "https://finance.stockstar.com/IG2026120900034924.shtml",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-09T10:58:50+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "绿盟科技(300369.SZ)：目前与智谱保持产品级合作，2026年7月依托智谱GLM-5.2大模型发布了新一代智能渗透测试系统AI-PTS2.0 证券之星",
+      "why": "",
+      "tags": [
+        "大模型"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "daad5f7e08271e34",
+      "title": "JanusWorld Makes a Video Diffusion Transformer Its Own Memory - AI Weekly",
+      "link": "https://aiweekly.co/alerts/janusworld-makes-a-video-diffusion-transformer-its-own-memory",
+      "source": "新闻 · 世界模型（英文）",
+      "source_id": "gnews-world-en",
+      "published": "2026-12-09T10:57:11+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "JanusWorld Makes a Video Diffusion Transformer Its Own Memory AI Weekly",
+      "why": "",
+      "tags": [
+        "diffusion",
+        "transformer",
+        "3D"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "278235605b80bdb0",
+      "title": "大晓机器人开源开悟世界模型 3.2，首个为物理智能体原生设计的世界动作模型 - 智东西",
+      "link": "https://m.zhidx.com/p/618978.html",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-09T10:27:12+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "大晓机器人开源开悟世界模型 3.2，首个为物理智能体原生设计的世界动作模型 智东西",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "f282ca2f6b14cb95",
+      "title": "英伟达、微软、OpenAI 结盟打通 Agent 上下文！Anthropic 缺席",
+      "link": "https://www.infoq.cn/article/9difPfS5lKqh2oeP6yJP",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-12-09T22:53:58+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "756019390af2caae",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+      "source": "Google AI Blog",
+      "source_id": "google-ai",
+      "published": "2026-12-09T17:00:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "why": "",
+      "tags": [],
+      "tracks": []
+    },
+    {
+      "id": "8e4e434301089ada",
+      "title": "Anthropic prohibits AI model Claude from breaking encryption - upi",
+      "link": "https://www.upi.com/Top_News/US/2026/12/09/anthropic-prohibits-claude-breaking-cryptography-security/9151796831834/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-09T16:09:08+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Anthropic prohibits AI model Claude from breaking encryption upi",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "e18dac2232a8e8e1",
+      "title": "BAAI's HAI Multiview World Model Is Code-Only: No Weights Yet - OrcaRouter",
+      "link": "https://www.orcarouter.ai/blog/baai-hai-multiview-world-model-explained",
+      "source": "新闻 · 世界模型（英文）",
+      "source_id": "gnews-world-en",
+      "published": "2026-12-09T14:26:27+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "BAAI's HAI Multiview World Model Is Code-Only: No Weights Yet OrcaRouter",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "d724972858ae0ec2",
+      "title": "Why are we taking AI executives seriously?",
+      "link": "https://news.ycombinator.com/item?id=50822944",
+      "source": "Hacker News（100+ 分）",
+      "source_id": "hn-algolia",
+      "published": "2026-12-09T14:23:33+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out…",
+      "why": "",
+      "tags": [
+        "llm"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "7ebc5353f85839d7",
+      "title": "Google expands Gemini business agent with OpenAI, Anthropic model access - Traders Union",
+      "link": "https://tradersunion.com/news/companies/show/4630593-google-gemini-business-agent-openai-anthropic/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-09T14:12:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Google expands Gemini business agent with OpenAI, Anthropic model access Traders Union",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "590a78ebc764299c",
+      "title": "Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models - Axios",
+      "link": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-09T14:04:32+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models Axios",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "3f3ab624ce8974e4",
+      "title": "Mistral backer Adasa Capital raises $86M as investment firm challenges traditional VC model - Tech.eu",
+      "link": "https://tech.eu/2026/12/09/mistral-backer-adasa-capital-raises-over-80m-as-it-challenges-traditional-vc-model/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-09T14:00:12+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Mistral backer Adasa Capital raises $86M as investment firm challenges traditional VC model Tech.eu",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "273bae77aff90d44",
+      "title": "Amazon Diverges From OpenAI, Anthropic on Taming Rogue Agents - The Information",
+      "link": "https://www.theinformation.com/articles/amazon-diverges-openai-anthropic-taming-rogue-agents",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-09T14:00:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Amazon Diverges From OpenAI, Anthropic on Taming Rogue Agents The Information",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "605a9dff1e9f3fb8",
+      "title": "火山引擎二选一传闻：确实有这回事，但还没大规模通知|HappyWan|Seedance|火山引擎|字节|阿里|财新_新浪新闻 - 新浪网",
+      "link": "https://www.sina.cn/news/detail/5374333581264214.html",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-09T13:53:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "火山引擎二选一传闻：确实有这回事，但还没大规模通知|HappyWan|Seedance|火山引擎|字节|阿里|财新_新浪新闻 新浪网",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "dc072a2e8948d91c",
+      "title": "把驾驶中的“如果当初”变成平行世界推演，AI 经验增长快多了|WeRide GENESIS 2.0|文远知行|世界模型_新浪新闻 - 新浪网",
+      "link": "https://www.sina.cn/news/detail/5374292437241917.html",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-09T11:10:00+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "把驾驶中的“如果当初”变成平行世界推演，AI 经验增长快多了|WeRide GENESIS 2.0|文远知行|世界模型_新浪新闻 新浪网",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "aa7449f76774baa7",
+      "title": "你的Agent可能没那么高效！MiniMax科学揭开Harness三大隐形成本 - Sohu",
+      "link": "https://m.sohu.com/a/1112535421_129720?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-09T11:03:37+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "你的Agent可能没那么高效！MiniMax科学揭开Harness三大隐形成本 Sohu",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "24eb4ea03e154097",
+      "title": "中国信通院全球大模型测试结果公布 MiniMax M4是前10中唯一的国产大模型 - www.mrjjxw.com",
+      "link": "https://www.mrjjxw.com/articles/2026-12-09/4673871.html",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-09T10:18:24+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "中国信通院全球大模型测试结果公布 MiniMax M4是前10中唯一的国产大模型 www.mrjjxw.com",
+      "why": "",
+      "tags": [
+        "大模型"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "e8575d468797ba8b",
+      "title": "Anthropic Bans Claude From Breaking Encryption: Dec. 2026 Usage Policy & Post-Quantum Shift - theoptimist.news",
+      "link": "https://theoptimist.news/anthropic-bans-claude-breaking-encryption-policy/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-09T10:07:58+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Anthropic Bans Claude From Breaking Encryption: Dec. 2026 Usage Policy & Post-Quantum Shift theoptimist.news",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "125286a9316a23c0",
+      "title": "奔驰R7世界模型量产上车，车位到车位豪华品牌首个交付 - 汽车之家",
+      "link": "https://chejiahao.autohome.com.cn/info/27078989",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-09T10:03:36+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "奔驰R7世界模型量产上车，车位到车位豪华品牌首个交付 汽车之家",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "a8d428c4c3b55a21",
+      "title": "适配周期砍半：文远知行的自动驾驶世界模型，藏着什么生意账？ - BT财经",
+      "link": "https://businesstimescn.com/articles/634763.html",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-09T09:56:22+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "适配周期砍半：文远知行的自动驾驶世界模型，藏着什么生意账？ BT财经",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "941df067c56e9cf6",
+      "title": "首搭R7世界模型！传祺向往S7 PHEV辅助驾驶实测 - 汽车之家",
+      "link": "https://chejiahao.autohome.com.cn/info/27078683?reply=reply",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-09T09:55:48+00:00",
+      "category": "research",
+      "priority": "medium",
+      "summary": "首搭R7世界模型！传祺向往S7 PHEV辅助驾驶实测 汽车之家",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "ed046458c306a2b2",
+      "title": "MiniMax闫俊杰，重做一家大模型公司 - 21财经",
+      "link": "https://www.21jingji.com/article/20261209/herald/649e00f895417e18f0ab126920fa6b36.html",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-09T09:47:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "MiniMax闫俊杰，重做一家大模型公司 21财经",
+      "why": "",
+      "tags": [
+        "大模型"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "d5b5e0c60542d76b",
+      "title": "中国信通院模型测试结果：MiniMax M4跻身全球前十 位列国产模型第一 - 富途牛牛",
+      "link": "https://news.futunn.com/post/1006896519/caict-model-test-results-minimax-m4-ranks-among-the-global",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-09T09:37:56+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "中国信通院模型测试结果：MiniMax M4跻身全球前十 位列国产模型第一 富途牛牛",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "cacdf4c529b48758",
+      "title": "DeepSeek、MiniMax争相适配国产算力，读取慢的固态硬盘如何“平替”稀缺显存？ - Sohu",
+      "link": "https://m.sohu.com/a/1112509996_121948396?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-09T09:21:25+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "DeepSeek、MiniMax争相适配国产算力，读取慢的固态硬盘如何“平替”稀缺显存？ Sohu",
+      "why": "",
+      "tags": [
+        "显存"
+      ],
+      "tracks": []
+    }
+  ]
+}
