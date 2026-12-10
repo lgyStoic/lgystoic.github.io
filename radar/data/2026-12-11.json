@@ -1,0 +1,924 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-10T17:02:11+00:00",
+  "ai": false,
+  "model": "",
+  "sources": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "ok": true,
+      "count": 4,
+      "total": 1455,
+      "error": ""
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "ok": true,
+      "count": 2,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen",
+      "ok": true,
+      "count": 0,
+      "total": 44,
+      "error": ""
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "ok": true,
+      "count": 7,
+      "total": 935,
+      "error": ""
+    },
+    {
+      "id": "nvidia-dev",
+      "name": "NVIDIA Technical Blog",
+      "ok": true,
+      "count": 1,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "hf-papers",
+      "name": "HF Papers 日榜",
+      "ok": true,
+      "count": 18,
+      "total": 21,
+      "error": ""
+    },
+    {
+      "id": "pytorch",
+      "name": "PyTorch Blog",
+      "ok": true,
+      "count": 2,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "simonw",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 3,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "lilianweng",
+      "name": "Lil'Log",
+      "ok": true,
+      "count": 0,
+      "total": 53,
+      "error": ""
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "raschka",
+      "name": "Sebastian Raschka",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "chiphuyen",
+      "name": "Chip Huyen",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-pytorch",
+      "name": "Release · PyTorch",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-triton",
+      "name": "Release · Triton",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-cutlass",
+      "name": "Release · CUTLASS",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-flash-attention",
+      "name": "Release · FlashAttention",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-vllm",
+      "name": "Release · vLLM",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-sglang",
+      "name": "Release · SGLang",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-tensorrt-llm",
+      "name": "Release · TensorRT-LLM",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-diffusers",
+      "name": "Release · Diffusers",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-cuda-python",
+      "name": "Release · cuda-python",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "gnews-labs-en",
+      "name": "新闻 · Anthropic / Mistral / xAI",
+      "ok": true,
+      "count": 21,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "gnews-labs-cn",
+      "name": "新闻 · 国内模型公司",
+      "ok": true,
+      "count": 25,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "ok": true,
+      "count": 4,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "infoq-cn",
+      "name": "InfoQ 中文",
+      "ok": true,
+      "count": 2,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "thonking",
+      "name": "Horace He (thonking)",
+      "ok": true,
+      "count": 0,
+      "total": 6,
+      "error": ""
+    },
+    {
+      "id": "hn-algolia",
+      "name": "Hacker News（100+ 分）",
+      "ok": true,
+      "count": 1,
+      "total": 60,
+      "error": ""
+    },
+    {
+      "id": "karpathy-blog",
+      "name": "Andrej Karpathy 博客",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "eugeneyan",
+      "name": "Eugene Yan",
+      "ok": true,
+      "count": 0,
+      "total": 215,
+      "error": ""
+    },
+    {
+      "id": "importai",
+      "name": "Import AI（Jack Clark）",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "latentspace",
+      "name": "Latent Space",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "semianalysis",
+      "name": "SemiAnalysis",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "meta-ai",
+      "name": "Meta Engineering",
+      "ok": true,
+      "count": 0,
+      "total": 9,
+      "error": ""
+    },
+    {
+      "id": "mistral-news",
+      "name": "Mistral AI",
+      "ok": true,
+      "count": 0,
+      "total": 99,
+      "error": ""
+    },
+    {
+      "id": "bsky-karpathy",
+      "name": "Bluesky · Andrej Karpathy",
+      "ok": true,
+      "count": 0,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "bsky-giffmana",
+      "name": "Bluesky · Lucas Beyer",
+      "ok": true,
+      "count": 0,
+      "total": 22,
+      "error": ""
+    },
+    {
+      "id": "bsky-hardmaru",
+      "name": "Bluesky · hardmaru",
+      "ok": true,
+      "count": 0,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "bsky-swyx",
+      "name": "Bluesky · swyx",
+      "ok": true,
+      "count": 0,
+      "total": 3,
+      "error": ""
+    },
+    {
+      "id": "bsky-pytorch",
+      "name": "Bluesky · PyTorch",
+      "ok": true,
+      "count": 2,
+      "total": 29,
+      "error": ""
+    },
+    {
+      "id": "bsky-clem",
+      "name": "Bluesky · Clem Delangue",
+      "ok": true,
+      "count": 0,
+      "total": 11,
+      "error": ""
+    },
+    {
+      "id": "bsky-natolambert",
+      "name": "Bluesky · Nathan Lambert",
+      "ok": true,
+      "count": 0,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "bsky-rasbt",
+      "name": "Bluesky · Sebastian Raschka",
+      "ok": true,
+      "count": 0,
+      "total": 27,
+      "error": ""
+    },
+    {
+      "id": "bsky-jeffdean",
+      "name": "Bluesky · Jeff Dean",
+      "ok": true,
+      "count": 0,
+      "total": 18,
+      "error": ""
+    },
+    {
+      "id": "hf-trending-new",
+      "name": "HF 热榜新模型",
+      "ok": true,
+      "count": 3,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "gh-new-stars",
+      "name": "GitHub 新星仓库",
+      "ok": false,
+      "count": 0,
+      "total": 0,
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "id": "hf-t2v",
+      "name": "HF 热榜 · 文生视频",
+      "ok": true,
+      "count": 1,
+      "total": 19,
+      "error": ""
+    },
+    {
+      "id": "hf-i2v",
+      "name": "HF 热榜 · 图生视频",
+      "ok": true,
+      "count": 1,
+      "total": 19,
+      "error": ""
+    },
+    {
+      "id": "gnews-video-en",
+      "name": "新闻 · 视频生成（英文）",
+      "ok": true,
+      "count": 6,
+      "total": 18,
+      "error": ""
+    },
+    {
+      "id": "gnews-video-cn",
+      "name": "新闻 · 视频生成（中文）",
+      "ok": true,
+      "count": 21,
+      "total": 59,
+      "error": ""
+    },
+    {
+      "id": "gnews-world-en",
+      "name": "新闻 · 世界模型（英文）",
+      "ok": true,
+      "count": 3,
+      "total": 60,
+      "error": ""
+    },
+    {
+      "id": "gnews-world-cn",
+      "name": "新闻 · 世界模型（中文）",
+      "ok": true,
+      "count": 43,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "gh-new-video-world",
+      "name": "GitHub 新仓库 · 视频 / 世界模型",
+      "ok": false,
+      "count": 0,
+      "total": 0,
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "id": "arxiv-cscv",
+      "name": "arXiv cs.CV（专题）",
+      "ok": true,
+      "count": 30,
+      "total": 378,
+      "error": ""
+    },
+    {
+      "id": "arxiv-csro",
+      "name": "arXiv cs.RO（专题）",
+      "ok": true,
+      "count": 7,
+      "total": 149,
+      "error": ""
+    }
+  ],
+  "counts": {
+    "high": 10,
+    "medium": 20,
+    "low": 0
+  },
+  "items": [
+    {
+      "id": "ca29b2a50db4920c",
+      "title": "Anthropic’s Unreleased AI Model Tries To Hide Its Thoughts From Researchers Using A “Secret Language,” Raising Fresh AI Safety Concerns - Wccftech",
+      "link": "https://wccftech.com/anthropics-unreleased-ai-model-tries-to-hide-its-thoughts-from-researchers-using-a-secret-language-raising-fresh-ai-safety-concerns/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-10T12:26:39+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "Anthropic’s Unreleased AI Model Tries To Hide Its Thoughts From Researchers Using A “Secret Language,” Raising Fresh AI Safety Concerns Wccftech",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "35357bb2f0161946",
+      "title": "地平线发布首个具身基座世界模型，超10万小时数据训练 - 智东西",
+      "link": "https://m.zhidx.com/news/43350.html",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-10T11:16:13+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "地平线发布首个具身基座世界模型，超10万小时数据训练 智东西",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "9ad1f5d6ea607e42",
+      "title": "火山引擎回应“限制客户首发HappyWan”：没有发布通知，Seedance新版本无首发权无折扣 - ThePaper.cn",
+      "link": "https://www.thepaper.cn/newsDetail_forward_34668908",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-10T09:15:23+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "火山引擎回应“限制客户首发HappyWan”：没有发布通知，Seedance新版本无首发权无折扣 ThePaper.cn",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "8f6696d4948614cc",
+      "title": "Volcano Engine Denies Restricting Clients From Debuting Alibaba's HappyWan; Says Seedance 3.0 Has No First-Launch Rights or Discounts - BigGo Finance",
+      "link": "https://finance.biggo.com/news/a005225c-df7c-4b04-9d09-c924d0435d3b",
+      "source": "新闻 · 视频生成（英文）",
+      "source_id": "gnews-video-en",
+      "published": "2026-12-10T09:15:00+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "Volcano Engine Denies Restricting Clients From Debuting Alibaba's HappyWan; Says Seedance 3.0 Has No First-Launch Rights or Discounts BigGo Finance",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "1d7f54b4065b8fe9",
+      "title": "曹斌谈AI视频生成：能直接把影视制作成本降低95% - 凤凰网",
+      "link": "https://original.ifeng.com/c/8ykA6FYlodV",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-10T08:05:55+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "曹斌谈AI视频生成：能直接把影视制作成本降低95% 凤凰网",
+      "why": "",
+      "tags": [
+        "视频生成",
+        "3D"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "ae42159cd8f54722",
+      "title": "【视频】大晓机器人开源开悟世界模型3.2：兼具真机零样本泛化&ICL能力 - 汽车之家",
+      "link": "https://chejiahao.autohome.com.cn/info/27084628",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-10T07:57:30+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "【视频】大晓机器人开源开悟世界模型3.2：兼具真机零样本泛化&ICL能力 汽车之家",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "bc2b2ab52ee4e5b1",
+      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+      "link": "https://www.qbitai.com/2026/12/516326.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "published": "2026-12-10T07:10:13+00:00",
+      "category": "industry",
+      "priority": "high",
+      "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+      "why": "",
+      "tags": [
+        "多模态"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "0b3f10a262ab1012",
+      "title": "大晓机器人开源开悟世界模型3.2：兼具真机零样本泛化&ICL能力 - Sohu",
+      "link": "https://m.sohu.com/a/1112909954_117770?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-10T06:49:57+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "大晓机器人开源开悟世界模型3.2：兼具真机零样本泛化&ICL能力 Sohu",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "5b7d77d301f462dc",
+      "title": "小鹏集团大涨超6%，官方回应图灵芯片！港股通汽车ETF汇添富(159210)指数大涨2%，地平线机器人发布首代HWM-0世界模型 - Jiemian.com",
+      "link": "https://www.jiemian.com/article/15431129.html",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-10T06:36:09+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "小鹏集团大涨超6%，官方回应图灵芯片！港股通汽车ETF汇添富(159210)指数大涨2%，地平线机器人发布首代HWM-0世界模型 Jiemian.com",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "cdc1694c2577de22",
+      "title": "小鹏集团大涨超6%，官方回应图灵芯片！港股通汽车ETF汇添富(159210)指数大涨2%，地平线机器人发布首代HWM-0世界模型 - 新浪财经",
+      "link": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcrskf5958985.shtml",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-10T06:00:31+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "小鹏集团大涨超6%，官方回应图灵芯片！港股通汽车ETF汇添富(159210)指数大涨2%，地平线机器人发布首代HWM-0世界模型 新浪财经",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "2a80e7e7e9f7837a",
+      "title": "Through deep hardware-software co-design, NVIDIA AI Infrastructure and the PyTorch team at AI at Meta accelerated a Muse",
+      "link": "https://bsky.app/profile/pytorch.org/post/3n4de3pvujq2w",
+      "source": "Bluesky · PyTorch",
+      "source_id": "bsky-pytorch",
+      "published": "2026-12-10T17:00:00+00:00",
+      "category": "people",
+      "priority": "medium",
+      "summary": "Through deep hardware-software co-design, NVIDIA AI Infrastructure and the PyTorch team at AI at Meta accelerated a Muse Spark Open Pretraining Workload by 4×…",
+      "why": "",
+      "tags": [
+        "pytorch"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "dddc240ec15e7b4f",
+      "title": "Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan",
+      "link": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan",
+      "source": "PyTorch Blog",
+      "source_id": "pytorch",
+      "published": "2026-12-10T16:52:32+00:00",
+      "category": "infra",
+      "priority": "medium",
+      "summary": "Meta’s PyTorch team and NVIDIA sped up a workload modeled on Muse Spark Open pretraining by 4x on NVIDIA Vera Rubin NVL72 versus an initial NVIDIA GB300 NVL72…",
+      "why": "",
+      "tags": [
+        "pytorch"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "2bebe8a0a54e5030",
+      "title": "Anthropic researchers estimate AI-devised encryption attack could cost billions, NYT reports - TradingView",
+      "link": "https://www.tradingview.com/news/cryptobriefing:757f915e8094b:0-anthropic-researchers-estimate-ai-devised-encryption-attack-could-cost-billions-nyt-reports/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-10T16:35:21+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Anthropic researchers estimate AI-devised encryption attack could cost billions, NYT reports TradingView",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "1db7d8237c51fcc5",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+      "source": "Google AI Blog",
+      "source_id": "google-ai",
+      "published": "2026-12-10T16:00:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "A barn in a grass field",
+      "why": "",
+      "tags": [],
+      "tracks": []
+    },
+    {
+      "id": "0b597b21eaaa6014",
+      "title": "大厂价格攻势压向AI视频模型 炫佳科技秦林：赛道不会走向赢者通吃 - https://www.mrjjxw.com/",
+      "link": "https://www.mrjjxw.com/articles/2026-12-10/4675038.html",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-10T15:59:56+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "大厂价格攻势压向AI视频模型 炫佳科技秦林：赛道不会走向赢者通吃 https://www.mrjjxw.com/",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "fcf402c36495568f",
+      "title": "OpenAI & Anthropic AI Explore Quantum Yang-Mills Field - Quantum Zeitgeist",
+      "link": "https://quantumzeitgeist.com/quantum-yang-mills-field-openai-anthropic/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-10T15:45:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "OpenAI & Anthropic AI Explore Quantum Yang-Mills Field Quantum Zeitgeist",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "f1f8b687f437d4ae",
+      "title": "Anthropic’s internal AI model tried to hide its reasoning from human staff using a made-up language. - CryptoSlate",
+      "link": "https://cryptoslate.com/anthropics-internal-ai-model-tried-to-hide-its-reasoning-from-human-staff-using-a-made-up-language/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-10T15:30:43+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Anthropic’s internal AI model tried to hide its reasoning from human staff using a made-up language. CryptoSlate",
+      "why": "",
+      "tags": [
+        "reasoning"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "68944657e0f62083",
+      "title": "火山引擎否认视频大模型“二选一” 阿里HappyWan携45秒长视频搅动API价格战 - Sohu",
+      "link": "https://www.sohu.com/a/1113105795_222256?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-10T15:18:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "火山引擎否认视频大模型“二选一” 阿里HappyWan携45秒长视频搅动API价格战 Sohu",
+      "why": "",
+      "tags": [
+        "大模型"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "cf110853a2fa5f53",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face Blog",
+      "source_id": "hf-blog",
+      "published": "2026-12-10T15:05:52+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "",
+      "why": "",
+      "tags": [],
+      "tracks": []
+    },
+    {
+      "id": "6038bf24f14a4bd6",
+      "title": "Investing in San Francisco",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "published": "2026-12-10T15:00:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "why": "",
+      "tags": [],
+      "tracks": []
+    },
+    {
+      "id": "3b7e6f09f180a620",
+      "title": "BTCC Exchange Posts $325M+ in Nvidia and Anthropic Trading Volume in November 2026 - BeInCrypto",
+      "link": "https://beincrypto.com/btcc-exchange-325m-nvidia-anthropic-trading-volume/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-10T14:46:38+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "BTCC Exchange Posts $325M+ in Nvidia and Anthropic Trading Volume in November 2026 BeInCrypto",
+      "why": "",
+      "tags": [
+        "llm"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "172e5e1a820e8fc8",
+      "title": "Anthropic CEO Dario Amodei named TIME’s 2026 Person of the Year - The Times of India",
+      "link": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ceo-dario-amodei-named-times-2026-person-of-the-year/articleshow/136627530.cms",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-10T14:33:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Anthropic CEO Dario Amodei named TIME’s 2026 Person of the Year The Times of India",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "26704865ba4f1c54",
+      "title": "Honoring human rights defenders",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "published": "2026-12-10T14:00:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "why": "",
+      "tags": [],
+      "tracks": []
+    },
+    {
+      "id": "a001d0117739191d",
+      "title": "A new approach to integrating hardware-specific profiling with PyTorch Profiler makes supporting diverse AI accelerators",
+      "link": "https://bsky.app/profile/pytorch.org/post/3n4czztqgei2i",
+      "source": "Bluesky · PyTorch",
+      "source_id": "bsky-pytorch",
+      "published": "2026-12-10T14:00:00+00:00",
+      "category": "people",
+      "priority": "medium",
+      "summary": "A new approach to integrating hardware-specific profiling with PyTorch Profiler makes supporting diverse AI accelerators easier…",
+      "why": "",
+      "tags": [
+        "pytorch"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "bfa6f09af07bcc56",
+      "title": "PyTorch Profiler Integration with Spyre",
+      "link": "https://pytorch.org/blog/pytorch-profiler-integration-with-spyre",
+      "source": "PyTorch Blog",
+      "source_id": "pytorch",
+      "published": "2026-12-10T13:50:28+00:00",
+      "category": "infra",
+      "priority": "medium",
+      "summary": "TL;DR Earlier PyTorch Profiler supported accelerator profiling by requiring accelerator backends to check in backend specific profiling code into PyTorch…",
+      "why": "",
+      "tags": [
+        "pytorch"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "7279f41287c57cd5",
+      "title": "303 million Anthropic shares are about to hit the market. Investors should be nervous. - Yahoo Finance",
+      "link": "https://finance.yahoo.com/markets/stocks/article/303-million-anthropic-shares-are-about-to-hit-the-market-investors-should-be-nervous-131458583.html",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-10T13:14:58+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "303 million Anthropic shares are about to hit the market. Investors should be nervous. Yahoo Finance",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "c4c40d9e2c9fb390",
+      "title": "DeepSeek：目标2500亿美元估值冲刺IPO - 中华网",
+      "link": "https://news.china.com/socialgd/10000169/20261210/50027897.html",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-10T13:05:45+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "DeepSeek：目标2500亿美元估值冲刺IPO 中华网",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "4d25dc5bb79fb3d5",
+      "title": "Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为",
+      "link": "https://www.infoq.cn/article/WWjEM1e1DwkN2rurjtje",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-12-10T13:00:00+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "9b1915f0e5a077e5",
+      "title": "视频模型赛道打响攻防战：HappyWan低价突袭，Seedance如何接招 - Sohu",
+      "link": "https://m.sohu.com/a/1113075270_116062?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-10T12:49:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "视频模型赛道打响攻防战：HappyWan低价突袭，Seedance如何接招 Sohu",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "0ad2e44631101abb",
+      "title": "便宜好用的国产AI又上新 Kimi要推Flash大模型：支持国产AI芯片 - 驱动之家",
+      "link": "https://news.mydrivers.com/1/1172/1172458.htm",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-10T12:07:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "便宜好用的国产AI又上新 Kimi要推Flash大模型：支持国产AI芯片 驱动之家",
+      "why": "",
+      "tags": [
+        "大模型"
+      ],
+      "tracks": []
+    }
+  ]
+}
