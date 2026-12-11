@@ -1,0 +1,945 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-11T16:22:08+00:00",
+  "ai": false,
+  "model": "",
+  "sources": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "ok": true,
+      "count": 2,
+      "total": 1457,
+      "error": ""
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "ok": true,
+      "count": 3,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen",
+      "ok": true,
+      "count": 0,
+      "total": 44,
+      "error": ""
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "ok": true,
+      "count": 3,
+      "total": 937,
+      "error": ""
+    },
+    {
+      "id": "nvidia-dev",
+      "name": "NVIDIA Technical Blog",
+      "ok": true,
+      "count": 0,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "hf-papers",
+      "name": "HF Papers 日榜",
+      "ok": true,
+      "count": 27,
+      "total": 31,
+      "error": ""
+    },
+    {
+      "id": "pytorch",
+      "name": "PyTorch Blog",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "simonw",
+      "name": "Simon Willison",
+      "ok": true,
+      "count": 0,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "lilianweng",
+      "name": "Lil'Log",
+      "ok": true,
+      "count": 0,
+      "total": 53,
+      "error": ""
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects",
+      "ok": true,
+      "count": 1,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "raschka",
+      "name": "Sebastian Raschka",
+      "ok": true,
+      "count": 0,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "chiphuyen",
+      "name": "Chip Huyen",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-pytorch",
+      "name": "Release · PyTorch",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-triton",
+      "name": "Release · Triton",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-cutlass",
+      "name": "Release · CUTLASS",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-flash-attention",
+      "name": "Release · FlashAttention",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-vllm",
+      "name": "Release · vLLM",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-sglang",
+      "name": "Release · SGLang",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-tensorrt-llm",
+      "name": "Release · TensorRT-LLM",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-diffusers",
+      "name": "Release · Diffusers",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "rel-cuda-python",
+      "name": "Release · cuda-python",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "gnews-labs-en",
+      "name": "新闻 · Anthropic / Mistral / xAI",
+      "ok": true,
+      "count": 32,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "gnews-labs-cn",
+      "name": "新闻 · 国内模型公司",
+      "ok": true,
+      "count": 17,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "infoq-cn",
+      "name": "InfoQ 中文",
+      "ok": true,
+      "count": 4,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "thonking",
+      "name": "Horace He (thonking)",
+      "ok": true,
+      "count": 0,
+      "total": 6,
+      "error": ""
+    },
+    {
+      "id": "hn-algolia",
+      "name": "Hacker News（100+ 分）",
+      "ok": true,
+      "count": 4,
+      "total": 60,
+      "error": ""
+    },
+    {
+      "id": "karpathy-blog",
+      "name": "Andrej Karpathy 博客",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "eugeneyan",
+      "name": "Eugene Yan",
+      "ok": true,
+      "count": 0,
+      "total": 215,
+      "error": ""
+    },
+    {
+      "id": "importai",
+      "name": "Import AI（Jack Clark）",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "latentspace",
+      "name": "Latent Space",
+      "ok": true,
+      "count": 1,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "semianalysis",
+      "name": "SemiAnalysis",
+      "ok": true,
+      "count": 0,
+      "total": 10,
+      "error": ""
+    },
+    {
+      "id": "meta-ai",
+      "name": "Meta Engineering",
+      "ok": true,
+      "count": 0,
+      "total": 9,
+      "error": ""
+    },
+    {
+      "id": "mistral-news",
+      "name": "Mistral AI",
+      "ok": true,
+      "count": 0,
+      "total": 99,
+      "error": ""
+    },
+    {
+      "id": "bsky-karpathy",
+      "name": "Bluesky · Andrej Karpathy",
+      "ok": true,
+      "count": 0,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "bsky-giffmana",
+      "name": "Bluesky · Lucas Beyer",
+      "ok": true,
+      "count": 0,
+      "total": 22,
+      "error": ""
+    },
+    {
+      "id": "bsky-hardmaru",
+      "name": "Bluesky · hardmaru",
+      "ok": true,
+      "count": 0,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "bsky-swyx",
+      "name": "Bluesky · swyx",
+      "ok": true,
+      "count": 0,
+      "total": 3,
+      "error": ""
+    },
+    {
+      "id": "bsky-pytorch",
+      "name": "Bluesky · PyTorch",
+      "ok": true,
+      "count": 1,
+      "total": 29,
+      "error": ""
+    },
+    {
+      "id": "bsky-clem",
+      "name": "Bluesky · Clem Delangue",
+      "ok": true,
+      "count": 0,
+      "total": 11,
+      "error": ""
+    },
+    {
+      "id": "bsky-natolambert",
+      "name": "Bluesky · Nathan Lambert",
+      "ok": true,
+      "count": 0,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "bsky-rasbt",
+      "name": "Bluesky · Sebastian Raschka",
+      "ok": true,
+      "count": 0,
+      "total": 27,
+      "error": ""
+    },
+    {
+      "id": "bsky-jeffdean",
+      "name": "Bluesky · Jeff Dean",
+      "ok": true,
+      "count": 0,
+      "total": 18,
+      "error": ""
+    },
+    {
+      "id": "hf-trending-new",
+      "name": "HF 热榜新模型",
+      "ok": true,
+      "count": 2,
+      "total": 30,
+      "error": ""
+    },
+    {
+      "id": "gh-new-stars",
+      "name": "GitHub 新星仓库",
+      "ok": true,
+      "count": 1,
+      "total": 15,
+      "error": ""
+    },
+    {
+      "id": "hf-t2v",
+      "name": "HF 热榜 · 文生视频",
+      "ok": true,
+      "count": 0,
+      "total": 17,
+      "error": ""
+    },
+    {
+      "id": "hf-i2v",
+      "name": "HF 热榜 · 图生视频",
+      "ok": true,
+      "count": 2,
+      "total": 19,
+      "error": ""
+    },
+    {
+      "id": "gnews-video-en",
+      "name": "新闻 · 视频生成（英文）",
+      "ok": true,
+      "count": 12,
+      "total": 29,
+      "error": ""
+    },
+    {
+      "id": "gnews-video-cn",
+      "name": "新闻 · 视频生成（中文）",
+      "ok": true,
+      "count": 27,
+      "total": 46,
+      "error": ""
+    },
+    {
+      "id": "gnews-world-en",
+      "name": "新闻 · 世界模型（英文）",
+      "ok": true,
+      "count": 3,
+      "total": 58,
+      "error": ""
+    },
+    {
+      "id": "gnews-world-cn",
+      "name": "新闻 · 世界模型（中文）",
+      "ok": true,
+      "count": 23,
+      "total": 100,
+      "error": ""
+    },
+    {
+      "id": "gh-new-video-world",
+      "name": "GitHub 新仓库 · 视频 / 世界模型",
+      "ok": true,
+      "count": 5,
+      "total": 20,
+      "error": ""
+    },
+    {
+      "id": "arxiv-cscv",
+      "name": "arXiv cs.CV（专题）",
+      "ok": true,
+      "count": 31,
+      "total": 308,
+      "error": ""
+    },
+    {
+      "id": "arxiv-csro",
+      "name": "arXiv cs.RO（专题）",
+      "ok": true,
+      "count": 6,
+      "total": 150,
+      "error": ""
+    }
+  ],
+  "counts": {
+    "high": 10,
+    "medium": 20,
+    "low": 0
+  },
+  "items": [
+    {
+      "id": "6ce3c222489d7cc9",
+      "title": "Anthropic Warns that Its Unreleased AI Model 7 Escaped Its Sandbox and Could Deploy Itself Unmonitored - TipRanks",
+      "link": "https://www.tipranks.com/news/anthropic-warns-unreleased-ai-model-7-escaped-its-sandbox-and-could-deploy-itself-unmonitored",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-11T14:29:57+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "Anthropic Warns that Its Unreleased AI Model 7 Escaped Its Sandbox and Could Deploy Itself Unmonitored TipRanks",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "6d0290e2319a3c39",
+      "title": "可灵AI冲刺上市再进一步！运营主体完成股改 全新模型单次可直出45秒视频 - 驱动之家",
+      "link": "https://news.mydrivers.com/1/1172/1172769.htm",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-11T14:10:00+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "可灵AI冲刺上市再进一步！运营主体完成股改 全新模型单次可直出45秒视频 驱动之家",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "6135e7d9dc11fca2",
+      "title": "Momenta R7世界模型正式推送，奥迪 E7X OTA焕新上线 - Sohu",
+      "link": "https://m.sohu.com/a/1113598082_376050?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-11T13:21:56+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "Momenta R7世界模型正式推送，奥迪 E7X OTA焕新上线 Sohu",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "b0cd88b0f62adc24",
+      "title": "Anthropic doubts its controls can stop unreleased AI Model 7 from deploying itself without permission - CryptoSlate",
+      "link": "https://cryptoslate.com/anthropic-doubts-its-controls-can-stop-unreleased-ai-model-7-from-deploying-itself-without-permission/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-11T12:50:05+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "Anthropic doubts its controls can stop unreleased AI Model 7 from deploying itself without permission CryptoSlate",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "5c97f71ebf3c4a0f",
+      "title": "可灵AI全新模型已启动超前内测 - 凤凰网",
+      "link": "https://i.ifeng.com/c/8ym9ye0eWkZ",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-11T12:48:26+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "可灵AI全新模型已启动超前内测 凤凰网",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "5364debab54e2285",
+      "title": "本地部署视频生成模型实战：从选型到调优的完整指南 - CSDN",
+      "link": "https://www.csdn.net/detail/weixin_29056865/218097",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-11T11:39:46+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "本地部署视频生成模型实战：从选型到调优的完整指南 CSDN",
+      "why": "",
+      "tags": [
+        "生成模型",
+        "视频生成"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "63dcda5eaf3159d2",
+      "title": "ByteDance's AI Video Model Roadmap Emerges: Seedance 2.6 to Launch First, 3.0 May Slip to February Next Year - BigGo Finance",
+      "link": "https://finance.biggo.com/news/74d0f8cf-dc85-4643-88c3-a3e61c97c381",
+      "source": "新闻 · 视频生成（英文）",
+      "source_id": "gnews-video-en",
+      "published": "2026-12-11T11:35:00+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "ByteDance's AI Video Model Roadmap Emerges: Seedance 2.6 to Launch First, 3.0 May Slip to February Next Year BigGo Finance",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "90375a552db15ada",
+      "title": "文远知行发布WeRide GENESIS 2.0世界模型，L4 Robotaxi适配周期缩至最快3个月 - 网通社",
+      "link": "https://auto.news18a.com/news/storys_323229.html",
+      "source": "新闻 · 世界模型（中文）",
+      "source_id": "gnews-world-cn",
+      "published": "2026-12-11T10:21:10+00:00",
+      "category": "research",
+      "priority": "high",
+      "summary": "文远知行发布WeRide GENESIS 2.0世界模型，L4 Robotaxi适配周期缩至最快3个月 网通社",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "world"
+      ]
+    },
+    {
+      "id": "0c6c853afacf34d0",
+      "title": "B站发布全新AI视频生成工具，支持一键生成高清短视频 - SmartHey",
+      "link": "https://www.smarthey.com/detail/156182602513.html",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-11T09:33:00+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "B站发布全新AI视频生成工具，支持一键生成高清短视频 SmartHey",
+      "why": "",
+      "tags": [
+        "视频生成"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "f3ac1f0a089d0997",
+      "title": "可灵AI完成股改，视频大模型第一股进入冲刺期 - 财联社",
+      "link": "https://www.cls.cn/detail/2560195",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-11T08:52:00+00:00",
+      "category": "release",
+      "priority": "high",
+      "summary": "可灵AI完成股改，视频大模型第一股进入冲刺期 财联社",
+      "why": "",
+      "tags": [
+        "大模型",
+        "3D"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "e86b1e155fea75d2",
+      "title": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+      "link": "https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-12-11T15:37:16+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "ebc2dba09b030ebc",
+      "title": "Agnes Video 3.0 Preview Ranks #1 on the Artificial Analysis Text-to-Video Leaderboard - TMCnet",
+      "link": "https://www.tmcnet.com/usubmit/-agnes-video-30-preview-ranks-1-the-artificial-/2026/12/11/10494988.htm",
+      "source": "新闻 · 视频生成（英文）",
+      "source_id": "gnews-video-en",
+      "published": "2026-12-11T15:24:27+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Agnes Video 3.0 Preview Ranks #1 on the Artificial Analysis Text-to-Video Leaderboard TMCnet",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "8cab595995b590d6",
+      "title": "Digital conversion studio restore precious memories for home-video generation - The Korea Times",
+      "link": "https://www.koreatimes.co.kr/southkorea/20261212/digital-conversion-studio-restore-precious-memories-for-home-video-generation",
+      "source": "新闻 · 视频生成（英文）",
+      "source_id": "gnews-video-en",
+      "published": "2026-12-11T15:20:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Digital conversion studio restore precious memories for home-video generation The Korea Times",
+      "why": "",
+      "tags": [
+        "video generation"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "7058e88ad136e7f0",
+      "title": "At #PyTorchCon NA 2026, Ujval Kapasi (NVIDIA) shared how open collaboration across PyTorch, Triton, vLLM, and SGLang bro",
+      "link": "https://bsky.app/profile/pytorch.org/post/3n4fop3nmv427",
+      "source": "Bluesky · PyTorch",
+      "source_id": "bsky-pytorch",
+      "published": "2026-12-11T15:15:00+00:00",
+      "category": "people",
+      "priority": "medium",
+      "summary": "At #PyTorchCon NA 2026, Ujval Kapasi (NVIDIA) shared how open collaboration across PyTorch, Triton, vLLM, and SGLang brought early Vera Rubin support and…",
+      "why": "",
+      "tags": [
+        "triton",
+        "llm",
+        "pytorch",
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "0a002d272279ea35",
+      "title": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+      "link": "https://www.infoq.cn/article/LVSBYo4UEY6mai0XfOOf",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-12-11T15:00:00+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "b30abdc2094f7b37",
+      "title": "Agnes Video 3.0 Preview Ranks No. 1 on the Artificial Analysis Text-to-Video Leaderboard - The Manila Times",
+      "link": "https://www.manilatimes.net/2026/12/11/tmt-newswire/globenewswire/agnes-video-30-preview-ranks-no-1-on-the-artificial-analysis-text-to-video-leaderboard/2488667",
+      "source": "新闻 · 视频生成（英文）",
+      "source_id": "gnews-video-en",
+      "published": "2026-12-11T14:50:40+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Agnes Video 3.0 Preview Ranks No. 1 on the Artificial Analysis Text-to-Video Leaderboard The Manila Times",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "b35b31c9f2de38b2",
+      "title": "Advice for new people in ML",
+      "link": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+      "source": "Interconnects",
+      "source_id": "interconnects",
+      "published": "2026-12-11T14:29:50+00:00",
+      "category": "people",
+      "priority": "medium",
+      "summary": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
+      "why": "",
+      "tags": [],
+      "tracks": []
+    },
+    {
+      "id": "2b6a66f31458eb1d",
+      "title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+      "link": "https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-12-11T14:00:00+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "大模型"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "15bf381542c984d3",
+      "title": "视频生成再快15 秒？快手可灵4.5 内测支持45 秒直出|可灵AI|快手|4.5 preview_新浪新闻 - 新浪网",
+      "link": "https://www.sina.cn/news/detail/5375041857391910.html",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-11T12:48:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "视频生成再快15 秒？快手可灵4.5 内测支持45 秒直出|可灵AI|快手|4.5 preview_新浪新闻 新浪网",
+      "why": "",
+      "tags": [
+        "视频生成"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "6d0bed423d98fc6a",
+      "title": "FLUX 3.1 Video: Black Forest Labs' reference-to-video model, with pricing, API limits and how to get consistent shots - OpenTools",
+      "link": "https://opentools.ai/news/flux-3-1-video-reference-to-video-pricing-api-limits-guide",
+      "source": "新闻 · 视频生成（英文）",
+      "source_id": "gnews-video-en",
+      "published": "2026-12-11T12:46:48+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "FLUX 3.1 Video: Black Forest Labs' reference-to-video model, with pricing, API limits and how to get consistent shots OpenTools",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "326540fcb3fe45cc",
+      "title": "Chinese AI lab that Anthropic and OpenAI complained to the US government about puts brakes on model over ‘unexpected’ cryptography gains days after America's encryption warnings - The Times of India",
+      "link": "https://timesofindia.indiatimes.com/technology/tech-news/chinese-ai-lab-that-anthropic-and-openai-complained-to-the-us-government-about-puts-brakes-on-model-over-unexpected-cryptography-gains-days-after-americas-encryption-warnings/articleshow/136655745.cms",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-11T12:41:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Chinese AI lab that Anthropic and OpenAI complained to the US government about puts brakes on model over ‘unexpected’ cryptography gains days after America's…",
+      "why": "",
+      "tags": [
+        "llm",
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "0ee983d0770962b3",
+      "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold - The Decoder",
+      "link": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-11T12:29:30+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold The Decoder",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "56a49036109c7ae4",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "link": "https://news.ycombinator.com/item?id=50852005",
+      "source": "Hacker News（100+ 分）",
+      "source_id": "hn-algolia",
+      "published": "2026-12-11T12:28:05+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "",
+      "why": "",
+      "tags": [
+        "llm"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "2cdd33bf490d063a",
+      "title": "SDDAutopilot：让Agent端到端交付可验收软件的工程范式｜AICon北京",
+      "link": "https://www.infoq.cn/article/zDUe7WeAdyrHDvUH3O98",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "published": "2026-12-11T12:00:00+00:00",
+      "category": "industry",
+      "priority": "medium",
+      "summary": "点击查看原文>",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "73ff91921225463f",
+      "title": "UK study finds open-weight AI model matches advanced system in simulated cyber tests - The Times of India",
+      "link": "https://timesofindia.indiatimes.com/technology/aiq/uk-study-finds-open-weight-ai-model-matches-advanced-system-in-simulated-cyber-tests/articleshow/136653042.cms",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-11T11:37:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "UK study finds open-weight AI model matches advanced system in simulated cyber tests The Times of India",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "165dd7878d639ad3",
+      "title": "阿里推HappyWan视频模型，Seedance将首发2.6版应对 - DoNews",
+      "link": "https://www.donews.com/news/detail/8/6797913.html",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-11T11:28:03+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "阿里推HappyWan视频模型，Seedance将首发2.6版应对 DoNews",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "ed22bce9b2b2e4e9",
+      "title": "消息称字节预计先推Seedance 2.6模型，接招阿里HappyWan - 凤凰网科技",
+      "link": "https://tech.ifeng.com/c/8ym4oLTLsg9",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-11T11:27:26+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "消息称字节预计先推Seedance 2.6模型，接招阿里HappyWan 凤凰网科技",
+      "why": "",
+      "tags": [],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "81eccc5f462d7e98",
+      "title": "Anthropic tells AI agent builders to strip out the guardrails their models have outgrown - CEO Economy",
+      "link": "https://ceoeconomy.com/article/anthropic-unhobbling-agent-harnesses-explained",
+      "source": "新闻 · Anthropic / Mistral / xAI",
+      "source_id": "gnews-labs-en",
+      "published": "2026-12-11T11:00:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "Anthropic tells AI agent builders to strip out the guardrails their models have outgrown CEO Economy",
+      "why": "",
+      "tags": [
+        "agent"
+      ],
+      "tracks": []
+    },
+    {
+      "id": "6f4b3c53cab1f517",
+      "title": "曝字节跳动或先推Seedance 2.6 对标阿里HappyWan模型 - Sohu",
+      "link": "https://m.sohu.com/a/1113550369_115831?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "新闻 · 视频生成（中文）",
+      "source_id": "gnews-video-cn",
+      "published": "2026-12-11T10:59:44+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "曝字节跳动或先推Seedance 2.6 对标阿里HappyWan模型 Sohu",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": [
+        "video"
+      ]
+    },
+    {
+      "id": "7b4a742a96efcda3",
+      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放 - Sohu",
+      "link": "https://m.sohu.com/a/1113559817_121207965?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "source": "新闻 · 国内模型公司",
+      "source_id": "gnews-labs-cn",
+      "published": "2026-12-11T10:57:00+00:00",
+      "category": "release",
+      "priority": "medium",
+      "summary": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放 Sohu",
+      "why": "",
+      "tags": [
+        "3D"
+      ],
+      "tracks": []
+    }
+  ]
+}
