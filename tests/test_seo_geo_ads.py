@@ -17,7 +17,7 @@ class SeoGeoAdsTests(unittest.TestCase):
             if page.name.startswith("._"):
                 continue
             rel = page.relative_to(ROOT).as_posix()
-            if rel.startswith(("node_modules/", "templates/")):
+            if rel.startswith((".pixi/", ".mcp/", "projects/", "projects/", "node_modules/", "templates/")):
                 continue
             html_text = page.read_text(encoding="utf-8")
             for raw in re.findall(r'<script type="application/ld\+json">\s*(.*?)\s*</script>', html_text, re.DOTALL):
@@ -33,10 +33,10 @@ class SeoGeoAdsTests(unittest.TestCase):
             if page.name.startswith("._"):
                 continue
             rel = page.relative_to(ROOT).as_posix()
-            if rel.startswith(("node_modules/", "templates/")) or rel in ("404.html", "docs/prd/index.html", "shexian/index.html", "huizhou-diorama/index.html") or (rel.startswith("google") and rel.endswith(".html")):
+            if rel.startswith((".pixi/", ".mcp/", "projects/", "projects/", "node_modules/", "templates/")) or rel in ("404.html", "docs/prd/index.html", "shexian/index.html") or (rel.startswith("google") and rel.endswith(".html")):
                 continue
             html_text = page.read_text(encoding="utf-8")
-            if 'content="noindex"' in html_text:
+            if re.search(r'content="[^"]*noindex[^"]*"', html_text):
                 continue
             m = re.search(r'<link\s+rel="canonical"\s+href="([^"]+)"', html_text)
             self.assertIsNotNone(m, f"{rel} missing canonical link")
@@ -63,7 +63,9 @@ class SeoGeoAdsTests(unittest.TestCase):
             "analytics": {"provider": "goatcounter", "code": "anaxagore"},
             "ads": {"provider": "adsense", "client": "ca-pub-1234567890123456", "slot": "9876543210", "auto_ads": True},
         }
-        self.assertIn("ca-pub-1234567890123456", build.render_analytics(active_site))
+        self.assertNotIn("googlesyndication", build.render_analytics(active_site))
+        self.assertEqual(build.render_adsense_head(empty_site), "")
+        self.assertIn("ca-pub-1234567890123456", build.render_adsense_head(active_site))
         self.assertIn('data-ad-slot="9876543210"', build.render_ad_slot(active_site))
         self.assertIn('name="google-adsense-account" content="ca-pub-1234567890123456"', build.render_verification(active_site))
 
@@ -80,3 +82,30 @@ class SeoGeoAdsTests(unittest.TestCase):
                 self.assertFalse((Path(tmp) / "ads.txt").exists())
             finally:
                 build.ROOT = orig_root
+
+    def test_adsense_remediation_rules(self):
+        for rel in (
+            "radar/index.html",
+            "radar/events/index.html",
+            "radar/jobs/index.html",
+            "radar/tracks/index.html",
+            "radar/contributions/index.html",
+            "status/index.html",
+            "guides/proxy/index.html",
+            "notes/gcp-e2-micro-vps-monitoring/index.html",
+        ):
+            html_text = (ROOT / rel).read_text(encoding="utf-8")
+            self.assertIn('content="noindex, follow"', html_text, f"{rel} missing noindex, follow")
+            self.assertNotIn("adsbygoogle.js", html_text, f"{rel} should not include adsbygoogle.js")
+
+        for rel in ("index.html", "about/index.html", "privacy/index.html", "notes/index.html", "guides/pc/index.html"):
+            html_text = (ROOT / rel).read_text(encoding="utf-8")
+            head, _, body = html_text.partition("</head>")
+            self.assertIn("adsbygoogle.js", head, f"{rel} missing adsbygoogle.js in <head>")
+            self.assertNotIn("adsbygoogle.js", body, f"{rel} should not load adsbygoogle.js in <body>")
+
+        sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
+        for excluded in ("/radar/", "/status/", "/guides/proxy/", "/notes/gcp-e2-micro-vps-monitoring/"):
+            self.assertNotIn(excluded, sitemap, f"sitemap.xml should exclude {excluded}")
+        self.assertIn("https://427795.xyz/privacy/", sitemap)
+        self.assertIn("https://427795.xyz/huizhou-diorama/", sitemap)

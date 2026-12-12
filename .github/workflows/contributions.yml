@@ -11,9 +11,10 @@ on:
         description: "只重做合并：填一个已跑完分析的 run id，直接用它的产物合并渲染，不再调用模型"
         type: string
         default: ""
-  schedule:
-    - cron: "20 1 * * 1"   # 周一：全部仓库
-    - cron: "20 1 * * 4"   # 周四：只刷重点仓库
+  # 已停用自动定时分析；如需运行请通过 workflow_dispatch 手动触发。
+  # schedule:
+  #   - cron: "20 1 * * 1"   # 周一：全部仓库
+  #   - cron: "20 1 * * 4"   # 周四：只刷重点仓库
 permissions: {contents: write}
 concurrency:
   group: contributions

@@ -386,7 +386,10 @@
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Anaxagore", "item": "https://427795.xyz/"}, {"@type": "ListItem", "position": 2, "name": "笔记", "item": "https://427795.xyz/notes/"}, {"@type": "ListItem", "position": 3, "name": "SwiGLU MLP 的前向原理、反向链条与优化思路", "item": "https://427795.xyz/notes/swiglu-mlp-forward-backward-optimization/"}]}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "SwiGLU MLP 的前向原理、反向链条与优化思路", "description": "从前向 shape 到反向 4 个 GEMM + 1 组逐元素，解释 dout 不落 HBM 的 CuTe 融合优化。", "url": "https://427795.xyz/notes/swiglu-mlp-forward-backward-optimization/", "mainEntityOfPage": "https://427795.xyz/notes/swiglu-mlp-forward-backward-optimization/", "inLanguage": "zh-CN", "dateModified": "2026-06-11", "datePublished": "2026-06-11", "keywords": "SwiGLU, MLP, CUDA, B200, CuTe", "isBasedOn": "B200 SwiGLU MLP backward fusion note", "author": {"@type": "Person", "@id": "https://427795.xyz/#person", "name": "Anaxagore", "url": "https://427795.xyz/about/"}, "publisher": {"@type": "Person", "@id": "https://427795.xyz/#person", "name": "Anaxagore", "url": "https://427795.xyz/"}, "image": "https://427795.xyz/assets/og/notes.png"}</script>
     <!-- /build:jsonld -->
-</head>
+    <!-- build:adsense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8508935231095839" crossorigin="anonymous"></script>
+    <!-- /build:adsense -->
+  </head>
   <body>
     <main class="page">
       <header class="hero">
@@ -649,7 +652,6 @@ fused:
     if(b)send("share/"+(b.hasAttribute("data-share-copy")?"copy":"native"),"分享 @ "+location.pathname)
   });
 })();</script>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8508935231095839" crossorigin="anonymous"></script>
     <!-- /build:analytics -->
 </body>
 </html>

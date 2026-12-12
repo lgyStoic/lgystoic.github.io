@@ -50,6 +50,26 @@ GUIDES_DIR = ROOT / "guides"
 GUIDES_JSON = GUIDES_DIR / "guides.json"
 GUIDE_LINKS = GUIDES_DIR / "links.json"
 GUIDE_SUPPORT = GUIDES_DIR / "support.json"
+NOINDEX_PREFIXES = (
+    "radar/",
+    "status/",
+    "guides/proxy/",
+    "notes/gcp-e2-micro-vps-monitoring/",
+)
+NOADS_PREFIXES = (
+    *NOINDEX_PREFIXES,
+    "404.html",
+)
+
+
+def is_noindex_page(rel: str) -> bool:
+    rel = rel.lstrip("/")
+    return any(rel == p.rstrip("/") or rel.startswith(p) for p in NOINDEX_PREFIXES)
+
+
+def ads_allowed(rel: str) -> bool:
+    rel = rel.lstrip("/")
+    return not any(rel == p.rstrip("/") or rel.startswith(p) for p in NOADS_PREFIXES)
 
 
 def esc(value: str) -> str:
@@ -273,7 +293,7 @@ RADAR_DAY_TEMPLATE = """<!doctype html>
     <footer class="site-footer">
       <div class="wrap">
         <span>© 2026 {site_name} · 自动汇总，摘要仅供快速筛选，请以原文为准</span>
-        <span><a href="../">全部往期</a> · <a href="../../privacy/">隐私政策</a> · <a href="../feed.xml">RSS</a></span>
+        <span><a href="../">全部往期</a> · <a href="../feed.xml">RSS</a></span>
       </div>
     </footer>
     <script src="../../site.js" defer></script>
@@ -788,7 +808,7 @@ def write_llms_txt(site: dict, notes: list[dict], guides: list[dict], days: list
               f"- {SITE_URL}/radar/data/jobs.json 岗位（title, company, location, region, level, tags, reasons）",
               f"- {SITE_URL}/radar/data/contributions.json 开源贡献分析与任务卡",
               f"- {SITE_URL}/radar/data/tracks/<id>.json 专题累积时间线（entries, threads, digest, sota）",
-              "", "## 其他", "", f"- [关于]({SITE_URL}/about/)", f"- [隐私政策]({SITE_URL}/privacy/)", f"- [运行状态]({SITE_URL}/status/)", f"- [站点地图]({SITE_URL}/sitemap.xml)", f"- [笔记 RSS]({SITE_URL}/feed.xml)", ""]
+              "", "## 其他", "", f"- [关于]({SITE_URL}/about/)", f"- [运行状态]({SITE_URL}/status/)", f"- [站点地图]({SITE_URL}/sitemap.xml)", f"- [笔记 RSS]({SITE_URL}/feed.xml)", ""]
     (ROOT / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
 
 
@@ -1033,6 +1053,7 @@ TRACK_PAGE_TEMPLATE = """<!doctype html>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title} | Anaxagore</title>
     <meta name="description" content="{description}" />
+    <meta name="robots" content="noindex, follow" />
     <link rel="canonical" href="{canonical}" />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="{title}" />
@@ -1391,20 +1412,26 @@ ANALYTICS_EVENTS_JS = """(function(){
 
 
 def render_analytics(site: dict) -> str:
-    """GoatCounter 计数脚本 + 推荐位 / 广告位 / 外链 / 分享事件埋点 + 可选 Google AdSense 脚本。未配置项不发任何外部请求。"""
+    """GoatCounter 计数脚本 + 推荐位 / 广告位 / 外链 / 分享事件埋点。未配置项不发任何外部请求。"""
     parts = []
     a = site.get("analytics") or {}
     code = (a.get("code") or "").strip()
     if code and a.get("provider", "goatcounter") == "goatcounter":
         parts.append(f'    <script data-goatcounter="https://{esc(code)}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>')
         parts.append(f"    <script>{ANALYTICS_EVENTS_JS}</script>")
+    return "\n".join(parts)
+
+
+def render_adsense_head(site: dict) -> str:
+    """Google AdSense <head> 脚本：仅在允许展示广告且已配置 client 时输出。"""
     ads = site.get("ads") or {}
     client = (ads.get("client") or "").strip()
     if client and ads.get("provider", "adsense") == "adsense" and ads.get("auto_ads", True):
-        parts.append(
-            f'    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={esc(client)}" crossorigin="anonymous"></script>'
+        return (
+            f'    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={esc(client)}" '
+            'crossorigin="anonymous"></script>'
         )
-    return "\n".join(parts)
+    return ""
 
 
 def render_ad_slot(site: dict) -> str:
@@ -1537,20 +1564,48 @@ def render_site_header(site: dict, prefix: str, current: str | None) -> str:
     )
 
 
+def sync_head_tags(text: str, rel: str, site: dict) -> str:
+    """统一维护页面 <head> 内的 robots（noindex, follow）与 Google AdSense 脚本。"""
+    if "</head>" not in text:
+        return text
+    if is_noindex_page(rel):
+        if re.search(r'<meta\s+name="robots"\s+content="[^"]*"\s*/?>', text):
+            text = re.sub(
+                r'<meta\s+name="robots"\s+content="[^"]*"\s*/?>',
+                '<meta name="robots" content="noindex, follow" />',
+                text,
+                count=1,
+            )
+        else:
+            text = text.replace("</head>", '    <meta name="robots" content="noindex, follow" />\n  </head>', 1)
+    text = re.sub(r'[ \t]*<!-- build:adsense -->.*?<!-- /build:adsense -->\n?', "", text, flags=re.DOTALL)
+    text = re.sub(
+        r'[ \t]*<script[^>]*pagead2\.googlesyndication\.com/pagead/js/adsbygoogle\.js[^>]*></script>\n?',
+        "",
+        text,
+    )
+    if ads_allowed(rel) and "<!-- build:analytics -->" in text:
+        ads_script = render_adsense_head(site)
+        if ads_script:
+            block = f"    <!-- build:adsense -->\n{ads_script}\n    <!-- /build:adsense -->\n  </head>"
+            text = text.replace("</head>", block, 1)
+    return text
+
+
 def inject_site_chrome(site: dict) -> int:
-    """给所有带 <!-- build:header --> 的页面生成头部；带 build:site-name 的位置填站名；统一 canonical 与 og:url/og:image 主域名。"""
+    """给所有带 <!-- build:header --> 的页面生成头部；带 build:site-name 的位置填站名；统一 canonical、robots 与 AdSense <head> 注入。"""
     n = 0
     for page in sorted(ROOT.glob("**/*.html")):
         rel = page.relative_to(ROOT).as_posix()
-        if page.name.startswith("._") or rel.startswith(("radar/20", "node_modules/", "templates/")):
+        if page.name.startswith("._") or rel.startswith((".pixi/", ".mcp/", "radar/20", "projects/", "projects/", "node_modules/", "templates/")):
             continue
         text = page.read_text(encoding="utf-8")
-        # 统一将页面头部 canonical / og:url / og:image 的旧域名替换为主域名 SITE_URL
         rewritten = re.sub(
             r'(<(?:link\s+rel="canonical"|meta\s+property="og:(?:url|image)")[^>]*\b(?:href|content)=")(?:https://lgystoic\.github\.io|https://garryling\.427795\.xyz)(?=[/"])',
             lambda m: m.group(1) + SITE_URL,
             text,
         )
+        rewritten = sync_head_tags(rewritten, rel, site)
         if rewritten != text:
             page.write_text(rewritten, encoding="utf-8")
             text = rewritten
@@ -1568,7 +1623,7 @@ def inject_site_chrome(site: dict) -> int:
         if "<!-- build:analytics -->" in text:
             blocks["analytics"] = render_analytics(site)
         if "<!-- build:ad -->" in text:
-            blocks["ad"] = render_ad_slot(site)
+            blocks["ad"] = render_ad_slot(site) if ads_allowed(rel) else ""
         if "<!-- build:comments -->" in text:
             blocks["comments"] = render_comments(site)
         if blocks:
@@ -1629,28 +1684,18 @@ def write_feed(notes: list[dict]) -> None:
 
 
 def write_sitemap(notes: list[dict], days: list[dict], guides: list[dict] | None = None, track_urls: list[str] | None = None) -> None:
-    latest = notes[0].get("updated") if notes else None
-    urls = [(f"{SITE_URL}/", latest), (f"{SITE_URL}/notes/", latest), (f"{SITE_URL}/about/", None), (f"{SITE_URL}/privacy/", None)]
-    urls.append((f"{SITE_URL}/radar/jobs/", None))
-    urls.append((f"{SITE_URL}/radar/contributions/", None))
-    contribution_data = ROOT / "radar/data/contributions.json"
-    if contribution_data.exists():
-        try:
-            contribution_repos = json.loads(contribution_data.read_text()).get("repos", [])
-            from contributions import slug as contribution_slug
-            urls += [(f"{SITE_URL}/radar/contributions/{contribution_slug(r['repo'])}/", None) for r in contribution_repos]
-        except (OSError, json.JSONDecodeError, KeyError):
-            pass
-    urls += [(SITE_URL + note_href(n, from_root=False), n.get("updated")) for n in notes]
-    pub = [g for g in (guides or []) if g.get("status") == "published"]
+    indexable_notes = [n for n in notes if not is_noindex_page(note_href(n, from_root=False))]
+    latest = indexable_notes[0].get("updated") if indexable_notes else (notes[0].get("updated") if notes else None)
+    urls = [(f"{SITE_URL}/", latest), (f"{SITE_URL}/notes/", latest), (f"{SITE_URL}/about/", None)]
+    if (ROOT / "privacy" / "index.html").exists():
+        urls.append((f"{SITE_URL}/privacy/", None))
+    if (ROOT / "huizhou-diorama" / "index.html").exists():
+        urls.append((f"{SITE_URL}/huizhou-diorama/", None))
+    urls += [(SITE_URL + note_href(n, from_root=False), n.get("updated")) for n in indexable_notes]
+    pub = [g for g in (guides or []) if g.get("status") == "published" and not is_noindex_page(g.get("path", ""))]
     if pub:
         urls.append((f"{SITE_URL}/guides/", max(g.get("updated", "") for g in pub) or None))
         urls += [(SITE_URL + g["path"], g.get("updated")) for g in pub]
-    for path in track_urls or []:
-        urls.append((f"{SITE_URL}{path}", days[0]["date"] if days else None))
-    if days:
-        urls.append((f"{SITE_URL}/radar/", days[0]["date"]))
-        urls.append((f"{SITE_URL}/radar/events/", days[0]["date"]))
     body = "\n".join(
         f"  <url>\n    <loc>{esc(loc)}</loc>\n"
         + (f"    <lastmod>{esc(mod)}</lastmod>\n" if mod else "")

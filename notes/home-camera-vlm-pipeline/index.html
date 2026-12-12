@@ -36,7 +36,10 @@
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Anaxagore", "item": "https://427795.xyz/"}, {"@type": "ListItem", "position": 2, "name": "笔记", "item": "https://427795.xyz/notes/"}, {"@type": "ListItem", "position": 3, "name": "用 VLM 把家庭摄像头压成状态序列：一个看护记录系统的设计", "item": "https://427795.xyz/notes/home-camera-vlm-pipeline/"}]}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "用 VLM 把家庭摄像头压成状态序列：一个看护记录系统的设计", "description": "三个家用摄像头接一个视觉模型，把连续画面变成可查询的状态序列。记录其中的取舍：帧差闸门如何把模型调用压到接近零、输出格式为什么不用 JSON、状态机为什么必须忽略 unknown，以及门口那一路为什么从轮询改成边沿触发。", "url": "https://427795.xyz/notes/home-camera-vlm-pipeline/", "mainEntityOfPage": "https://427795.xyz/notes/home-camera-vlm-pipeline/", "inLanguage": "zh-CN", "dateModified": "2026-09-19", "datePublished": "2026-09-19", "keywords": "VLM, System Design, 成本优化, 状态机, 家庭自动化", "isBasedOn": "ruirui-tracker / 自建家庭视觉管线", "author": {"@type": "Person", "@id": "https://427795.xyz/#person", "name": "Anaxagore", "url": "https://427795.xyz/about/"}, "publisher": {"@type": "Person", "@id": "https://427795.xyz/#person", "name": "Anaxagore", "url": "https://427795.xyz/"}, "image": "https://427795.xyz/assets/og/notes.png"}</script>
     <!-- /build:jsonld -->
-</head>
+    <!-- build:adsense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8508935231095839" crossorigin="anonymous"></script>
+    <!-- /build:adsense -->
+  </head>
   <body>
     <!-- build:header -->
     <header class="site-header">
@@ -513,7 +516,6 @@ Anaxagore
     if(b)send("share/"+(b.hasAttribute("data-share-copy")?"copy":"native"),"分享 @ "+location.pathname)
   });
 })();</script>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8508935231095839" crossorigin="anonymous"></script>
     <!-- /build:analytics -->
   </body>
 </html>

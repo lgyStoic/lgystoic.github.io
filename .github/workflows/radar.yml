@@ -1,14 +1,15 @@
 name: AI 信息雷达
 
 on:
-  schedule:
-    # 北京时间 07:17 / 08:43 / 10:31。各阶段只跳过已提交的当天产物。
-    - cron: "17 23 * * *"
-    - cron: "43 0 * * *"
-    - cron: "31 2 * * *"
-  push:
-    branches: [master]
-    paths: [radar/trigger]
+  # 已停用自动定时与 push 触发；如需运行请通过 workflow_dispatch 手动触发。
+  # schedule:
+  #   # 北京时间 07:17 / 08:43 / 10:31。各阶段只跳过已提交的当天产物。
+  #   - cron: "17 23 * * *"
+  #   - cron: "43 0 * * *"
+  #   - cron: "31 2 * * *"
+  # push:
+  #   branches: [master]
+  #   paths: [radar/trigger]
   workflow_dispatch:
     inputs:
       window_hours:

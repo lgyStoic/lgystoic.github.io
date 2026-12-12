@@ -1,12 +1,13 @@
 name: 雷达交付邮件告警
 
 on:
-  workflow_run:
-    workflows: [AI 信息雷达]
-    types: [completed]
-  schedule:
-    # 北京时间 18:17 复核当天产物，覆盖雷达调度完全未触发的情况。
-    - cron: "17 10 * * *"
+  # 已停用自动告警触发；如需运行请通过 workflow_dispatch 手动触发。
+  # workflow_run:
+  #   workflows: [AI 信息雷达]
+  #   types: [completed]
+  # schedule:
+  #   # 北京时间 18:17 复核当天产物，覆盖雷达调度完全未触发的情况。
+  #   - cron: "17 10 * * *"
   workflow_dispatch:
     inputs:
       send_test_email:
