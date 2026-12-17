@@ -1,7 +1,37 @@
 # CLAUDE.md
 
-先读同目录的 `AGENTS.md`（给所有 agent 的总说明），再按它读 `docs/prd/agent.md` 与要动模块的 PRD。
+给任何接手这个仓库的 agent（Claude Code、Codex、Cursor 等）。人读的说明见 `README.md`。
 
-铁律摘要：纯静态无框架；手机 340–430px 不横向溢出（Playwright 量 scrollWidth）；`radar/data/*.json` 是公开 API 不放密钥；模型调用走 `tools/radar.py:call_llm_json` 且无 key 时退回规则；单源失败不拖垮整轮；加源先跑 probe.yml；指南用词「推荐」不写「推广」。
+## 这是什么
 
-改完：`python3 -m pytest -q tests && python3 tools/build.py`，提交生成物；走分支 → PR squash 到 master；改了功能顺手更新对应 PRD。
+Anaxagore（`https://427795.xyz` / `lgystoic.github.io`）：托管在 GitHub Pages 上的纯静态个人站点。核心内容包括：
+- 交互作品：香港全境像素志（`https://hk.427795.xyz/`）、澳门全境像素志（`https://macau.427795.xyz/`）、徽州古城 16K 动态像素沙盘（`/huizhou-diorama/`）、一城徽州三维游记（`/shexian/`）
+- 技术笔记（`/notes/`，索引 `notes/notes.json`）
+- 上手指南（`/guides/`，索引 `guides/guides.json`）
+- 关于与隐私政策（`/about/`、`/privacy/`）
+
+本地不入库的草稿、数据、密钥统一放在 `_local/`（通过 `.git/info/exclude` 纯本地忽略，绝不进入公开 Git 历史）。
+
+## 开始任何任务前
+
+1. 读 `docs/prd/agent.md`：不变量、仓库地图、命令与发布流程。
+2. 读要动的模块的 PRD：`docs/prd/<模块>.md`（索引 `docs/prd/README.md`）。
+
+## 铁律
+
+- 纯静态、无框架、零外部字体请求；页面不加载第三方脚本（GoatCounter 统计、giscus 评论与允许页的 AdSense 除外）。
+- 手机 340–430px 不横向溢出：可用 `tools/check_mobile.py` 验证 `scrollWidth <= viewport`。
+- 指南用词写「推荐」不写「推广」；无免责声明、无地址生成器。
+- 严禁提交 `_local/`、`.mcp/`、`.pixi/`、`pixi.toml`、`pixi.lock`、`._*` 或任何密钥。
+- 不把 AI 模型型号写进 commit / PR。
+
+## 改完怎么交
+
+```bash
+python3 tools/build.py && python3 -m pytest -q tests
+```
+
+## 相关目录
+
+- `projects/`：外部开源项目的浅克隆 submodule；主仓库只提交 submodule 指针，流程见 `projects/README.md`。
+- `_local/`：纯本地工作区（`scratch/`、`drafts/`、`data/`、`secrets/`），仅本机存在。

@@ -1,114 +1,96 @@
 {
   "name": "Anaxagore",
-  "tagline": "GPU kernel · 生成模型 · 深圳",
-  "description": "一个跑在 GitHub 上的个人平台：记我写的和读的，看机器替我盯着的世界，做定时替我跑的小工具。",
+  "tagline": "GPU kernel · 生成模型 · 空间可视化",
+  "description": "Anaxagore（lgyStoic）的个人站点：交互式城市像素沙盘与三维游记、GPU kernel 与生成模型笔记、AI 工具上手指南。纯静态构建，托管于 GitHub Pages。",
   "url": "https://427795.xyz",
   "nav": [
+    "works",
     "notes",
-    "radar",
-    "tracks",
-    "events",
-    "jobs",
     "guides",
     "about"
   ],
   "modules": [
     {
+      "id": "works",
+      "name": "交互作品",
+      "path": "/#works",
+      "nav_label": "作品"
+    },
+    {
       "id": "notes",
-      "role": "记",
       "name": "笔记",
       "path": "/notes/",
-      "blurb": "课程、论文、性能实验的整理，写给半年后的自己。",
-      "status": "notes",
-      "script": null,
+      "blurb": "GPU kernel、生成模型、系统设计与城市数据的工程笔记，写给半年后的自己。",
       "nav_label": "笔记"
     },
     {
       "id": "guides",
-      "role": "记",
       "name": "上手指南",
       "path": "/guides/",
-      "blurb": "离职后从零开始用 AI 工具的三步：租一台电脑、装好代理、注册 ChatGPT。",
-      "status": "guides",
-      "script": null,
+      "blurb": "从零开始用 AI 工具的三步：租一台电脑、装好代理、注册 ChatGPT。",
       "nav_label": "指南"
     },
     {
-      "id": "radar",
-      "role": "看",
-      "name": "每日雷达",
-      "path": "/radar/",
-      "blurb": "29 个源每天早上 8 点前后抓一遍，去重后由模型排优先级、写一句话摘要。",
-      "status": "radar",
-      "script": "tools/radar.py",
-      "nav_label": "雷达"
-    },
-    {
-      "id": "tracks",
-      "role": "看",
-      "name": "专题追踪",
-      "path": "/radar/tracks/",
-      "blurb": "视频生成模型、世界模型两条线的累积时间线：按模型串成线程，每周一段综述和一张现状表。",
-      "status": "tracks",
-      "script": "tools/tracks.py",
-      "nav_label": "专题"
-    },
-    {
-      "id": "events",
-      "role": "看",
-      "name": "活动清单",
-      "path": "/radar/events/",
-      "blurb": "深圳 / 广州 / 香港及线上可以报名的聚会、黑客松、比赛、讲座，按日期排。",
-      "status": "events",
-      "script": "tools/events.py",
-      "nav_label": "活动"
-    },
-    {
-      "id": "jobs",
-      "role": "看",
-      "name": "工作机会",
-      "path": "/radar/jobs/",
-      "blurb": "深圳优先，兼顾远程与海外；AI Infra、DiT、端侧部署、训推加速。",
-      "status": null,
-      "script": "tools/jobs.py",
-      "nav_label": "工作"
-    },
-    {
-      "id": "inbox",
-      "role": "做",
-      "name": "收件箱",
-      "path": "https://github.com/lgyStoic/radar-inbox",
-      "blurb": "小红书、微信这类抓不到的，手机一键投递，次日整理进私有仓库。",
-      "status": "inbox",
-      "script": "tools/inbox.py",
-      "private": true
-    },
-    {
-      "id": "status",
-      "role": "做",
-      "name": "运行状态",
-      "path": "/status/",
-      "blurb": "流水线最近一次运行、源健康表、每日巡检报告。",
-      "status": "status",
-      "script": null
-    },
-    {
       "id": "about",
-      "role": "",
       "name": "关于",
       "path": "/about/",
       "blurb": "我是谁、这个站是什么、怎么搭的。",
-      "status": null,
-      "script": null,
-      "card": false,
       "nav_label": "关于"
+    }
+  ],
+  "works": [
+    {
+      "id": "hk",
+      "tone": "hk",
+      "badge": "hk.427795.xyz",
+      "kicker": "10.4B Pixels · 3D 城区与行山",
+      "name": "香港全境像素志",
+      "url": "https://hk.427795.xyz/",
+      "external": true,
+      "summary": "以 104 亿像素呈现香港全境等角动态沙盘，收录 22 个城市地标、中环与尖沙咀 3D 实景逛吃、120 条行山径及 5 条地政实景山脊 3D 走廊。",
+      "tags": ["104 亿像素", "3D 实景", "120 条行山径", "CSDI 地形"]
+    },
+    {
+      "id": "macau",
+      "tone": "macau",
+      "badge": "macau.427795.xyz",
+      "kicker": "Pixel Atlas · 澳门全境",
+      "name": "澳门全境像素志",
+      "url": "https://macau.427795.xyz/",
+      "external": true,
+      "summary": "澳门等角像素动态沙盘与城市空间导览，高分辨率瓦片地图结合历史城区地标与沉浸式城市探索体验。",
+      "tags": ["等角沙盘", "瓦片地图", "历史城区", "纯静态 Web"]
+    },
+    {
+      "id": "huizhou",
+      "tone": "huizhou",
+      "badge": "huizhou.427795.xyz",
+      "kicker": "16K Diorama · WebGL2",
+      "name": "徽州古城 16K 动态像素沙盘",
+      "url": "https://huizhou.427795.xyz/",
+      "external": true,
+      "summary": "基于 OSM 路网、Copernicus DEM 与 Blender 五通道渲染，结合 DZI 超大瓦片、WebGL2 练江水波、IDM 车流仿真与 45° 高度遮挡。",
+      "tags": ["16K DZI", "WebGL2", "Blender", "Three.js"],
+      "note_url": "/notes/huizhou-pixel-diorama/",
+      "note_label": "工程复盘"
+    },
+    {
+      "id": "shexian",
+      "tone": "shexian",
+      "badge": "/shexian/",
+      "kicker": "3D City Journal",
+      "name": "一城徽州 · 歙县古城游记",
+      "url": "/shexian/",
+      "external": false,
+      "summary": "在浏览器里走读的三维古城游记：沿城门、石坊、府衙与街巷展开城中八记路线，支持实景照片对照与自由环视。",
+      "tags": ["Three.js", "三维走读", "实景对照", "城中八记"]
     }
   ],
   "analytics": {
     "provider": "goatcounter",
     "code": "anaxagore",
     "public": false,
-    "_readme": "code 填 GoatCounter 站点代号（https://<code>.goatcounter.com）；为空则全站不加统计脚本。public 为 true 时状态页链接到公开看板。"
+    "_readme": "code 填 GoatCounter 站点代号（https://<code>.goatcounter.com）；为空则全站不加统计脚本。"
   },
   "comments": {
     "provider": "giscus",
@@ -116,14 +98,14 @@
     "repo_id": "",
     "category": "Comments",
     "category_id": "",
-    "_readme": "giscus：仓库开启 Discussions、安装 giscus App 后，到 giscus.app 选仓库和分类，把 data-repo-id / data-category-id 填到 repo_id / category_id。为空则不渲染评论区。"
+    "_readme": "giscus：仓库开启 Discussions、安装 giscus App 后，填入 data-repo-id / data-category-id；为空则不渲染评论区。"
   },
   "ads": {
     "provider": "adsense",
     "client": "ca-pub-8508935231095839",
     "slot": "",
     "auto_ads": true,
-    "_readme": "Google AdSense：填 client（如 ca-pub-xxxxxxxxxxxxxxxx）后，build 自动在根目录生成 ads.txt，并在全站注入 google-adsense-account meta 与 AdSense 脚本；若同时填 slot，则在带 <!-- build:ad --> 的文章或指南页底部渲染广告单元。client 为空时不输出任何广告脚本。"
+    "_readme": "Google AdSense：填 client 后 build 自动生成 ads.txt 并在允许页注入脚本；填 slot 则在 <!-- build:ad --> 处渲染广告单元。"
   },
   "seo": {
     "verification": {
@@ -131,10 +113,8 @@
       "google": "Ap_uQfuPEGHLfacf0NThyqDOn00b115xSVv1ZrS2-pk",
       "baidu": "",
       "sogou": "",
-      "shenma": "",
-      "_readme": "站长平台给的验证码填这里，build 注入首页 <head>：bing→msvalidate.01，google→google-site-verification，baidu→baidu-site-verification，sogou→sogou_site_verification，shenma→shenma-site-verification。为空不输出。"
+      "shenma": ""
     },
-    "indexnow_key": "5098ea1d920f9f3ecc6f40112c90cab0",
-    "_indexnow": "IndexNow（Bing / Yandex / Naver 共用）的站点密钥；根目录必须有同名 <key>.txt 文件，内容就是密钥。tools/indexnow.py 在 radar.yml 推送成功后把当天有变化的页面推给搜索引擎。"
+    "indexnow_key": "5098ea1d920f9f3ecc6f40112c90cab0"
   }
 }
