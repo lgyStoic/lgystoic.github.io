@@ -17,14 +17,14 @@ class SeoGeoAdsTests(unittest.TestCase):
             if page.name.startswith("._"):
                 continue
             rel = page.relative_to(ROOT).as_posix()
-            if rel.startswith((".pixi/", ".mcp/", "projects/", "projects/", "node_modules/", "templates/")):
+            if rel.startswith(build.SKIP_PREFIXES):
                 continue
             html_text = page.read_text(encoding="utf-8")
             for raw in re.findall(r'<script type="application/ld\+json">\s*(.*?)\s*</script>', html_text, re.DOTALL):
                 parsed = json.loads(raw)
                 self.assertIsInstance(parsed, dict, f"{rel} has non-object JSON-LD")
                 blocks += 1
-        self.assertGreaterEqual(blocks, 150)
+        self.assertGreaterEqual(blocks, 35)
 
     def test_canonicals_match_site_url(self):
         site_url = build.SITE_URL
@@ -33,7 +33,7 @@ class SeoGeoAdsTests(unittest.TestCase):
             if page.name.startswith("._"):
                 continue
             rel = page.relative_to(ROOT).as_posix()
-            if rel.startswith((".pixi/", ".mcp/", "projects/", "projects/", "node_modules/", "templates/")) or rel in ("404.html", "docs/prd/index.html", "shexian/index.html") or (rel.startswith("google") and rel.endswith(".html")):
+            if rel.startswith(build.SKIP_PREFIXES) or rel in ("404.html", "docs/prd/index.html", "shexian/index.html") or (rel.startswith("google") and rel.endswith(".html")):
                 continue
             html_text = page.read_text(encoding="utf-8")
             if re.search(r'content="[^"]*noindex[^"]*"', html_text):
@@ -42,16 +42,15 @@ class SeoGeoAdsTests(unittest.TestCase):
             self.assertIsNotNone(m, f"{rel} missing canonical link")
             self.assertTrue(m.group(1).startswith(site_url + "/"), f"{rel} canonical {m.group(1)} does not start with {site_url}/")
 
-    def test_jobs_jsonld_contains_job_postings(self):
-        out = build.render_jobs_jsonld(limit=5)
-        self.assertIn("JobPosting", out)
-        raw = re.search(r'<script type="application/ld\+json">(.*)</script>', out, re.DOTALL).group(1)
-        data = json.loads(raw)
-        self.assertEqual(data["@type"], "ItemList")
-        first = data["itemListElement"][0]["item"]
-        self.assertEqual(first["@type"], "JobPosting")
-        for key in ("title", "datePosted", "hiringOrganization", "jobLocation", "description"):
-            self.assertTrue(first.get(key), f"JobPosting missing {key}")
+    def test_featured_works_rendered_on_home(self):
+        home = (ROOT / "index.html").read_text(encoding="utf-8")
+        for expected in (
+            "https://hk.427795.xyz/",
+            "https://macau.427795.xyz/",
+            "https://huizhou.427795.xyz/",
+            "./shexian/",
+        ):
+            self.assertIn(expected, home, f"index.html missing featured work link {expected}")
 
     def test_ads_disabled_by_default_and_enabled_when_configured(self):
         empty_site = {"analytics": {"provider": "goatcounter", "code": "anaxagore"}, "ads": {"provider": "adsense", "client": "", "slot": ""}}
@@ -85,12 +84,6 @@ class SeoGeoAdsTests(unittest.TestCase):
 
     def test_adsense_remediation_rules(self):
         for rel in (
-            "radar/index.html",
-            "radar/events/index.html",
-            "radar/jobs/index.html",
-            "radar/tracks/index.html",
-            "radar/contributions/index.html",
-            "status/index.html",
             "guides/proxy/index.html",
             "notes/gcp-e2-micro-vps-monitoring/index.html",
         ):
@@ -108,4 +101,26 @@ class SeoGeoAdsTests(unittest.TestCase):
         for excluded in ("/radar/", "/status/", "/guides/proxy/", "/notes/gcp-e2-micro-vps-monitoring/"):
             self.assertNotIn(excluded, sitemap, f"sitemap.xml should exclude {excluded}")
         self.assertIn("https://427795.xyz/privacy/", sitemap)
-        self.assertIn("https://427795.xyz/huizhou-diorama/", sitemap)
+
+    def test_daily_is_indexable_and_has_no_ads(self):
+        directory = ROOT / "sglang-daily"
+        pages = [directory / "index.html", *sorted(directory.glob("????-??-??/index.html"))]
+        self.assertGreater(len(pages), 1)
+        sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
+        for page in pages:
+            with self.subTest(page=page):
+                rel = page.relative_to(ROOT).as_posix()
+                canonical = build.SITE_URL + "/" + rel.removesuffix("index.html")
+                html_text = page.read_text(encoding="utf-8")
+                self.assertFalse(build.ads_allowed(rel))
+                self.assertFalse(build.is_noindex_page(rel))
+                self.assertNotIn("adsbygoogle.js", html_text)
+                self.assertNotIn("data-ad-slot", html_text)
+                self.assertNotIn("noindex", html_text)
+                self.assertIn(f'<link rel="canonical" href="{canonical}"', html_text)
+                self.assertIn(f"<loc>{canonical}</loc>", sitemap)
+                blocks = re.findall(r'<script type="application/ld\+json">\s*(.*?)\s*</script>', html_text, re.S)
+                self.assertTrue(blocks)
+                schemas = [json.loads(block) for block in blocks]
+                types = {obj["@type"] for schema in schemas for obj in schema.get("@graph", [schema])}
+                self.assertEqual(types, {"CollectionPage"} if page.parent == directory else {"BreadcrumbList", "TechArticle"})

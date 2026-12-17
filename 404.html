@@ -7,7 +7,7 @@
     <meta name="robots" content="noindex" />
     <link
       rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b1b1a'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='32' font-family='Helvetica,Arial' font-weight='700' fill='%23fbfaf8'%3EA%3C/text%3E%3C/svg%3E"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090b'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='32' font-family='ui-monospace,Menlo,monospace' font-weight='700' fill='%23fafafa'%3EA%3C/text%3E%3C/svg%3E"
     />
     <link rel="stylesheet" href="/site.css" />
     <script>
@@ -26,11 +26,9 @@
           <span>Anaxagore</span>
         </a>
         <nav class="site-nav" aria-label="主导航">
+          <a href="/#works">作品</a>
+          <a href="/sglang-daily/">日报</a>
           <a href="/notes/">笔记</a>
-          <a href="/radar/">雷达</a>
-          <a href="/radar/tracks/">专题</a>
-          <a href="/radar/events/">活动</a>
-          <a href="/radar/jobs/">工作</a>
           <a href="/guides/">指南</a>
           <a href="/about/">关于</a>
           <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换深浅色">
@@ -45,14 +43,18 @@
       <section class="notfound">
         <p class="kicker">404</p>
         <h1>这个页面还没有整理出来。</h1>
-        <p>链接可能过期了，或者笔记还在草稿里。</p>
+        <p>链接可能已经下线，或者笔记还在草稿里。</p>
         <ul class="links">
           <li><a href="/">回到首页</a></li>
+          <li><a href="/#works">交互作品</a></li>
           <li><a href="/notes/">笔记归档</a></li>
+          <li><a href="/guides/">上手指南</a></li>
         </ul>
       </section>
     </main>
-  <!-- build:analytics -->
+
+    <script src="/site.js" defer></script>
+    <!-- build:analytics -->
     <script data-goatcounter="https://anaxagore.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
     <script>(function(){
   function gc(){return window.goatcounter&&window.goatcounter.count?window.goatcounter:null}

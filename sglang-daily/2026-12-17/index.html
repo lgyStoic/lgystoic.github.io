@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SGLang &amp; SGLang-Omni 日报 · 2026-12-17 | Anaxagore</title>
+  <meta name="description" content="SGLang覆盖 Qwen-Image 2.1 解码器并行预编译、π0.5 动作图 LRU、长视频分组编码和 Qwen4 单请求 SM120 优化栈。 SGLang-Omni涉及 GPT-SoVITS 首句流式发送、跨容器复用原生 JIT 缓存和 Apple ANE 会议转写。" />
+  <link rel="canonical" href="https://427795.xyz/sglang-daily/2026-12-17/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="SGLang &amp; SGLang-Omni 日报 · 2026-12-17" />
+  <meta property="og:description" content="SGLang覆盖 Qwen-Image 2.1 解码器并行预编译、π0.5 动作图 LRU、长视频分组编码和 Qwen4 单请求 SM120 优化栈。 SGLang-Omni涉及 GPT-SoVITS 首句流式发送、跨容器复用原生 JIT 缓存和 Apple ANE 会议转写。" />
+  <meta property="og:url" content="https://427795.xyz/sglang-daily/2026-12-17/" />
+  <meta property="og:site_name" content="Anaxagore" />
+  <link rel="alternate" type="application/rss+xml" title="SGLang &amp; SGLang-Omni 工程日报" href="../feed.xml" />
+  <link rel="stylesheet" href="../../site.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Anaxagore", "item": "https://427795.xyz/"}, {"@type": "ListItem", "position": 2, "name": "SGLang & SGLang-Omni 工程日报", "item": "https://427795.xyz/sglang-daily/"}, {"@type": "ListItem", "position": 3, "name": "SGLang & SGLang-Omni 日报 · 2026-12-17", "item": "https://427795.xyz/sglang-daily/2026-12-17/"}]}, {"@type": "TechArticle", "headline": "SGLang & SGLang-Omni 日报 · 2026-12-17", "description": "SGLang覆盖 Qwen-Image 2.1 解码器并行预编译、π0.5 动作图 LRU、长视频分组编码和 Qwen4 单请求 SM120 优化栈。 SGLang-Omni涉及 GPT-SoVITS 首句流式发送、跨容器复用原生 JIT 缓存和 Apple ANE 会议转写。", "datePublished": "2026-12-17", "dateModified": "2026-12-17", "url": "https://427795.xyz/sglang-daily/2026-12-17/", "mainEntityOfPage": "https://427795.xyz/sglang-daily/2026-12-17/", "inLanguage": "zh-CN", "keywords": ["SGLang", "SGLang-Omni", "单卡优化", "主干更新", "路线图"], "author": {"@type": "Person", "name": "Anaxagore", "url": "https://427795.xyz/about/"}}]}</script>
+</head>
+<body class="wide">
+  <!-- build:header -->
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="../../" aria-label="首页">
+          <span class="brand-mark">A</span>
+          <span>Anaxagore</span>
+        </a>
+        <nav class="site-nav" aria-label="主导航">
+          <a href="../../#works">作品</a>
+          <a href="../../sglang-daily/" aria-current="page">日报</a>
+          <a href="../../notes/">笔记</a>
+          <a href="../../guides/">指南</a>
+          <a href="../../about/">关于</a>
+          <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换深浅色">
+            <span data-theme-icon>◑</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+    <!-- /build:header -->
+  <main class="wrap daily-main">
+<article>
+  <section class="intro">
+    <a class="text-link" href="../">← 日报归档</a>
+    <p class="daily-date"><time datetime="2026-12-17">2026-12-17</time></p>
+    <h1>SGLang &amp; SGLang-Omni 日报 · 2026-12-17</h1>
+    <p class="bio">SGLang覆盖 Qwen-Image 2.1 解码器并行预编译、π0.5 动作图 LRU、长视频分组编码和 Qwen4 单请求 SM120 优化栈。 SGLang-Omni涉及 GPT-SoVITS 首句流式发送、跨容器复用原生 JIT 缓存和 Apple ANE 会议转写。</p>
+    <p class="daily-window">2026-12-16T02:01:46Z 至 2026-12-17T02:01:43Z（UTC，CST 2026-12-16 10:01:46 至 2026-12-17 10:01:43）</p>
+    <div class="daily-stats"><div><strong>SGLang</strong><span>108 Commit · 15 精选</span></div><div><strong>SGLang-Omni</strong><span>17 Commit · 5 精选</span></div></div>
+  </section>
+  <div class="daily-prose"><h2 id="一-今日巡检速览">一、今日巡检速览</h2>
+<ul>
+<li><strong>巡检时间窗</strong>：2026-12-16T02:01:46Z 至 2026-12-17T02:01:43Z（UTC，CST 2026-12-16 10:01:46 至 2026-12-17 10:01:43）。两仓共 125 条新合并 Commit，精选 20 项。
+</li>
+</ul>
+<ul>
+<li><strong>路线图</strong>方面，Diffusion、MLLM 和 FlashStates（<a href="https://github.com/sgl-project/sglang/issues/43313" target="_blank" rel="noopener noreferrer">#43313</a>、<a href="https://github.com/sgl-project/sglang/issues/43314" target="_blank" rel="noopener noreferrer">#43314</a>、<a href="https://github.com/sgl-project/sglang/issues/50700" target="_blank" rel="noopener noreferrer">#50700</a>）无新增活动；Physical AI <a href="https://github.com/sgl-project/sglang/issues/53203" target="_blank" rel="noopener noreferrer">#53203</a> 新增 1 评至 33 评，@Sendoh-code 表示 GR00T-N1.7 <a href="https://github.com/sgl-project/sglang/pull/55708" target="_blank" rel="noopener noreferrer">#55708</a> 已就绪，请求评审。未见新增或替代的 Diffusion / Multimodal 路线图。
+</li>
+</ul>
+<ul>
+<li><strong>SGLang（15 项）</strong>覆盖 Qwen-Image 2.1 解码器并行预编译、π0.5 动作图 LRU、长视频分组编码和 Qwen4 单请求 SM120 优化栈。<a href="https://github.com/sgl-project/sglang/pull/52638" target="_blank" rel="noopener noreferrer">#52638</a>、<a href="https://github.com/sgl-project/sglang/pull/53796" target="_blank" rel="noopener noreferrer">#53796</a>、<a href="https://github.com/sgl-project/sglang/pull/57313" target="_blank" rel="noopener noreferrer">#57313</a>、<a href="https://github.com/sgl-project/sglang/pull/58344" target="_blank" rel="noopener noreferrer">#58344</a>
+</li>
+<li><strong>SGLang-Omni（5 项）</strong>涉及 GPT-SoVITS 首句流式发送、跨容器复用原生 JIT 缓存和 Apple ANE 会议转写。<a href="https://github.com/sgl-project/sglang-omni/pull/5263" target="_blank" rel="noopener noreferrer">#5263</a>、<a href="https://github.com/sgl-project/sglang-omni/pull/5092" target="_blank" rel="noopener noreferrer">#5092</a>、<a href="https://github.com/sgl-project/sglang-omni/pull/5259" target="_blank" rel="noopener noreferrer">#5259</a>
+</li>
+</ul>
+<ul>
+<li>本窗两仓无新增未认领单卡官方待办。
+</li>
+</ul>
+<div class="table-wrap"><table class="daily-table"><thead><tr><th scope="col">仓库（默认分支）</th><th scope="col">新合并 Commit</th><th scope="col">精选高价值</th><th scope="col">窗内更新 Issue</th><th scope="col">窗内新建 Issue（仍 OPEN）</th><th scope="col">窗内更新 PR（仍 OPEN / 新建 OPEN）</th><th scope="col">昨日重点 PR 本窗退出（合并/关闭）</th><th scope="col">刷新后重点追踪 OPEN PR</th></tr></thead><tbody>
+<tr><td><code>sgl-project/sglang@main</code></td><td>108</td><td>15</td><td>72</td><td>27 (27)</td><td>1394 (1108 / 258)</td><td>111 (85/26)</td><td>3769</td></tr>
+<tr><td><code>sgl-project/sglang-omni@main</code></td><td>17</td><td>5</td><td>14</td><td>7 (7)</td><td>105 (86 / 29)</td><td>9 (9/0)</td><td>287</td></tr>
+<tr><td><strong>合计</strong></td><td><strong>125</strong></td><td><strong>20</strong></td><td><strong>86</strong></td><td><strong>34 (34)</strong></td><td><strong>1499 (1194 / 287)</strong></td><td><strong>120 (94/26)</strong></td><td><strong>4056</strong></td></tr>
+</tbody></table></div>
+<h2 id="二-新合并入主干的高价值-commit-解析">二、新合并入主干的高价值 Commit 解析</h2>
+<p>本地验证目标为 <strong>RTX PRO 6000 Blackwell（96 GB，SM120）、A100（40 GB，SM80）、Colab L4（24 GB，SM89）、Colab T4（16 GB，SM75）和 Mac mini M6（16 GB）</strong>。实测数字仅适用于原 PR 注明的硬件与工作负载，H100 / H200 / B200 / B300 / GB200 / GB300 和多卡结果不外推。每条主条目只计一个独立核心 PR，引用块中的相关合入不计入精选。</p>
+<h3 id="sglang-sgl-project-sglang-main-精选-15-项-共-108-条">SGLang（<code>sgl-project/sglang@main</code>，精选 15 项 / 共 108 条）</h3>
+<ul>
+<li><strong>[Diffusion / Qwen-Image 2.1] 把九次串行编译移出首轮解码</strong>。挂载快路径时按归一化通道宽度和 bias 组合，用 <code>parallel_compile</code> 构建 VAE 特化模块，失败仍可在首次调用时重试。<strong>1× H100、16 CPU</strong>，Qwen-Image-2.1-Turbo、<code>DiffGenerator</code>、空 JIT 缓存，每组两个新容器，首请求 <code>74.2 / 76.7 → 22.0 / 18.8 s</code>，其中 <code>DecodingStage</code> 从 <code>55.6 / 56.8 s</code> 降至均为 <code>1.0 s</code>，PNG 逐字节一致。本地应把加载、首请求和暖缓存分开计时。<a href="https://github.com/sgl-project/sglang/commit/9b0ad089062627f263a7148faf3ed223973baab3" target="_blank" rel="noopener noreferrer"><code>9b0ad089</code></a>（<a href="https://github.com/sgl-project/sglang/pull/52638" target="_blank" rel="noopener noreferrer">#52638</a>）
+</li>
+<li><strong>[Diffusion / 逐层卸载] 让驻留规划器读取真实内存用量</strong>。<code>LayerwiseOffloadManager</code> 分报每层权重、主机存储、峰值设备权重和锁页预算。<code>set_pinned_layers</code> 先释放再申请额度，跨组改布局失败则回滚。自动规划器仍关闭，原 PR 快照未披露独立基准。L4 可核对预算耗尽后的恢复。<a href="https://github.com/sgl-project/sglang/commit/545e83b2ed72cc4779927fd8e5fafc711f79f5fe" target="_blank" rel="noopener noreferrer"><code>545e83b2</code></a>（<a href="https://github.com/sgl-project/sglang/pull/58169" target="_blank" rel="noopener noreferrer">#58169</a>）
+</li>
+<li><strong>[Diffusion / OOM] 组件搬运失败后恢复原主机张量</strong>。独立显存设备上 <code>Module.to</code> 中断后把参数和缓冲指回原张量再抛错，避免整批 D2H，保留 mmap、锁页和共享权重关系。GB10 / Jetson 共享池改记部分迁移状态。原 PR 快照未披露独立基准；可在 L4 注入中途失败，检查释放量和第二次加载。<a href="https://github.com/sgl-project/sglang/commit/7863207599c4b570baf04c8a8fb8240eb3fcf659" target="_blank" rel="noopener noreferrer"><code>78632075</code></a>（<a href="https://github.com/sgl-project/sglang/pull/58560" target="_blank" rel="noopener noreferrer">#58560</a>）
+</li>
+<li><strong>[Diffusion / π0.5] 动作去噪图从四槽常驻改成十六槽 LRU</strong>。前缀长度变化时满槽后淘汰并重捕获，不再永久退回 eager。<strong>单 RTX 5090、PyTorch 2.14.1+cu130</strong>，<code>lerobot/pi05_base</code>、三路相机、10 步去噪，每机器人至多一个在途请求、间隔至少 180 ms，预热 10 s 后测两段 30 s。三机器人中位延迟 <code>93–99 → 50 ms</code>，四机器人吞吐 <code>16.2 → 20.0 req/s</code>；结束时显存 <code>9823 → 10243 MiB</code>。本地需同时记录重捕获和显存代价。<a href="https://github.com/sgl-project/sglang/commit/59ae48e71876cef5ca42d2844e6ab014585c4ce0" target="_blank" rel="noopener noreferrer"><code>59ae48e7</code></a>（<a href="https://github.com/sgl-project/sglang/pull/53796" target="_blank" rel="noopener noreferrer">#53796</a>）
+</li>
+<li><strong>[Diffusion / MAGI-2] TurboVAE 时间填充避免大拼接</strong>。一次分配输出，中间写入原张量，两端用 <code>copy_</code> 广播边界帧，绕开 MTT S5000 上超大 BF16 <code>cat</code> 异常。原 PR 用相同 Refiner latent 和真实权重验证 249 帧，CUDA 对原实现、MUSA 对复制填充参考均逐元素相等。单卡可复核跨窗边界和峰值内存，不把 MUSA 故障归给 CUDA。<a href="https://github.com/sgl-project/sglang/commit/8f01a006c11f7348fa80a6f0c7ada0437841c73f" target="_blank" rel="noopener noreferrer"><code>8f01a006</code></a>（<a href="https://github.com/sgl-project/sglang/pull/58332" target="_blank" rel="noopener noreferrer">#58332</a>）
+</li>
+<li><strong>[多模态 / 长视频] Qwen3-VL 缓存放不下时按帧组编码</strong>。每个 prefill 块只处理相交帧组，切断的组为下一块保留剩余行。仅 <code>Qwen3VLForConditionalGeneration</code> 声明支持。<strong>H200、TP2</strong>，Qwen3-VL-4B-Instruct、cuda_ipc、缓存 0、chunk 8192，65 s 视频打开 ViT 图时 <code>0.636 → 0.586 s</code>；六种长度下图缓冲每 rank <code>2155 → 165 MiB</code>。单卡只验证跨块复用和嵌入一致性。<a href="https://github.com/sgl-project/sglang/commit/002735cb4dd8e961c84de065d691ad6c37ef84fc" target="_blank" rel="noopener noreferrer"><code>002735cb</code></a>（<a href="https://github.com/sgl-project/sglang/pull/57313" target="_blank" rel="noopener noreferrer">#57313</a>）
+</li>
+<li><strong>[多模态 / CPU 预处理] 分离预处理设备与特征传输</strong>。<code>--mm-preprocessing-device {auto,cpu,cuda}</code> 独立于图像处理后端和传输方式，<code>auto</code> 保持原默认。视觉编码器仍在 GPU，IPC / VMM 也可能占显存，定制路径不一定受控。原 PR 快照未披露独立基准；T4 / L4 可对照缩放误差、峰值和 TTFT。<a href="https://github.com/sgl-project/sglang/commit/7ebf23445de6f157ae075ad764f251eeeaa13682" target="_blank" rel="noopener noreferrer"><code>7ebf2344</code></a>（<a href="https://github.com/sgl-project/sglang/pull/54679" target="_blank" rel="noopener noreferrer">#54679</a>）
+</li>
+<li><strong>[SM120 / Qwen4] 将单请求优化栈移入主干</strong>。Qwen4-35B-A3B 的 QSA decode / verify 直接读 FP4 或 BF16 KV 池，2–8 token 验证可用融合 NVFP4 Marlin MoE；SM120 MTP 草稿用私有 NVFP4 输出头，目标仍用 BF16。按架构、单请求行数及非确定性模式设门禁。原 PR 列出 <strong>1× RTX PRO 6000 Blackwell Server Edition 96 GB</strong>；NVFP4、MTP、贪心、GSM8K 全 1,319 题、上限 8,192 token，每组四次服务运行，均值 <code>97.35% → 97.26%</code>。快照在测速配置处截断，不报告吞吐增益。整组合入计一项。<a href="https://github.com/sgl-project/sglang/commit/5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4" target="_blank" rel="noopener noreferrer"><code>5d2d0b1f</code></a>（<a href="https://github.com/sgl-project/sglang/pull/58344" target="_blank" rel="noopener noreferrer">#58344</a>）
+</li>
+<li><strong>[混合量化 / MTP] FP8 专家不再误继承 Marlin</strong>。仅为继承 Marlin 而没有对应 runner 的 FP8 MoE 回退 Triton，保留目标 FP4 路径和全局配置。<strong>RTX 5090、TP1</strong>，<code>nvidia/Qwen3.8-Flash-Next-NVFP4</code> 原先草稿图初始化失败，修改后目标和草稿均捕获成功，输入 / 输出 <code>2000 / 128</code> 和 <code>34000 / 1000</code> 两组各完成 <code>5/5</code>。这是功能验证，不是提速数据。<a href="https://github.com/sgl-project/sglang/commit/0ca374b100e869066ec52e67e6101c0b7e489a8d" target="_blank" rel="noopener noreferrer"><code>0ca374b1</code></a>（<a href="https://github.com/sgl-project/sglang/pull/54656" target="_blank" rel="noopener noreferrer">#54656</a>）
+</li>
+<li><strong>[W4A16 / 分派] AWQ 与 GPTQ 共用主机端调优表</strong>。合并两份各 34 项的配置和回退逻辑，硬件门禁仍由调用端判断，保留 AWQ padding、GPTQ 零点处理和四个 Triton 内核。原 PR 在 H200 / B200 做回归比对，非独立加速基准。本地可检查同形状的启动参数和回退。<a href="https://github.com/sgl-project/sglang/commit/a9f821e2f5ccacf3675aca1befdada47223c60eb" target="_blank" rel="noopener noreferrer"><code>a9f821e2</code></a>（<a href="https://github.com/sgl-project/sglang/pull/58757" target="_blank" rel="noopener noreferrer">#58757</a>）
+</li>
+<li><strong>[CuTe DSL / GDN] 向量化解码支持 BF16、FP16 状态池</strong>。合并定长和变长分支，更新 Q/K 对齐及编译缓存。低精度逐 token 舍入不同于 Triton 多步验证的 FP32 累加。<strong>B200、Qwen3.5-9B、batch 64、FP32 状态</strong>解码吞吐提升 <code>3.64%</code>，但 <strong>H100、Qwen3.5-27B、dummy 权重、batch 16</strong> 内核变快而端到端略降。单卡应分测内核和整步。<a href="https://github.com/sgl-project/sglang/commit/fbef281c7d2d05a461918b28ab39b76088e98530" target="_blank" rel="noopener noreferrer"><code>fbef281c</code></a>（<a href="https://github.com/sgl-project/sglang/pull/52095" target="_blank" rel="noopener noreferrer">#52095</a>）
+</li>
+<li><strong>[KV / Triton] 修复单层池跨 2 GiB 的地址回绕</strong>。前缀有效行写入、FP8 写入、跨层复制和 MLA scale 写入扩大偏移计算位宽。<strong>H20</strong> 上 raw / FP8 的 PAGE 1、16，跨层复制和 MLA scale 越界用例由非法访问转为通过。仅为回归测试；T4 可用约 2 GiB 共享池和哨兵行检查边界与 <code>-1</code> 空槽。<a href="https://github.com/sgl-project/sglang/commit/c6e55fd03b8f4b11f4c014fce1d910adcb853bbe" target="_blank" rel="noopener noreferrer"><code>c6e55fd0</code></a>（<a href="https://github.com/sgl-project/sglang/pull/57331" target="_blank" rel="noopener noreferrer">#57331</a>）
+</li>
+<li><strong>[CUDA Graph / 持久化] 捕获时读取已有 FlashInfer 策略</strong>。普通启动先生成同配置 tactics，持久化 SAVE 使用已存策略，不在捕获内重新调优。原 PR 在 <strong>2× H100</strong> 移走一个 rank 的策略文件后，eager prefill 与调优原生路径有差异，完整 prefill 图则顺序、并发各 <code>8/8</code> 一致。单卡需分别验证策略缺失、回退和图重载。<a href="https://github.com/sgl-project/sglang/commit/e0f348c8ab4c9683e08a4f1e0ef365c4290d7bcc" target="_blank" rel="noopener noreferrer"><code>e0f348c8</code></a>（<a href="https://github.com/sgl-project/sglang/pull/54255" target="_blank" rel="noopener noreferrer">#54255</a>）
+</li>
+<li><strong>[DFlash / 窄草稿] 允许草稿与目标隐藏宽度不同</strong>。由 <code>target_hidden_size</code> 确定 <code>fc</code> 输入，窄草稿前后加无偏置投影，同宽用 <code>Identity</code>，缺适配器权重则拒载。原 PR 在 <strong>1× B200</strong>、温度 0、开图和 overlap 下比较不同宽度，未折叠 <code>lm_head</code>；DFlash2 / DSpark 不在此改动内。单卡可分开记录投影开销和接受长度。<a href="https://github.com/sgl-project/sglang/commit/8dbd857be16991d08e798d5db04029d2a4be45d7" target="_blank" rel="noopener noreferrer"><code>8dbd857b</code></a>（<a href="https://github.com/sgl-project/sglang/pull/54229" target="_blank" rel="noopener noreferrer">#54229</a>）
+</li>
+<li><strong>[GGUF / LiLiCorr] 从元数据装载量化草稿</strong>。读取 GGUF 配置与张量映射，复用 ModelOpt 加载打包 NVFP4，Marlin 草稿头仍限 TP1。原 PR 在 <code>653e968</code> 用同一组发布草稿比较 safetensors 和 GGUF：<strong>单 H100、24GB 量化目标</strong>两者 GSM8K 均 <code>174/200</code>、平均接受长度 <code>6.00</code>；<strong>单 B300、BF16 目标</strong>均 <code>173/200</code>、<code>6.10</code>。格式对齐不等于整套模型能装进 L4。<a href="https://github.com/sgl-project/sglang/commit/3ce73a98181b62c8b35d8a963c97cf27a56191b6" target="_blank" rel="noopener noreferrer"><code>3ce73a98</code></a>（<a href="https://github.com/sgl-project/sglang/pull/45229" target="_blank" rel="noopener noreferrer">#45229</a>）
+</li>
+</ul>
+<blockquote><p>相关合入：Vidu-S3 按可用显存卸载折叠文本编码器 <a href="https://github.com/sgl-project/sglang/pull/58547" target="_blank" rel="noopener noreferrer">#58547</a>（双卡）、Ergo 专家按预算驻留 <a href="https://github.com/sgl-project/sglang/pull/54788" target="_blank" rel="noopener noreferrer">#54788</a>（多卡），DSA 草稿共享图元数据及稀疏 MLA 直写输出 <a href="https://github.com/sgl-project/sglang/pull/56653" target="_blank" rel="noopener noreferrer">#56653</a>、<a href="https://github.com/sgl-project/sglang/pull/56661" target="_blank" rel="noopener noreferrer">#56661</a>。XPU 图捕获 <a href="https://github.com/sgl-project/sglang/pull/54689" target="_blank" rel="noopener noreferrer">#54689</a>、AMD FP8 <a href="https://github.com/sgl-project/sglang/pull/56306" target="_blank" rel="noopener noreferrer">#56306</a>、NPU 测试 <a href="https://github.com/sgl-project/sglang/pull/53667" target="_blank" rel="noopener noreferrer">#53667</a> 和 Mooncake 分离部署 <a href="https://github.com/sgl-project/sglang/pull/58877" target="_blank" rel="noopener noreferrer">#58877</a>、<a href="https://github.com/sgl-project/sglang/pull/58109" target="_blank" rel="noopener noreferrer">#58109</a> 不作单卡复现。</p></blockquote>
+<h3 id="sglang-omni-sgl-project-sglang-omni-main-精选-5-项-共-17-条">SGLang-Omni（<code>sgl-project/sglang-omni@main</code>，精选 5 项 / 共 17 条）</h3>
+<ul>
+<li><strong>[语音 / GPT-SoVITS] 按句共享 KV 并流式发出首段音频</strong>。句子作为独立 AR 行调度，SoVITS 批量解码，按文本顺序消耗预算；V5 捕获内容特征图，首段 PCM16 交给 ZeroMQ 后才继续后续前端。启动时预热图外 Triton 内核。原 PR 快照未披露独立基准；单卡可检查首包、句序和长文档冷启动。<a href="https://github.com/sgl-project/sglang-omni/commit/a2e80bb05310d3e5dadd2723b80fb031d0497d36" target="_blank" rel="noopener noreferrer"><code>a2e80bb0</code></a>（<a href="https://github.com/sgl-project/sglang-omni/pull/5263" target="_blank" rel="noopener noreferrer">#5263</a>）
+</li>
+<li><strong>[启动 / 原生 JIT] 跨容器复用 Marlin 编译产物</strong>。CLI 导入前补齐 <code>SGLANG_JIT_CACHE_DIR</code>，子服务换根目录时保留用户显式覆盖。<strong>1× H200、Inkling-2-Mini</strong>，已装最小 FlashInfer AOT，<code>--split-compile=4</code>，每次使用新 HOME / TMPDIR；补丁首次填充 <code>428.27 s</code>，新容器禁 JIT 后复用 <code>68.03 s</code>，未新增 <code>.so</code>。原 main 复用时在 <code>33.01 s</code> 崩溃，不能把冷暖差当作版本加速比。<a href="https://github.com/sgl-project/sglang-omni/commit/8589f296dfd89be5ebdeedee3c018cb9c8f072d7" target="_blank" rel="noopener noreferrer"><code>8589f296</code></a>（<a href="https://github.com/sgl-project/sglang-omni/pull/5092" target="_blank" rel="noopener noreferrer">#5092</a>）
+</li>
+<li><strong>[MiniCPM-o / AWQ] 将检查点排除项映射到实际模块名</strong>。<code>MiniCPM-o-4_5-awq</code> 的 <code>tts</code> 在 talker 中挂到 <code>llama</code>，修正后 talker 保持 BF16，thinker 继续 AWQ。原 PR 有分派单测，另用八卡 H100 节点和套用 AWQ 配置的 BF16 检查点验证，非单卡性能基准。可先核对层类型再发首个语音请求。<a href="https://github.com/sgl-project/sglang-omni/commit/7a3f848ce9f6ee180c4de31e1d7d5a1d984d2dab" target="_blank" rel="noopener noreferrer"><code>7a3f848c</code></a>（<a href="https://github.com/sgl-project/sglang-omni/pull/4685" target="_blank" rel="noopener noreferrer">#4685</a>）
+</li>
+<li><strong>[ASR / 队列] 队满时保留已接收任务</strong>。轮询不再误拒积压请求，新到请求仍受准入限制。<strong>RTX A6000、TP1、Docker、Fun-ASR-Nano</strong>，真实 WAV、两个构建 worker、两项在建、队列上限 3、关闭 early builds，五轮三并发由 <code>10 OK / 5 HTTP 503</code> 变为 <code>15 OK / 0 HTTP 503</code>。GPU 数据来自两项调度修复的组合，不归功于单一改动。<a href="https://github.com/sgl-project/sglang-omni/commit/87db992971ce0e527a2861a3e4e410ce7f0c4132" target="_blank" rel="noopener noreferrer"><code>87db9929</code></a>（<a href="https://github.com/sgl-project/sglang-omni/pull/5233" target="_blank" rel="noopener noreferrer">#5233</a>）
+</li>
+<li><strong>[Apple / ANE] 会议转写可选低功耗路径</strong>。Cohere Transcribe 2 在 ANE 上运行，Silero VAD 在 CPU，会议模式不占 GPU。<strong>M1 Max、macOS 27.2</strong>，Voxt Echo 录制、扬声器播放 150 s AISHELL-4、<code>powermetrics</code>，每系统每录音仅跑一次，整机 Qwen3-ASR 1.7B GPU <code>24.4 W</code>、Cohere 2B <code>6.5 W</code>、Nano <code>5.4 W</code>。模型也不同，M6 要重测功耗和错误率。<a href="https://github.com/sgl-project/sglang-omni/commit/2495fb2e931d3719c3c2f903d589d8b8cf30638a" target="_blank" rel="noopener noreferrer"><code>2495fb2e</code></a>（<a href="https://github.com/sgl-project/sglang-omni/pull/5259" target="_blank" rel="noopener noreferrer">#5259</a>）
+</li>
+</ul>
+<blockquote><p>相关合入：GPT-SoVITS 测试依赖 <a href="https://github.com/sgl-project/sglang-omni/pull/5323" target="_blank" rel="noopener noreferrer">#5323</a>、SGLive 示例 <a href="https://github.com/sgl-project/sglang-omni/pull/5338" target="_blank" rel="noopener noreferrer">#5338</a>、Voxt 会议字幕模式 <a href="https://github.com/sgl-project/sglang-omni/pull/5312" target="_blank" rel="noopener noreferrer">#5312</a>。桌面功能和 CI 变更不计作独立推理优化。</p></blockquote>
+<h2 id="三-单卡可接手参与机会筛查">三、单卡可接手参与机会筛查</h2>
+<h3 id="新增官方明确待办-0">新增官方明确待办（0）</h3>
+<p>本窗两仓无新增未认领单卡官方待办。</p>
+<h3 id="昨日候选移出-2">昨日候选移出（2）</h3>
+<div class="table-wrap"><table class="daily-table"><thead><tr><th scope="col">仓库 / Issue</th><th scope="col">标题</th><th scope="col">最新状态</th><th scope="col">移出依据</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/sgl-project/sglang/issues/58537" target="_blank" rel="noopener noreferrer">sgl-project/sglang#58537</a></td><td>[Bug] /v1/decisions and /v1/systemone refuse every Qwen4-35B-A3B request since #55683</td><td>OPEN</td><td>已有开放修复 PR <a href="https://github.com/sgl-project/sglang/pull/58744" target="_blank" rel="noopener noreferrer">#58744</a>。</td></tr>
+<tr><td><a href="https://github.com/sgl-project/sglang/issues/58576" target="_blank" rel="noopener noreferrer">sgl-project/sglang#58576</a></td><td>[Bug] [Spec] DFLASH --speculative-draft-window-size disables DFlashDraftKVRing and allocates a full target-sized draft KV pool</td><td>OPEN</td><td>已有开放修复 PR <a href="https://github.com/sgl-project/sglang/pull/58586" target="_blank" rel="noopener noreferrer">#58586</a>。</td></tr>
+</tbody></table></div>
+<h3 id="昨日候选保留-1">昨日候选保留（1）</h3>
+<div class="table-wrap"><table class="daily-table"><thead><tr><th scope="col">仓库 / Issue</th><th scope="col">标题</th><th scope="col">目标单卡硬件</th><th scope="col">评论 / 最新更新</th><th scope="col">当前评估</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/sgl-project/sglang-omni/issues/5288" target="_blank" rel="noopener noreferrer">sgl-project/sglang-omni#5288</a></td><td>[Perf] Reduce history reconstruction and synchronization in MOSS-Speech sampling</td><td>RTX PRO 6000 (96 GB) / A100 (40 GB) / L4 (24 GB)</td><td>0 / <code>2026-12-15T17:38:34Z</code></td><td>MOSS-Speech 重复惩罚每步重建历史并同步，#4442 是模型接入 PR。 本窗复核仍开放，暂无认领或直接修复 PR。</td></tr>
+</tbody></table></div>
+<h3 id="单卡优化假设-1-非官方待办">单卡优化假设（1，非官方待办）</h3>
+<ol>
+<li><strong>L4 24 GB：长视频按帧组编码与 CPU 预处理可能缓解不同阶段的显存峰值</strong>。在支持的 Qwen3-VL 小模型上固定视频、分辨率和 prefill 块长，交叉切换缓存可容纳与不可容纳、CPU 与 CUDA 预处理。记录帧组重复编码次数、峰值、TTFT 和输出差异；若只是将瓶颈移到 CPU，则不默认卸载。<a href="https://github.com/sgl-project/sglang/pull/57313" target="_blank" rel="noopener noreferrer">#57313</a>、<a href="https://github.com/sgl-project/sglang/pull/54679" target="_blank" rel="noopener noreferrer">#54679</a>
+</li>
+</ol>
+<h3 id="本窗新建且仍-open-的-issue-筛查-34-条-入选-0-条">本窗新建且仍 OPEN 的 Issue 筛查（34 条，入选 0 条）</h3>
+<ul>
+<li><strong>已有修复 PR 或认领</strong>。SGLang <a href="https://github.com/sgl-project/sglang/issues/58726" target="_blank" rel="noopener noreferrer">#58726</a> 正文列出两条已有开放方案 <a href="https://github.com/sgl-project/sglang/pull/38977" target="_blank" rel="noopener noreferrer">#38977</a>、<a href="https://github.com/sgl-project/sglang/pull/57285" target="_blank" rel="noopener noreferrer">#57285</a>，争议在 GDN 的精度选择。InferHunt 系列 <a href="https://github.com/sgl-project/sglang/issues/58765" target="_blank" rel="noopener noreferrer">#58765</a> → <a href="https://github.com/sgl-project/sglang/pull/58807" target="_blank" rel="noopener noreferrer">#58807</a>、<a href="https://github.com/sgl-project/sglang/issues/58766" target="_blank" rel="noopener noreferrer">#58766</a> → <a href="https://github.com/sgl-project/sglang/pull/58775" target="_blank" rel="noopener noreferrer">#58775</a>、<a href="https://github.com/sgl-project/sglang/issues/58767" target="_blank" rel="noopener noreferrer">#58767</a> → <a href="https://github.com/sgl-project/sglang/pull/58777" target="_blank" rel="noopener noreferrer">#58777</a>、<a href="https://github.com/sgl-project/sglang/issues/58768" target="_blank" rel="noopener noreferrer">#58768</a> → <a href="https://github.com/sgl-project/sglang/pull/58784" target="_blank" rel="noopener noreferrer">#58784</a>、<a href="https://github.com/sgl-project/sglang/issues/58769" target="_blank" rel="noopener noreferrer">#58769</a> → <a href="https://github.com/sgl-project/sglang/pull/58779" target="_blank" rel="noopener noreferrer">#58779</a>、<a href="https://github.com/sgl-project/sglang/issues/58770" target="_blank" rel="noopener noreferrer">#58770</a> → <a href="https://github.com/sgl-project/sglang/pull/58778" target="_blank" rel="noopener noreferrer">#58778</a>、<a href="https://github.com/sgl-project/sglang/issues/58771" target="_blank" rel="noopener noreferrer">#58771</a> → <a href="https://github.com/sgl-project/sglang/pull/58776" target="_blank" rel="noopener noreferrer">#58776</a>。另有 <a href="https://github.com/sgl-project/sglang/issues/58823" target="_blank" rel="noopener noreferrer">#58823</a> → <a href="https://github.com/sgl-project/sglang/pull/58827" target="_blank" rel="noopener noreferrer">#58827</a>。
+</li>
+</ul>
+<ul>
+<li><strong>作者已自带补丁或明确表示提 PR</strong>。SGLang <a href="https://github.com/sgl-project/sglang/issues/58900" target="_blank" rel="noopener noreferrer">#58900</a> 的 Nemotron-Labs-Sigma 已在 fork 实现，列出两步上游计划。
+</li>
+</ul>
+<ul>
+<li><strong>平台、拓扑或显存范围不符</strong>。SGLang <a href="https://github.com/sgl-project/sglang/issues/58594" target="_blank" rel="noopener noreferrer">#58594</a> 属 NPU，<a href="https://github.com/sgl-project/sglang/issues/58802" target="_blank" rel="noopener noreferrer">#58802</a> 属 AMD。XPU 专属实现也不纳入，如 Omni <a href="https://github.com/sgl-project/sglang-omni/pull/5100" target="_blank" rel="noopener noreferrer">#5100</a>，后者是 PR，不计入 34 条 Issue。
+</li>
+</ul>
+<ul>
+<li><strong>桌面前端、协议格式或待澄清</strong>。Omni <a href="https://github.com/sgl-project/sglang-omni/issues/5314" target="_blank" rel="noopener noreferrer">#5314</a>、<a href="https://github.com/sgl-project/sglang-omni/issues/5324" target="_blank" rel="noopener noreferrer">#5324</a>、<a href="https://github.com/sgl-project/sglang-omni/issues/5336" target="_blank" rel="noopener noreferrer">#5336</a> 分别是供应商设置、快捷键与录音设备。
+</li>
+</ul>
+<h2 id="四-核心路线图与重点在途-pr-跟踪">四、核心路线图与重点在途 PR 跟踪</h2>
+<h3 id="核心路线图">核心路线图</h3>
+<div class="table-wrap"><table class="daily-table"><thead><tr><th scope="col">仓库 / Issue</th><th scope="col">状态</th><th scope="col">标题</th><th scope="col">最新更新（UTC）</th><th scope="col">跟踪说明</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/sgl-project/sglang/issues/43313" target="_blank" rel="noopener noreferrer">sgl-project/sglang#43313</a></td><td>OPEN</td><td>SGLang-Diffusion Roadmap (2026 Q4)</td><td><code>2026-11-24T23:16:12Z</code>，9 评</td><td>本窗无新增活动。</td></tr>
+<tr><td><a href="https://github.com/sgl-project/sglang/issues/43314" target="_blank" rel="noopener noreferrer">sgl-project/sglang#43314</a></td><td>OPEN</td><td>MLLM Roadmap (2026 q4)</td><td><code>2026-12-04T19:19:31Z</code>，8 评</td><td>本窗无新增活动。</td></tr>
+<tr><td><a href="https://github.com/sgl-project/sglang/issues/50700" target="_blank" rel="noopener noreferrer">sgl-project/sglang#50700</a></td><td>OPEN</td><td>[Roadmap] Hybrid State Cache Management for Agentic Workloads (FlashStates)</td><td><code>2026-11-20T13:09:00Z</code>，3 评</td><td>本窗无新增活动。</td></tr>
+<tr><td><a href="https://github.com/sgl-project/sglang/issues/53203" target="_blank" rel="noopener noreferrer">sgl-project/sglang#53203</a></td><td>OPEN</td><td>[Roadmap] SGLang Diffusion Physical AI and Robotics Serving, Simulation, and Post-Training</td><td><code>2026-12-16T06:47:00Z</code>，33 评</td><td>新增 1 评：<code>2026-12-16T06:47:00Z</code>，@Sendoh-code 表示 GR00T-N1.7 <a href="https://github.com/sgl-project/sglang/pull/55708" target="_blank" rel="noopener noreferrer">#55708</a> 已就绪，请求评审；如范围过大可先拆出核心实现。</td></tr>
+</tbody></table></div>
+<h3 id="本窗-roadmap-rfc-tracking-活动">本窗 Roadmap / RFC / Tracking 活动</h3>
+<div class="table-wrap"><table class="daily-table"><thead><tr><th scope="col">仓库 / Issue</th><th scope="col">状态</th><th scope="col">标题</th><th scope="col">最新更新（UTC）</th><th scope="col">跟踪说明</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/sgl-project/sglang/issues/57870" target="_blank" rel="noopener noreferrer">sgl-project/sglang#57870</a></td><td>OPEN</td><td>[RFC] Use XGrammar to draft tokens for structured outputs (GaaD)</td><td><code>2026-12-17T01:51:51Z</code>，18 评</td><td>XGrammar 草稿 RFC 从 5 评增至 18 评。</td></tr>
+<tr><td><a href="https://github.com/sgl-project/sglang/issues/58699" target="_blank" rel="noopener noreferrer">sgl-project/sglang#58699</a></td><td>OPEN <strong>新建</strong></td><td>[Roadmap][PD Disaggregation] Deferred Decode KV Allocation &amp; Late Decode DP Placement (prefill_start + Router-Level Handoff)</td><td><code>2026-12-16T14:39:46Z</code>，2 评</td><td>推迟 decode KV 分配及 DP 放置，属分离部署。</td></tr>
+<tr><td><a href="https://github.com/sgl-project/sglang/issues/57311" target="_blank" rel="noopener noreferrer">sgl-project/sglang#57311</a></td><td>OPEN</td><td>[NVIDIA] Qwen4-35B-A3B Blackwell Perf Tracking</td><td><code>2026-12-16T14:17:54Z</code>，1 评</td><td>Qwen4-35B-A3B 的 Blackwell 性能跟踪。</td></tr>
+<tr><td><a href="https://github.com/sgl-project/sglang/issues/23705" target="_blank" rel="noopener noreferrer">sgl-project/sglang#23705</a></td><td>OPEN</td><td>[Roadmap] Adaptive Speculative Decoding Roadmap</td><td><code>2026-12-16T14:03:41Z</code>，17 评</td><td>跟踪自适应投机解码。</td></tr>
+<tr><td><a href="https://github.com/sgl-project/sglang/issues/53203" target="_blank" rel="noopener noreferrer">sgl-project/sglang#53203</a></td><td>OPEN</td><td>[Roadmap] SGLang Diffusion Physical AI and Robotics Serving, Simulation, and Post-Training</td><td><code>2026-12-16T06:47:00Z</code>，33 评</td><td>GR00T-N1.7 请求评审，详见核心表。</td></tr>
+<tr><td><a href="https://github.com/sgl-project/sglang/issues/57998" target="_blank" rel="noopener noreferrer">sgl-project/sglang#57998</a></td><td>OPEN</td><td>[RFC] EPD: Let Prefill provide the final multimodal prompt layout to Decode</td><td><code>2026-12-16T03:36:20Z</code>，0 评</td><td>讨论由 prefill 提供最终多模态提示布局。</td></tr>
+<tr><td><a href="https://github.com/sgl-project/sglang/issues/58594" target="_blank" rel="noopener noreferrer">sgl-project/sglang#58594</a></td><td>OPEN <strong>新建</strong></td><td>[RFC] [NPU] Enable Ascend kernel evaluation with SGLang&#x27;s RSI forward hot reload plugin</td><td><code>2026-12-16T02:46:36Z</code>，0 评</td><td>Ascend 内核评估，不列入单卡池。</td></tr>
+<tr><td><a href="https://github.com/sgl-project/sglang-omni/issues/4843" target="_blank" rel="noopener noreferrer">sgl-project/sglang-omni#4843</a></td><td>OPEN</td><td>[Tracking] MiniCPM-o 4.5 Roadmap &amp; PR Tracker</td><td><code>2026-12-17T01:53:04Z</code>，3 评</td><td>MiniCPM-o 4.5 的路线图和 PR 汇总。</td></tr>
+<tr><td><a href="https://github.com/sgl-project/sglang-omni/issues/1798" target="_blank" rel="noopener noreferrer">sgl-project/sglang-omni#1798</a></td><td>OPEN</td><td>Model Runtime Profiling Methodology and Roadmap</td><td><code>2026-12-16T17:33:07Z</code>，10 评</td><td>模型运行时性能分析方法。</td></tr>
+<tr><td><a href="https://github.com/sgl-project/sglang-omni/issues/5093" target="_blank" rel="noopener noreferrer">sgl-project/sglang-omni#5093</a></td><td>OPEN</td><td>[Roadmap] Optimization for Haru-122B-A10B-Preview</td><td><code>2026-12-16T07:28:22Z</code>，13 评</td><td>Haru 优化跟踪，由 9 评增至 13 评。</td></tr>
+</tbody></table></div>
+<ul>
+<li><code>sgl-project/sglang</code>（12 项）<a href="https://github.com/sgl-project/sglang/issues/45847" target="_blank" rel="noopener noreferrer">#45847</a>、<a href="https://github.com/sgl-project/sglang/issues/17050" target="_blank" rel="noopener noreferrer">#17050</a>、<a href="https://github.com/sgl-project/sglang/issues/55973" target="_blank" rel="noopener noreferrer">#55973</a>、<a href="https://github.com/sgl-project/sglang/issues/53698" target="_blank" rel="noopener noreferrer">#53698</a>、<a href="https://github.com/sgl-project/sglang/issues/46455" target="_blank" rel="noopener noreferrer">#46455</a>、<a href="https://github.com/sgl-project/sglang/issues/45615" target="_blank" rel="noopener noreferrer">#45615</a>、<a href="https://github.com/sgl-project/sglang/issues/52574" target="_blank" rel="noopener noreferrer">#52574</a>、<a href="https://github.com/sgl-project/sglang/issues/56267" target="_blank" rel="noopener noreferrer">#56267</a>、<a href="https://github.com/sgl-project/sglang/issues/26340" target="_blank" rel="noopener noreferrer">#26340</a>、<a href="https://github.com/sgl-project/sglang/issues/55169" target="_blank" rel="noopener noreferrer">#55169</a>、<a href="https://github.com/sgl-project/sglang/issues/55167" target="_blank" rel="noopener noreferrer">#55167</a>、<a href="https://github.com/sgl-project/sglang/issues/39499" target="_blank" rel="noopener noreferrer">#39499</a>。
+</li>
+</ul>
+<h3 id="重点在途-open-pr-与退出情况">重点在途 OPEN PR 与退出情况</h3>
+<ul>
+<li><strong>SGLang</strong>：逐层卸载禁用失败回滚（<a href="https://github.com/sgl-project/sglang/pull/58540" target="_blank" rel="noopener noreferrer">#58540</a>）、按请求重挂 Cache-DiT（<a href="https://github.com/sgl-project/sglang/pull/55760" target="_blank" rel="noopener noreferrer">#55760</a>）、VAE 折叠权重重载草案（<a href="https://github.com/sgl-project/sglang/pull/58843" target="_blank" rel="noopener noreferrer">#58843</a>）、Ideogram 4 / 4.6 的 MXFP8 / NVFP4（<a href="https://github.com/sgl-project/sglang/pull/56876" target="_blank" rel="noopener noreferrer">#56876</a>）、SM120 QSA 原位稀疏 prefill 与 NVFP4 SwiGLU MoE（<a href="https://github.com/sgl-project/sglang/pull/55960" target="_blank" rel="noopener noreferrer">#55960</a>、<a href="https://github.com/sgl-project/sglang/pull/56196" target="_blank" rel="noopener noreferrer">#56196</a>）、Apple MPS 共享内存池（<a href="https://github.com/sgl-project/sglang/pull/54063" target="_blank" rel="noopener noreferrer">#54063</a>）。
+</li>
+<li><strong>SGLang-Omni</strong>：GPT-SoVITS 原生 MLX 草案（<a href="https://github.com/sgl-project/sglang-omni/pull/5343" target="_blank" rel="noopener noreferrer">#5343</a>）、CosyVoice3 / Fish 参考编码器按需加载（<a href="https://github.com/sgl-project/sglang-omni/pull/3718" target="_blank" rel="noopener noreferrer">#3718</a>）、Qwen3-TTS 声码器图捕获共用一次 GC freeze（<a href="https://github.com/sgl-project/sglang-omni/pull/5310" target="_blank" rel="noopener noreferrer">#5310</a>）、MOSS-TTS 首帧合并延迟行（<a href="https://github.com/sgl-project/sglang-omni/pull/4815" target="_blank" rel="noopener noreferrer">#4815</a>）。
+</li>
+</ul>
+<p>两仓昨日重点 PR 本窗共退出 120 项（94 MERGED / 26 CLOSED）。</p>
+<h3 id="昨日重点-pr-增量对账">昨日重点 PR 增量对账</h3>
+<div class="table-wrap"><table class="daily-table"><thead><tr><th scope="col">仓库</th><th scope="col">昨日</th><th scope="col">MERGED</th><th scope="col">CLOSED</th><th scope="col">OPEN updated</th><th scope="col">OPEN unchanged</th><th scope="col">retained</th><th scope="col">added_new</th><th scope="col">added_updated</th><th scope="col">total</th></tr></thead><tbody>
+<tr><td><code>sgl-project/sglang</code></td><td>3567</td><td>85</td><td>26</td><td>795</td><td>2661</td><td>3456</td><td>258</td><td>55</td><td>3769</td></tr>
+<tr><td><code>sgl-project/sglang-omni</code></td><td>255</td><td>9</td><td>0</td><td>45</td><td>201</td><td>246</td><td>29</td><td>12</td><td>287</td></tr>
+<tr><td><strong>合计</strong></td><td><strong>3822</strong></td><td><strong>94</strong></td><td><strong>26</strong></td><td><strong>840</strong></td><td><strong>2862</strong></td><td><strong>3702</strong></td><td><strong>287</strong></td><td><strong>67</strong></td><td><strong>4056</strong></td></tr>
+</tbody></table></div></div>
+</article>
+<nav class="daily-pagination" aria-label="往期导航"><a href="../2026-12-16/">上一期 · 2026-12-16</a></nav>
+<div class="share" data-share>
+  <button class="btn-sm" type="button" data-share-copy>复制链接</button>
+  <button class="btn-sm" type="button" data-share-native hidden>分享…</button>
+</div>
+<!-- build:comments -->
+
+    <!-- /build:comments -->
+  </main>
+  <footer class="site-footer"><div class="wrap"><span>© 2026 <!-- build:site-name -->
+Anaxagore
+    <!-- /build:site-name --></span><a href="../../about/">关于</a></div></footer>
+  <script src="../../site.js" defer></script>
+  <!-- build:analytics -->
+    <script data-goatcounter="https://anaxagore.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+    <script>(function(){
+  function gc(){return window.goatcounter&&window.goatcounter.count?window.goatcounter:null}
+  function send(path,title){var g=gc();if(g)g.count({path:path,title:title||path,event:true})}
+  document.addEventListener("click",function(e){
+    var ad=e.target.closest&&e.target.closest("[data-ad],.adsbygoogle");
+    if(ad){send("ad/"+(ad.getAttribute("data-ad")||"adsense"),"广告位 @ "+location.pathname);return}
+    var a=e.target.closest&&e.target.closest("a");
+    if(!a)return;
+    var offer=a.closest(".offer");
+    if(a.hasAttribute("data-aff-link")||a.hasAttribute("data-aff")||(a.rel||"").indexOf("sponsored")>-1){
+      var key=(offer&&offer.getAttribute("data-aff"))||a.getAttribute("data-aff")||"link";
+      send("aff/"+key,"推荐位："+key+" @ "+location.pathname);return}
+    if(a.host&&a.host!==location.host){send("out/"+a.host,"外链："+a.host+" @ "+location.pathname)}
+  });
+  document.addEventListener("click",function(e){
+    var b=e.target.closest&&e.target.closest("[data-share-copy],[data-share-native]");
+    if(b)send("share/"+(b.hasAttribute("data-share-copy")?"copy":"native"),"分享 @ "+location.pathname)
+  });
+})();</script>
+    <!-- /build:analytics -->
+</body>
+</html>

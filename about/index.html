@@ -4,20 +4,20 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>关于 | Anaxagore</title>
-    <meta name="description" content="Anaxagore 是谁，这个站是什么，怎么搭的。" />
+    <meta name="description" content="Anaxagore 是谁，这个站是什么，以及如何用纯静态架构搭建。" />
     <link rel="canonical" href="https://427795.xyz/about/" />
     <meta property="og:type" content="profile" />
     <meta property="og:title" content="关于 | Anaxagore" />
-    <meta property="og:description" content="Anaxagore 是谁，这个站是什么，怎么搭的。" />
+    <meta property="og:description" content="Anaxagore 是谁，这个站是什么，以及如何用纯静态架构搭建。" />
     <meta property="og:url" content="https://427795.xyz/about/" />
     <meta property="og:image" content="https://427795.xyz/assets/og/about.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","name":"关于 | Anaxagore","url":"https://427795.xyz/about/","inLanguage":"zh-CN","mainEntity":{"@type":"Person","@id":"https://427795.xyz/#person","name":"Anaxagore","alternateName":["lgyStoic","Garry Ling"],"url":"https://427795.xyz/about/","sameAs":["https://github.com/lgyStoic","https://lgystoic.github.io/"],"jobTitle":"GPU kernel / 训练性能工程师","address":{"@type":"PostalAddress","addressLocality":"深圳","addressCountry":"CN"},"knowsAbout":["GPU kernel optimization","CUDA","Triton","PyTorch","Diffusion models","DiT inference","distributed training","on-device deployment"]}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","name":"关于 | Anaxagore","url":"https://427795.xyz/about/","inLanguage":"zh-CN","mainEntity":{"@type":"Person","@id":"https://427795.xyz/#person","name":"Anaxagore","alternateName":["lgyStoic","Garry Ling"],"url":"https://427795.xyz/about/","sameAs":["https://github.com/lgyStoic","https://lgystoic.github.io/"],"jobTitle":"GPU kernel / 训练性能工程师","address":{"@type":"PostalAddress","addressLocality":"深圳","addressCountry":"CN"},"knowsAbout":["GPU kernel optimization","CUDA","Triton","PyTorch","Diffusion models","DiT inference","distributed training","3D spatial visualization"]}}</script>
     <link
       rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b1b1a'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='32' font-family='Helvetica,Arial' font-weight='700' fill='%23fbfaf8'%3EA%3C/text%3E%3C/svg%3E"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090b'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='32' font-family='ui-monospace,Menlo,monospace' font-weight='700' fill='%23fafafa'%3EA%3C/text%3E%3C/svg%3E"
     />
     <link rel="stylesheet" href="../site.css" />
     <script>
@@ -39,11 +39,9 @@
           <span>Anaxagore</span>
         </a>
         <nav class="site-nav" aria-label="主导航">
+          <a href="../#works">作品</a>
+          <a href="../sglang-daily/">日报</a>
           <a href="../notes/">笔记</a>
-          <a href="../radar/">雷达</a>
-          <a href="../radar/tracks/">专题</a>
-          <a href="../radar/events/">活动</a>
-          <a href="../radar/jobs/">工作</a>
           <a href="../guides/">指南</a>
           <a href="../about/" aria-current="page">关于</a>
           <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换深浅色">
@@ -59,58 +57,48 @@
         <p class="kicker">About</p>
         <h1>我是 Anaxagore。</h1>
         <p class="bio">
-          日常在做 GPU kernel 与训练性能优化（CUDA / Triton / Blackwell），也持续整理生成模型、PyTorch
-          内部机制，偶尔用公开数据做一些城市与住房方向的研究。住在深圳。
+          日常在做 GPU kernel 与训练性能优化（CUDA / Triton / Blackwell），也持续整理生成模型与 PyTorch 内部机制；业余把开源地理与建筑数据做成可在浏览器里漫游的城市像素沙盘与三维游记。住在深圳。
         </p>
         <p class="bio">
-          这里的笔记是原始版本——写给以后的自己看，所以推导、数字和失败的尝试都尽量留着。
+          这里的笔记保留原始推导、数字与排查路径——写给半年后的自己，也希望能帮到遇到同样问题的人。
         </p>
         <ul class="links">
-          <li><a href="https://github.com/lgyStoic" rel="me noreferrer">GitHub</a></li>
+          <li><a href="https://github.com/lgyStoic" rel="me noreferrer">GitHub ↗</a></li>
+          <li><a href="https://hk.427795.xyz/" rel="noopener noreferrer">香港像素志 ↗</a></li>
+          <li><a href="https://macau.427795.xyz/" rel="noopener noreferrer">澳门像素志 ↗</a></li>
           <li><a href="../feed.xml">笔记 RSS</a></li>
-          <li><a href="../radar/feed.xml">雷达 RSS</a></li>
         </ul>
       </section>
 
       <section class="section prose">
-        <h2>这个站是什么</h2>
-        <p>
-          它从一个「学习笔记站」长成了一个<b>没有服务器的个人平台</b>：<code>427795.xyz</code>（<code>lgystoic.github.io</code>）当入口，GitHub Actions 当后台，仓库里的 JSON 当数据库，Pages 当前端。几个角色：
-        </p>
+        <h2>这个站有什么</h2>
         <ul>
-          <li><b>记</b>——我写的笔记，以后还有我读过的东西。</li>
-          <li><b>看</b>——机器替我盯着世界：<a href="../radar/">每日雷达</a>每天早上 8 点从二十多个源抓取、去重、由模型排优先级写摘要；<a href="../radar/events/">活动清单</a>把深圳、广州、香港及线上可以报名的聚会、黑客松、比赛、讲座按日期排好。</li>
-          <li><b>做</b>——定时替我跑的小工具：私有收件箱把小红书、微信这类抓不到的链接整理归档；每天早上一个巡检 agent 检查流水线，<a href="../status/">状态页</a>能看到它的报告。</li>
-          <li><b>找</b>——<a href="../radar/jobs/">工作机会</a>每天聚合国内直招、猎聘和 LinkedIn 的岗位，按深圳 / 香港 / 国内优先排序、按方向打匹配度；<a href="../radar/contributions/">开源贡献路线</a>每周把重点仓库拆成五章分析（定位、代码地图、跑起来、社区、切入）和能直接认领的任务卡，只留没有 GPU 也能做的。</li>
-          <li><b>教</b>——<a href="../guides/">上手指南</a>：租电脑、代理软件、ChatGPT 三步走，写给第一次上手的人。</li>
+          <li><b>交互作品</b>——<a href="https://hk.427795.xyz/" rel="noopener noreferrer">香港全境像素志</a>、<a href="https://macau.427795.xyz/" rel="noopener noreferrer">澳门全境像素志</a>、<a href="../huizhou-diorama/">徽州古城 16K 动态像素沙盘</a>与<a href="../shexian/">一城徽州 · 歙县古城游记</a>。</li>
+          <li><b>技术笔记</b>——<a href="../notes/">笔记归档</a>收录 GPU kernel、生成模型、分布式通信、系统设计与城市公开数据研究。</li>
+          <li><b>上手指南</b>——<a href="../guides/">租电脑、代理软件、ChatGPT</a> 三步走，写给从零开始配置 AI 工作环境的人。</li>
         </ul>
       </section>
 
       <section class="section prose">
         <h2>怎么搭的</h2>
         <ul>
-          <li>纯静态 HTML + 少量 JS，没有框架、没有构建依赖，系统字体；除访问统计（GoatCounter）和评论区外没有外部请求。</li>
-          <li>每个功能是一个模块：一个目录、一个 Python 脚本、注册表 <code>site.json</code> 里一行。首页卡片和 sitemap 由注册表生成。</li>
-          <li>数据即文件：模块把结果写成 JSON 提交进仓库，页面只是渲染。所以 <code>/radar/data/events.json</code> 这类文件也是公开 API。</li>
-          <li>AI 环节可插拔：有什么 key 用什么模型，失败退回关键词规则，永不让整轮挂掉。</li>
-          <li>公私分层：公开的在这个仓库，私密的在私有仓库，密钥只在 Actions Secrets。</li>
+          <li>纯静态 HTML / CSS / JS，没有前端框架，不请求外部字体，托管在 GitHub Pages。</li>
+          <li>数据即文件：站点配置在 <code>site.json</code>，笔记索引在 <code>notes/notes.json</code>，指南配置在 <code>guides/guides.json</code>，由 <code>tools/build.py</code> 统一注入公共导航、列表、RSS、sitemap 与 <code>llms.txt</code>。</li>
+          <li>代码全部开源：<a href="https://github.com/lgyStoic/lgystoic.github.io" rel="noreferrer">lgyStoic/lgystoic.github.io</a>。</li>
         </ul>
-        <p>
-          代码全部开源：<a href="https://github.com/lgyStoic/lgystoic.github.io" rel="noreferrer">lgyStoic/lgystoic.github.io</a>。抓取只用官方 RSS、公开 API 和静态页面；小红书、微信、X 不硬抓。
-        </p>
       </section>
 
       <section class="section prose">
         <h2>来源与版权</h2>
         <p>
-          笔记中的课程整理（如 MIT 6.S184）为个人学习记录，原课程见各笔记页注明的来源。雷达与活动清单的摘要由模型自动生成，仅用于快速筛选，请以原文为准；所有条目均链接回原始出处。
+          笔记中的课程整理（如 MIT 6.S184）为个人学习记录，原课程见各笔记页注明的来源；三维与像素城市沙盘所用公开地理、地形与实景素材均在对应作品页注明授权与来源。
         </p>
       </section>
 
       <section class="section prose">
         <h2>联系与隐私</h2>
         <p>
-          如有交流、纠错或合作意向，欢迎通过邮箱 <a href="mailto:garryling52@gmail.com">garryling52@gmail.com</a> 或 <a href="https://github.com/lgyStoic" rel="noreferrer">GitHub (@lgyStoic)</a> 联系。本站的广告 Cookie 与访问统计说明见 <a href="../privacy/">隐私政策</a>。
+          如有交流、纠错或合作意向，欢迎通过邮箱 <a href="mailto:garryling52@gmail.com">garryling52@gmail.com</a> 或 <a href="https://github.com/lgyStoic" rel="noreferrer">GitHub (@lgyStoic)</a> 联系。本站的访问统计与广告 Cookie 说明见 <a href="../privacy/">隐私政策</a>。
         </p>
       </section>
     </main>
@@ -120,7 +108,11 @@
         <span>© 2026 <!-- build:site-name -->
 Anaxagore
     <!-- /build:site-name --></span>
-        <span><a href="https://github.com/lgyStoic/lgystoic.github.io" rel="noreferrer">源码</a> · <a href="../privacy/">隐私政策</a> · <a href="../status/">状态</a></span>
+        <span>
+          <a href="../privacy/">隐私政策</a> ·
+          <a href="../feed.xml">RSS</a> ·
+          <a href="https://github.com/lgyStoic/lgystoic.github.io" rel="noreferrer">源码</a>
+        </span>
       </div>
     </footer>
     <script src="../site.js" defer></script>

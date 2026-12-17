@@ -1,115 +1,20 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>徽州古城 16K 等轴测像素动态沙盘</title>
-  <link rel="canonical" href="https://427795.xyz/huizhou-diorama/" />
-  <link rel="stylesheet" href="./styles.css?v=16k_v5" />
-  <script src="./vendor/openseadragon.min.js"></script>
-  <script src="./vendor/three.min.js"></script>
-  <script src="./vendor/GLTFLoader.js"></script>
-  <script src="./vendor/OrbitControls.js"></script>
-</head>
-<body>
-  <div id="stage">
-    <div id="osd-viewer" aria-label="徽州古城 16K 像素地图"></div>
-    <canvas id="water-gl-canvas"></canvas>
-    <canvas id="sim-canvas"></canvas>
-    <div id="tod-atmosphere" data-tod="noon"></div>
-
-    <div id="tilt-shift-top" class="tilt-shift-band is-hidden"></div>
-    <div id="tilt-shift-bottom" class="tilt-shift-band is-hidden"></div>
-
-    <div id="landmark-pins"></div>
-
-    <aside id="hud-controls" class="glass-panel">
-      <div class="hud-header">
-        <div>
-          <h1 class="hud-title">徽州古城 · 16K 像素沙盘</h1>
-          <p class="hud-sub">16K 等轴测正交 · DZI 瓦片 · 动态水波</p>
-        </div>
-        <button id="btn-collapse-hud" class="icon-btn" type="button" title="收起/展开">收起</button>
-      </div>
-      <div id="hud-body">
-        <div class="toggle-grid">
-          <label class="toggle-item"><input id="toggle-traffic" type="checkbox" checked />外围车流</label>
-          <label class="toggle-item"><input id="toggle-peds" type="checkbox" checked />古巷行人</label>
-          <label class="toggle-item"><input id="toggle-water" type="checkbox" checked />练江水波</label>
-          <label class="toggle-item"><input id="toggle-occlusion" type="checkbox" checked />高度遮挡</label>
-          <label class="toggle-item"><input id="toggle-tiltshift" type="checkbox" />移轴景深</label>
-          <label class="toggle-item"><input id="toggle-pins" type="checkbox" checked />地标标注</label>
-        </div>
-        <div class="control-row tod-row">
-          <span class="control-label">光影时刻</span>
-          <div class="btn-group" id="tod-group">
-            <button class="pill-btn tod-btn is-active" data-tod="noon" type="button">晴午</button>
-            <button class="pill-btn tod-btn" data-tod="dawn" type="button">晨雾</button>
-            <button class="pill-btn tod-btn" data-tod="dusk" type="button">夕照</button>
-            <button class="pill-btn tod-btn" data-tod="night" type="button">夜景</button>
-          </div>
-        </div>
-        <div class="control-row">
-          <span class="control-label">仿真倍速</span>
-          <div class="btn-group" id="speed-group">
-            <button class="pill-btn speed-btn" data-speed="0.5" type="button">0.5×</button>
-            <button class="pill-btn speed-btn is-active" data-speed="1" type="button">1×</button>
-            <button class="pill-btn speed-btn" data-speed="2" type="button">2×</button>
-          </div>
-        </div>
-        <div class="control-row">
-          <span class="control-label">视角缩放</span>
-          <div class="btn-group">
-            <button id="btn-zoom-in" class="pill-btn" type="button">放大</button>
-            <button id="btn-zoom-out" class="pill-btn" type="button">缩小</button>
-            <button id="btn-reset-view" class="pill-btn" type="button">复位</button>
-          </div>
-        </div>
-      </div>
-    </aside>
-
-    <div id="hud-telemetry" class="glass-panel" aria-live="polite">
-      <span class="tele-dot"></span>
-      <span id="tele-fps">-- FPS</span>
-      <span>·</span>
-      <span id="tele-cars">车 --</span>
-      <span>·</span>
-      <span id="tele-peds">人 --</span>
-      <span>·</span>
-      <span id="tele-zoom">--×</span>
-    </div>
-
-    <section id="landmark-card" class="glass-panel is-hidden" aria-live="polite">
-      <div class="card-head">
-        <div>
-          <span id="card-badge" class="card-badge">历史地标</span>
-          <h2 id="card-title" class="card-title">--</h2>
-        </div>
-        <button id="btn-close-card" class="icon-btn" type="button" aria-label="关闭卡片">×</button>
-      </div>
-      <p id="card-desc" class="card-desc"></p>
-      <div id="card-3d-wrap" class="is-hidden">
-        <canvas id="card-3d-canvas"></canvas>
-        <div id="card-3d-status">加载 3D 模型中…</div>
-      </div>
-      <div class="card-footer">
-        <span id="card-coords" class="card-coords"></span>
-        <div class="btn-group">
-          <button id="btn-toggle-3d" class="pill-btn is-hidden" type="button">查看 3D 模型</button>
-          <button id="btn-refocus-card" class="pill-btn is-active" type="button">聚焦近景</button>
-        </div>
-      </div>
-    </section>
-
-    <div id="explore-panel">
-      <div id="explore-drawer" class="glass-panel is-hidden" aria-label="探索歙县分类景点清单"></div>
-      <div id="dock-bar" class="glass-panel">
-        <button id="btn-explore-drawer" class="explore-trigger-btn" type="button" aria-expanded="false">探索歙县 · 14 景</button>
-        <nav id="landmark-dock" aria-label="核心地标导览"></nav>
-      </div>
-    </div>
-  </div>
-
-  <script src="./app.js?v=16k_v5"></script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, follow" />
+    <title>徽州古城 16K 动态像素沙盘 — 正在跳转</title>
+    <link rel="canonical" href="https://huizhou.427795.xyz/" />
+    <meta http-equiv="refresh" content="0; url=https://huizhou.427795.xyz/" />
+    <script>
+      window.location.replace("https://huizhou.427795.xyz/" + window.location.search + window.location.hash);
+    </script>
+  </head>
+  <body>
+    <p>
+      徽州古城 16K 动态像素沙盘已迁移至
+      <a href="https://huizhou.427795.xyz/">https://huizhou.427795.xyz/</a>，正在自动跳转……
+    </p>
+  </body>
 </html>

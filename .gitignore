@@ -1,4 +1,5 @@
 .DS_Store
+._*
 *.log
 node_modules/
 .jekyll-cache/
@@ -7,16 +8,8 @@ _site/
 # Python
 __pycache__/
 *.pyc
-!radar/data/last-run.log
+.pytest_cache/
 
-# jobs pipeline scratch (external tool outputs)
-radar/data/liepin/
-radar/data/ats-jobs.json
-radar/data/*.tmp
+# Build / scratch outputs
 results/
 out/
-
-# xhs 封面图（只进私有仓库）
-radar/data/xhs/
-radar/data/xhs-*.md
-radar/data/xhs-state/
