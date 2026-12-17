@@ -21,7 +21,7 @@
 
 - [日报归档](https://427795.xyz/sglang-daily/)
 - [日报 RSS](https://427795.xyz/sglang-daily/feed.xml)
-- [SGLang & SGLang-Omni 日报 · 2026-12-17](https://427795.xyz/sglang-daily/2026-12-17/): SGLang覆盖 Qwen-Image 2.1 解码器并行预编译、π0.5 动作图 LRU、长视频分组编码和 Qwen4 单请求 SM120 优化栈。 SGLang-Omni涉及 GPT-SoVITS 首句流式发送、跨容器复用原生 JIT 缓存和 Apple ANE 会议转写。
+- [SGLang & SGLang-Omni 日报 · 2026-12-17](https://427795.xyz/sglang-daily/2026-12-17/): SGLang：L4 长序列预填充减少临时显存，A100 修正 Marlin 专家权重缩放布局，扩散模型卸载失败后可恢复。 SGLang-Omni：SM120 自动选择 Marlin 运行 FP4 专家，Whisper 流式响应和长音频分块可返回语音概率。
 - [SGLang & SGLang-Omni 日报 · 2026-12-16](https://427795.xyz/sglang-daily/2026-12-16/): SGLang覆盖 Diffusion HostPin 预算按 checkpoint 共享 storage 去重、线性注意力完整 prefill CUDA Graph、Qwen-VL 视频预处理 OOM 按阶段回退 CPU，以及权重卸载插件和投机采样融合。 SGLang-Omni中，Drama 3 的同步报送路径合并三次设备读回，MiniCPM-o 图像编码缓存命中后跳过像素处理，MuseTalk 单 GPU 配方与 Inkling 安装分别处理冷启动编译和 FlashInfer AOT 缓存。
 - [SGLang & SGLang-Omni 日报 · 2026-12-15](https://427795.xyz/sglang-daily/2026-12-15/): SGLang：原生接入 HunyuanVideo-1.5 8 个 T2V/I2V 权重（#55177，1× H200 480p 121 帧 205.4 s 对 diffusers 381.3 s，15 GiB 档 128 px VAE 分块显存仅 14.9/9.1 GB）。 SGLang-Omni：Apple 端侧 Voxt 落地 199 MB 本地 Nemotron 3 实时会议说话人标签与可选 CAM++ 声纹匹配（#4759）及 iOS/macOS 共享 Go DSP 降噪增益前端（#5235）。
 - [SGLang & SGLang-Omni 日报 · 2026-12-14](https://427795.xyz/sglang-daily/2026-12-14/): SGLang：#55145 将 MiniMax-H3 FL2VA 的真实元数据估值补全至 134.13 GiB，不是显存实测。 SGLang-Omni：dots.tts-soar 连续合批、活槽 KV、历史预填与增量 AudioVAE 分步合入。
