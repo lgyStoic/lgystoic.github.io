@@ -6,11 +6,14 @@
 
 from pathlib import Path
 
+import build
+
 ROOT = Path(__file__).resolve().parent.parent
 GH = "https://github.com/lgyStoic/lgystoic.github.io/blob/master/docs/prd/"
 
 MODULES = [
     ("site", "站点框架", "site.json 注册表、公共顶栏注入、双主题现代工程风样式、SEO/GEO 与 AdSense 规则"),
+    ("sglang-daily", "SGLang 工程日报", "两仓主干与单卡优化巡检、静态归档搜索、RSS、无广告"),
     ("notes", "技术笔记", "notes/notes.json 索引、按年归档、关键词搜索、标签筛选、RSS 与 BlogPosting 结构化数据"),
     ("guides", "上手指南", "租电脑 → 代理软件 → ChatGPT 三步路径、推荐位注册表与打赏卡片注入"),
     ("shexian", "三维古城与沙盘", "香港/澳门/徽州像素沙盘与一城徽州三维走读游记"),
@@ -19,6 +22,7 @@ MODULES = [
 
 PIPELINES = [
     ("交互作品", "site.json -> works", "tools/build.py", "site.json", "/#works、/huizhou-diorama/、/shexian/"),
+    ("SGLang 日报", "sglang-daily/issues/*.md", "tools/sglang_daily.py", "sglang-daily/issues.json", "/sglang-daily/、/sglang-daily/feed.xml"),
     ("技术笔记", "notes/notes.json", "tools/build.py", "notes/notes.json", "/notes/、/feed.xml、/sitemap.xml"),
     ("上手指南", "guides/guides.json、links.json", "tools/build.py", "guides/*.json", "/guides/、/guides/<step>/"),
     ("PRD 总览", "docs/prd/*.md", "tools/prd_index.py", "docs/prd/agent.md", "/docs/prd/"),
@@ -90,7 +94,10 @@ def main() -> None:
 """
     out = ROOT / "docs/prd/index.html"
     out.write_text(html_text, encoding="utf-8")
-    print(f"写入 {out.relative_to(ROOT)}（{len(html_text)} 字）")
+    site = build.load_site()
+    build.inject(out, {"header": build.render_site_header(site, "../../", None),
+                       "site-name": build.esc(site["name"])})
+    print(f"写入 {out.relative_to(ROOT)}（{len(out.read_text(encoding='utf-8'))} 字）")
 
 
 if __name__ == "__main__":

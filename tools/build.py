@@ -1,15 +1,13 @@
 #!/usr/bin/env python3
-"""从 notes/notes.json 生成静态列表、RSS 和 sitemap。
+"""生成笔记、SGLang 日报与主站静态列表、RSS 和 sitemap。
 
 用法：
     python3 tools/build.py
 
 会改写的内容：
-  - index.html       首页「最新笔记」列表、主题标签、统计行、「今日雷达」区块
+  - index.html       首页「最新笔记」列表、统计行、SGLang 日报区块
   - notes/index.html 归档页按年分组的完整列表、标签筛选器、计数
-  - radar/index.html 雷达页：最新一期正文 + 往期列表
-  - radar/<date>/    每一期的永久链接页（整页生成）
-  - radar/feed.xml   雷达 RSS（每期一条）
+  - sglang-daily/    日报归档、各期页面、RSS 和元信息索引
   - feed.xml         笔记 RSS 2.0
   - sitemap.xml      站点地图
 
@@ -26,6 +24,8 @@ from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
+
+import sglang_daily
 
 ROOT = Path(__file__).resolve().parent.parent
 NOTES_JSON = ROOT / "notes" / "notes.json"
@@ -45,6 +45,7 @@ NOINDEX_PREFIXES = (
 )
 NOADS_PREFIXES = (
     *NOINDEX_PREFIXES,
+    "sglang-daily/",
     "404.html",
 )
 SKIP_PREFIXES = (
@@ -316,7 +317,7 @@ def inject_note_jsonld(notes: list[dict]) -> int:
     return n
 
 
-def write_llms_txt(site: dict, notes: list[dict], guides: list[dict]) -> None:
+def write_llms_txt(site: dict, notes: list[dict], guides: list[dict], issues: list[dict] = ()) -> None:
     """/llms.txt：站点内容索引说明。"""
     lines = [
         f"# {SITE_TITLE}",
@@ -337,6 +338,11 @@ def write_llms_txt(site: dict, notes: list[dict], guides: list[dict]) -> None:
     for g in guides or []:
         if g.get("status") == "published" and not is_noindex_page(g.get("path", "")):
             lines.append(f"- [{g['title']}]({SITE_URL}{g['path']}): {g.get('blurb', '')}（更新 {g.get('updated', '')}）")
+    lines += ["", "## SGLang 日报", "",
+              f"- [日报归档]({SITE_URL}/sglang-daily/)",
+              f"- [日报 RSS]({SITE_URL}/sglang-daily/feed.xml)"]
+    for issue in issues:
+        lines.append(f"- [{issue['title']}]({SITE_URL}{issue['url']}): {issue['summary']}")
     lines += ["", "## 技术笔记", ""]
     for n in notes:
         if not is_noindex_page(note_href(n, from_root=False)):
@@ -830,13 +836,17 @@ def write_feed(notes: list[dict]) -> None:
     (ROOT / "feed.xml").write_text(feed, encoding="utf-8")
 
 
-def write_sitemap(notes: list[dict], guides: list[dict] | None = None) -> None:
+def write_sitemap(notes: list[dict], guides: list[dict] | None = None, issues: list[dict] = ()) -> None:
     indexable_notes = [n for n in notes if not is_noindex_page(note_href(n, from_root=False))]
     latest = indexable_notes[0].get("updated") if indexable_notes else (notes[0].get("updated") if notes else None)
     urls = [(f"{SITE_URL}/", latest), (f"{SITE_URL}/notes/", latest), (f"{SITE_URL}/about/", None)]
     for extra in ("privacy", "shexian"):
         if (ROOT / extra / "index.html").exists():
             urls.append((f"{SITE_URL}/{extra}/", None))
+    urls.append((f"{SITE_URL}/sglang-daily/", issues[0]["date"] if issues else None))
+    urls += [(SITE_URL + issue["url"], issue["date"]) for issue in issues]
+    if issues:
+        urls[0] = (urls[0][0], max(latest or "", issues[0]["date"]))
     urls += [(SITE_URL + note_href(n, from_root=False), n.get("updated")) for n in indexable_notes]
     pub = [g for g in (guides or []) if g.get("status") == "published" and not is_noindex_page(g.get("path", ""))]
     if pub:
@@ -862,6 +872,7 @@ def main() -> None:
     guides = build_guides()
     write_cname_and_robots()
     write_ads_txt(site)
+    issues = sglang_daily.build_daily(site)
     inject_site_chrome(site)
     inject(
         ROOT / "index.html",
@@ -870,6 +881,7 @@ def main() -> None:
             "hero-stats": render_hero_stats(site, notes, guides),
             "works": render_works(site),
             "latest": render_latest(notes),
+            "sglang-daily": sglang_daily.render_home_daily(issues),
             "home-guides": render_home_guides(guides),
         },
     )
@@ -883,9 +895,9 @@ def main() -> None:
     )
     inject_note_jsonld(notes)
     write_feed(notes)
-    write_sitemap(notes, guides)
-    write_llms_txt(site, notes, guides)
-    print(f"已生成：{len(site.get('works', []))} 个交互作品 · {len(notes)} 篇笔记 · {len(guides)} 篇指南 · feed.xml · sitemap.xml · llms.txt")
+    write_sitemap(notes, guides, issues)
+    write_llms_txt(site, notes, guides, issues)
+    print(f"已生成：{len(site.get('works', []))} 个交互作品 · {len(notes)} 篇笔记 · {len(guides)} 篇指南 · {len(issues)} 期日报 · feed.xml · sitemap.xml · llms.txt")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>SGLang &amp; SGLang-Omni 工程日报</title>
+    <link>https://427795.xyz/sglang-daily/</link>
+    <description>每日 20:00 CST 跟踪 sgl-project/sglang 与 sgl-project/sglang-omni 主干高价值更新、单卡优化与路线图。</description>
+    <language>zh-CN</language>
+    <atom:link href="https://427795.xyz/sglang-daily/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 17 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <item>
+      <title>SGLang &amp; SGLang-Omni 日报 · 2026-12-17</title>
+      <link>https://427795.xyz/sglang-daily/2026-12-17/</link>
+      <description>SGLang覆盖 Qwen-Image 2.1 解码器并行预编译、π0.5 动作图 LRU、长视频分组编码和 Qwen4 单请求 SM120 优化栈。 SGLang-Omni涉及 GPT-SoVITS 首句流式发送、跨容器复用原生 JIT 缓存和 Apple ANE 会议转写。</description>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://427795.xyz/sglang-daily/2026-12-17/</guid>
+      <category>SGLang</category>
+      <category>SGLang-Omni</category>
+      <category>单卡优化</category>
+      <category>主干更新</category>
+      <category>路线图</category>
+    </item>
+    <item>
+      <title>SGLang &amp; SGLang-Omni 日报 · 2026-12-16</title>
+      <link>https://427795.xyz/sglang-daily/2026-12-16/</link>
+      <description>SGLang覆盖 Diffusion HostPin 预算按 checkpoint 共享 storage 去重、线性注意力完整 prefill CUDA Graph、Qwen-VL 视频预处理 OOM 按阶段回退 CPU，以及权重卸载插件和投机采样融合。 SGLang-Omni中，Drama 3 的同步报送路径合并三次设备读回，MiniCPM-o 图像编码缓存命中后跳过像素处理，MuseTalk 单 GPU 配方与 Inkling 安装分别处理冷启动编译和 FlashInfer AOT 缓存。</description>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://427795.xyz/sglang-daily/2026-12-16/</guid>
+      <category>SGLang</category>
+      <category>SGLang-Omni</category>
+      <category>单卡优化</category>
+      <category>主干更新</category>
+      <category>路线图</category>
+    </item>
+    <item>
+      <title>SGLang &amp; SGLang-Omni 日报 · 2026-12-15</title>
+      <link>https://427795.xyz/sglang-daily/2026-12-15/</link>
+      <description>SGLang：原生接入 HunyuanVideo-1.5 8 个 T2V/I2V 权重（#55177，1× H200 480p 121 帧 205.4 s 对 diffusers 381.3 s，15 GiB 档 128 px VAE 分块显存仅 14.9/9.1 GB）。 SGLang-Omni：Apple 端侧 Voxt 落地 199 MB 本地 Nemotron 3 实时会议说话人标签与可选 CAM++ 声纹匹配（#4759）及 iOS/macOS 共享 Go DSP 降噪增益前端（#5235）。</description>
+      <pubDate>Tue, 15 Dec 2026 20:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://427795.xyz/sglang-daily/2026-12-15/</guid>
+      <category>SGLang</category>
+      <category>SGLang-Omni</category>
+      <category>单卡优化</category>
+      <category>主干更新</category>
+      <category>路线图</category>
+    </item>
+    <item>
+      <title>SGLang &amp; SGLang-Omni 日报 · 2026-12-14</title>
+      <link>https://427795.xyz/sglang-daily/2026-12-14/</link>
+      <description>SGLang：#55145 将 MiniMax-H3 FL2VA 的真实元数据估值补全至 134.13 GiB，不是显存实测。 SGLang-Omni：dots.tts-soar 连续合批、活槽 KV、历史预填与增量 AudioVAE 分步合入。</description>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://427795.xyz/sglang-daily/2026-12-14/</guid>
+      <category>SGLang</category>
+      <category>SGLang-Omni</category>
+      <category>单卡优化</category>
+      <category>主干更新</category>
+      <category>路线图</category>
+    </item>
+    <item>
+      <title>SGLang &amp; SGLang-Omni 日报 · 2026-12-13</title>
+      <link>https://427795.xyz/sglang-daily/2026-12-13/</link>
+      <description>SGLang：Diffusion 逐层卸载与单卡容错大幅加固——#57398 修正 layerwise-offload 未按组件声明的 use dtype（BF16）转换权重，在 1× RTX 5090 上将 TurboWan2.1-T2V-1.3B VAE 解码耗时从 2.76 s 降至 2.27 s、运行峰值显存直降 2.9 GB（9.84 -&gt; 6.98 GB）且输出逐比特一致。 SGLang-Omni：SenseNova-U1.5 CUDA 逐层卸载落地（#5195，1× RTX 4090 48 GB 2048×2048 双图编辑峰值显存由 36.94 GiB 降至 8.19 GiB，文本生图 34.69 -&gt; 5.94 GiB，像素 0 差异）。</description>
+      <pubDate>Sun, 13 Dec 2026 20:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://427795.xyz/sglang-daily/2026-12-13/</guid>
+      <category>SGLang</category>
+      <category>SGLang-Omni</category>
+      <category>单卡优化</category>
+      <category>主干更新</category>
+      <category>路线图</category>
+    </item>
+    <item>
+      <title>SGLang &amp; SGLang-Omni 日报 · 2026-12-12</title>
+      <link>https://427795.xyz/sglang-daily/2026-12-12/</link>
+      <description>SGLang：SM80 (A100) 解锁 DeepSeek-V4/V4.1 e4m3 KV 反量化与 Engram gather（#54581，整数位操作绕开 Triton float8e4nv 编译限制，A100 80GB 全测通过）。 SGLang-Omni：Fun-CosyVoice3 DSpark 草稿 logits 剥离 requires_grad 消除首个请求批次 torch.compile 1.6–9.4 s 卡顿（#5180）。</description>
+      <pubDate>Sat, 12 Dec 2026 20:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://427795.xyz/sglang-daily/2026-12-12/</guid>
+      <category>SGLang</category>
+      <category>SGLang-Omni</category>
+      <category>单卡优化</category>
+      <category>主干更新</category>
+      <category>路线图</category>
+    </item>
+    <item>
+      <title>SGLang &amp; SGLang-Omni 日报 · 2026-12-11</title>
+      <link>https://427795.xyz/sglang-daily/2026-12-11/</link>
+      <description>SGLang：正式合并 Ideogram 4.6（#56757 + #57131）原生文生图与有序多图编辑，并在 1× RTX 5090 (SM120) 给出开箱实测：关闭 FP8 反量化缓存后显存压至 13.84 GiB（6.07 s），NF4 仅 15.32 GiB（5.39 s），近似 W8A8 路径提至 3.12 s。 SGLang-Omni：Apple Silicon MLX 原生 DFlash 投机解码（#5105）增加目标与草稿 KV 缓存对齐硬校验并统一 --draft-policy adaptive|fixed。</description>
+      <pubDate>Fri, 11 Dec 2026 20:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://427795.xyz/sglang-daily/2026-12-11/</guid>
+      <category>SGLang</category>
+      <category>SGLang-Omni</category>
+      <category>单卡优化</category>
+      <category>主干更新</category>
+      <category>路线图</category>
+    </item>
+    <item>
+      <title>SGLang &amp; SGLang-Omni 日报 · 2026-12-10</title>
+      <link>https://427795.xyz/sglang-daily/2026-12-10/</link>
+      <description>SGLang：单卡 16 GB 显存配方 Qwen4-35B-A3B 将常驻专家由 30 增至 32 并开启解码 CUDA Graph，在 1× RTX PRO 6000（限 16 GB 方案下占 12,549 MiB）实测中位解码由 16.9 飙升至 98.2–99.5 tok/s（约 5.8×），且 Qwen4 NEXTN 正式接入 paged-experts。 SGLang-Omni：RTX PRO 5000/6000 Blackwell (SM120) 获批启用 Fish Audio Drama 3 全部 Triton 融合采样与 Tower 核（按设备共享内存自适应将 num_stages 由 4 调至 3），1× RTX PRO 5000 72GB (TP1) 流式吞吐最高 +10.92%、TTFA p95 降 43.62%。</description>
+      <pubDate>Thu, 10 Dec 2026 20:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://427795.xyz/sglang-daily/2026-12-10/</guid>
+      <category>SGLang</category>
+      <category>SGLang-Omni</category>
+      <category>单卡优化</category>
+      <category>主干更新</category>
+      <category>路线图</category>
+    </item>
+  </channel>
+</rss>

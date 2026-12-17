@@ -1569,6 +1569,7 @@ main.wrap {
 
 .table-wrap {
   margin-top: 14px;
+  max-width: 100%;
   overflow-x: auto;
 }
 
@@ -1858,5 +1859,251 @@ main.wrap {
   .filters,
   .theme-toggle {
     display: none;
+  }
+}
+
+/* ---------- SGLang 日报 ---------- */
+
+.daily-main,
+.daily-card {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.daily-card {
+  padding: clamp(18px, 3vw, 28px);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.daily-card time,
+.daily-date,
+.daily-archive time {
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 0.83rem;
+}
+
+.daily-card h3,
+.daily-archive h3 {
+  margin: 8px 0 10px;
+  font-size: 1.16rem;
+}
+
+.daily-card h3 a:hover,
+.daily-archive h3 a:hover {
+  color: var(--accent);
+}
+
+.daily-card p,
+.daily-archive p,
+.daily-highlights {
+  color: var(--ink-soft);
+}
+
+.daily-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.daily-stats > div {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--bg-tint);
+}
+
+.daily-stats strong,
+.daily-stats span {
+  display: block;
+}
+
+.daily-stats span {
+  color: var(--ink-soft);
+  font-size: 0.86rem;
+}
+
+.daily-highlights {
+  padding-left: 1.25em;
+  margin: 16px 0;
+}
+
+.daily-highlights li + li {
+  margin-top: 8px;
+}
+
+.daily-button {
+  display: inline-block;
+  padding: 8px 16px;
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.daily-button:hover {
+  background: var(--surface-hover);
+}
+
+.daily-search {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.daily-search input {
+  display: block;
+  width: 100%;
+  margin: 6px 0 14px;
+  padding: 10px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+
+.daily-archive {
+  padding: 0;
+  list-style: none;
+}
+
+.daily-archive li {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.daily-archive .daily-tags,
+.daily-window {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.daily-date {
+  margin: 12px 0 6px;
+}
+
+.daily-prose {
+  min-width: 0;
+  line-height: 1.8;
+  color: var(--ink-soft);
+}
+
+.daily-prose h2,
+.daily-prose h3,
+.daily-prose h4 {
+  margin: 32px 0 12px;
+  color: var(--ink);
+  scroll-margin-top: 88px;
+}
+
+.daily-prose h2 {
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+  font-size: 1.35rem;
+}
+
+.daily-prose p,
+.daily-prose ul,
+.daily-prose ol,
+.daily-prose blockquote,
+.daily-prose pre {
+  margin: 12px 0;
+}
+
+.daily-prose ul,
+.daily-prose ol {
+  padding-left: 1.3em;
+}
+
+.daily-prose li + li {
+  margin-top: 8px;
+}
+
+.daily-prose a,
+.daily-pagination a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+.daily-prose blockquote {
+  margin-inline: 0;
+  padding: 6px 16px;
+  border-left: 3px solid var(--accent-border);
+  background: var(--bg-tint);
+}
+
+.daily-prose pre {
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--bg-tint);
+}
+
+.daily-prose pre code {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.daily-prose hr {
+  margin: 24px 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+.daily-table {
+  width: 100%;
+  min-width: 32rem;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.daily-table th,
+.daily-table td {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.daily-table th {
+  background: var(--bg-tint);
+  color: var(--ink);
+}
+
+.daily-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 380px) {
+  .site-header .wrap {
+    gap: 4px;
+    padding-inline: 10px;
+  }
+
+  .site-nav a {
+    padding-inline: 5px;
+  }
+
+  .theme-toggle {
+    margin-left: 2px;
   }
 }

@@ -101,3 +101,26 @@ class SeoGeoAdsTests(unittest.TestCase):
         for excluded in ("/radar/", "/status/", "/guides/proxy/", "/notes/gcp-e2-micro-vps-monitoring/"):
             self.assertNotIn(excluded, sitemap, f"sitemap.xml should exclude {excluded}")
         self.assertIn("https://427795.xyz/privacy/", sitemap)
+
+    def test_daily_is_indexable_and_has_no_ads(self):
+        directory = ROOT / "sglang-daily"
+        pages = [directory / "index.html", *sorted(directory.glob("????-??-??/index.html"))]
+        self.assertGreater(len(pages), 1)
+        sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
+        for page in pages:
+            with self.subTest(page=page):
+                rel = page.relative_to(ROOT).as_posix()
+                canonical = build.SITE_URL + "/" + rel.removesuffix("index.html")
+                html_text = page.read_text(encoding="utf-8")
+                self.assertFalse(build.ads_allowed(rel))
+                self.assertFalse(build.is_noindex_page(rel))
+                self.assertNotIn("adsbygoogle.js", html_text)
+                self.assertNotIn("data-ad-slot", html_text)
+                self.assertNotIn("noindex", html_text)
+                self.assertIn(f'<link rel="canonical" href="{canonical}"', html_text)
+                self.assertIn(f"<loc>{canonical}</loc>", sitemap)
+                blocks = re.findall(r'<script type="application/ld\+json">\s*(.*?)\s*</script>', html_text, re.S)
+                self.assertTrue(blocks)
+                schemas = [json.loads(block) for block in blocks]
+                types = {obj["@type"] for schema in schemas for obj in schema.get("@graph", [schema])}
+                self.assertEqual(types, {"CollectionPage"} if page.parent == directory else {"BreadcrumbList", "TechArticle"})

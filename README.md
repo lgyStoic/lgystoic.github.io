@@ -5,11 +5,12 @@
 纯静态个人作品与中文技术笔记站，零框架、零外部字体，GitHub Pages 直接托管仓库根目录：
 
 - **交互作品** — 香港全境像素志（`hk.427795.xyz`）、澳门全境像素志（`macau.427795.xyz`）、徽州古城 16K 动态像素沙盘（`/huizhou-diorama/`）、一城徽州 · 歙县古城游记（`/shexian/`）
+- **[SGLang 工程日报](https://427795.xyz/sglang-daily/)** — 每日 20:00 CST 跟踪 SGLang 与 SGLang-Omni 主干、单卡优化与路线图
 - **[技术笔记](https://427795.xyz/notes/)** — GPU kernel、训练性能、生成模型与空间可视化
 - **[上手指南](https://427795.xyz/guides/)** — 从零开始用 AI 工具的三步实操教程
 - **[关于](https://427795.xyz/about/)** / **[隐私政策](https://427795.xyz/privacy/)**
 
-内容索引由 `site.json`、`notes/notes.json` 与 `guides/guides.json` 驱动，列表、导航、RSS、sitemap 与 `llms.txt` 全部由 `tools/build.py` 预渲染生成。
+内容索引由 `site.json`、`notes/notes.json`、`guides/guides.json` 与 `sglang-daily/issues/` 驱动，列表、导航、RSS、sitemap 与 `llms.txt` 全部由 `tools/build.py` 预渲染生成。
 
 ## 结构
 
@@ -17,7 +18,8 @@
 
 
 ```text
-index.html         首页：Hero + 交互作品（2×2 网格）+ 最新笔记 + 上手指南
+index.html         首页：Hero + 交互作品（2×2 网格）+ SGLang 日报 + 最新笔记 + 上手指南
+sglang-daily/      工程日报源 Markdown、归档、各期正文与 RSS
 notes/             技术笔记归档页（notes.json 为唯一内容索引）与各篇正文
 guides/            三步上手指南（guides.json / links.json / support.json）
 huizhou-diorama/   徽州古城 16K 动态像素沙盘
