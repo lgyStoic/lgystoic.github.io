@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SGLang &amp; SGLang-Omni 日报 · 2026-12-19 | Anaxagore</title>
+  <meta name="description" content="SGLang：DiT 去噪提速、驻留规划、视觉注意力实测选核、分段图持久化、专家搬运交叠、混合 KV 量化及视频/OCR 显存优化。 SGLang-Omni：语音识别 beam 共享 K/V、批量图捕获、语音合成异步流水线与 Apple 原生 C++ 运行时优化。" />
+  <link rel="canonical" href="https://427795.xyz/sglang-daily/2026-12-19/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="SGLang &amp; SGLang-Omni 日报 · 2026-12-19" />
+  <meta property="og:description" content="SGLang：DiT 去噪提速、驻留规划、视觉注意力实测选核、分段图持久化、专家搬运交叠、混合 KV 量化及视频/OCR 显存优化。 SGLang-Omni：语音识别 beam 共享 K/V、批量图捕获、语音合成异步流水线与 Apple 原生 C++ 运行时优化。" />
+  <meta property="og:url" content="https://427795.xyz/sglang-daily/2026-12-19/" />
+  <meta property="og:site_name" content="Anaxagore" />
+  <link rel="alternate" type="application/rss+xml" title="SGLang &amp; SGLang-Omni 工程日报" href="../feed.xml" />
+  <link rel="stylesheet" href="../../site.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Anaxagore", "item": "https://427795.xyz/"}, {"@type": "ListItem", "position": 2, "name": "SGLang & SGLang-Omni 工程日报", "item": "https://427795.xyz/sglang-daily/"}, {"@type": "ListItem", "position": 3, "name": "SGLang & SGLang-Omni 日报 · 2026-12-19", "item": "https://427795.xyz/sglang-daily/2026-12-19/"}]}, {"@type": "TechArticle", "headline": "SGLang & SGLang-Omni 日报 · 2026-12-19", "description": "SGLang：DiT 去噪提速、驻留规划、视觉注意力实测选核、分段图持久化、专家搬运交叠、混合 KV 量化及视频/OCR 显存优化。 SGLang-Omni：语音识别 beam 共享 K/V、批量图捕获、语音合成异步流水线与 Apple 原生 C++ 运行时优化。", "datePublished": "2026-12-19", "dateModified": "2026-12-19", "url": "https://427795.xyz/sglang-daily/2026-12-19/", "mainEntityOfPage": "https://427795.xyz/sglang-daily/2026-12-19/", "inLanguage": "zh-CN", "keywords": ["SGLang", "SGLang-Omni", "单卡优化", "主干更新", "路线图"], "author": {"@type": "Person", "name": "Anaxagore", "url": "https://427795.xyz/about/"}}]}</script>
+</head>
+<body class="wide">
+  <!-- build:header -->
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="../../" aria-label="首页">
+          <span class="brand-mark">A</span>
+          <span>Anaxagore</span>
+        </a>
+        <nav class="site-nav" aria-label="主导航">
+          <a href="../../#works">作品</a>
+          <a href="../../sglang-daily/" aria-current="page">日报</a>
+          <a href="../../notes/">笔记</a>
+          <a href="../../guides/">指南</a>
+          <a href="../../about/">关于</a>
+          <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换深浅色">
+            <span data-theme-icon>◑</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+    <!-- /build:header -->
+  <main class="wrap daily-main">
+<article>
+  <section class="intro">
+    <a class="text-link" href="../">← 日报归档</a>
+    <p class="daily-date"><time datetime="2026-12-19">2026-12-19</time></p>
+    <h1>SGLang &amp; SGLang-Omni 日报 · 2026-12-19</h1>
+    <p class="bio">SGLang：DiT 去噪提速、驻留规划、视觉注意力实测选核、分段图持久化、专家搬运交叠、混合 KV 量化及视频/OCR 显存优化。 SGLang-Omni：语音识别 beam 共享 K/V、批量图捕获、语音合成异步流水线与 Apple 原生 C++ 运行时优化。</p>
+    <p class="daily-window">2026-12-18T12:07:13Z 至 2026-12-19T12:01:10Z（UTC，CST 2026-12-18 20:07:13 至 2026-12-19 20:01:10）</p>
+    <div class="daily-stats"><div><strong>SGLang</strong><span>65 Commit · 8 精选</span></div><div><strong>SGLang-Omni</strong><span>24 Commit · 4 精选</span></div></div>
+  </section>
+  <div class="daily-prose"><h2 id="一-今日巡检速览">一、今日巡检速览</h2>
+<ul>
+<li><strong>巡检时间窗</strong>：2026-12-18T12:07:13Z 至 2026-12-19T12:01:10Z（UTC，CST 2026-12-18 20:07:13 至 2026-12-19 20:01:10）。两仓共 89 条新合并 Commit，精选 12 项。
+</li>
+</ul>
+<ul>
+<li><strong>路线图</strong>：Diffusion（<a href="https://github.com/sgl-project/sglang/issues/43313" target="_blank" rel="noopener noreferrer">#43313</a>）、MLLM（<a href="https://github.com/sgl-project/sglang/issues/43314" target="_blank" rel="noopener noreferrer">#43314</a>）、FlashStates（<a href="https://github.com/sgl-project/sglang/issues/50700" target="_blank" rel="noopener noreferrer">#50700</a>）与 Physical AI（<a href="https://github.com/sgl-project/sglang/issues/53203" target="_blank" rel="noopener noreferrer">#53203</a>）本窗均无新增活动，新增声明式 MoE 容量规划 RFC <a href="https://github.com/sgl-project/sglang/issues/59591" target="_blank" rel="noopener noreferrer">#59591</a>。
+</li>
+</ul>
+<ul>
+<li><strong>SGLang（8 项）</strong>：DiT 去噪提速、驻留规划、视觉注意力实测选核、分段图持久化、专家搬运交叠、混合 KV 量化及视频/OCR 显存优化。<a href="https://github.com/sgl-project/sglang/pull/59178" target="_blank" rel="noopener noreferrer">#59178</a>、<a href="https://github.com/sgl-project/sglang/pull/57371" target="_blank" rel="noopener noreferrer">#57371</a>、<a href="https://github.com/sgl-project/sglang/pull/57288" target="_blank" rel="noopener noreferrer">#57288</a>
+</li>
+<li><strong>SGLang-Omni（4 项）</strong>：语音识别 beam 共享 K/V、批量图捕获、语音合成异步流水线与 Apple 原生 C++ 运行时优化。<a href="https://github.com/sgl-project/sglang-omni/pull/5399" target="_blank" rel="noopener noreferrer">#5399</a>、<a href="https://github.com/sgl-project/sglang-omni/pull/5360" target="_blank" rel="noopener noreferrer">#5360</a>、<a href="https://github.com/sgl-project/sglang-omni/pull/5343" target="_blank" rel="noopener noreferrer">#5343</a>
+</li>
+</ul>
+<ul>
+<li>本窗两仓新增 3 项未认领单卡官方待办。
+</li>
+</ul>
+<div class="table-wrap"><table class="daily-table"><thead><tr><th scope="col">仓库（默认分支）</th><th scope="col">新合并 Commit</th><th scope="col">精选高价值</th><th scope="col">窗内更新 Issue</th><th scope="col">新建 OPEN Issue</th><th scope="col">窗内更新 PR（仍 OPEN / 新建）</th><th scope="col">重点 PR 退出（合并/关闭）</th><th scope="col">追踪 OPEN PR</th></tr></thead><tbody>
+<tr><td><code>sgl-project/sglang@main</code></td><td>65</td><td>8</td><td>70</td><td>30</td><td>894 (761 / 218)</td><td>122 (70/52)</td><td>8036</td></tr>
+<tr><td><code>sgl-project/sglang-omni@main</code></td><td>24</td><td>4</td><td>15</td><td>5</td><td>105 (74 / 33)</td><td>29 (24/5)</td><td>992</td></tr>
+<tr><td><strong>合计</strong></td><td><strong>89</strong></td><td><strong>12</strong></td><td><strong>85</strong></td><td><strong>35</strong></td><td><strong>999 (835 / 251)</strong></td><td><strong>151 (94/57)</strong></td><td><strong>9028</strong></td></tr>
+</tbody></table></div>
+<h2 id="二-新合并入主干的高价值-commit-解析">二、新合并入主干的高价值 Commit 解析</h2>
+<p>本地验证硬件：RTX PRO 6000 Blackwell（96 GB，SM120）、A100（40 GB，SM80）、Colab L4（24 GB，SM89）、Colab T4（16 GB，SM75）、Mac mini M6（16 GB 统一内存）。实测数据均限定于原始硬件与测试条件，本地单卡按实际后端与负载独立验证。</p>
+<h3 id="sglang-sgl-project-sglang-main-精选-8-项-共-65-条">SGLang（<code>sgl-project/sglang@main</code>，精选 8 项 / 共 65 条）</h3>
+<ul>
+<li><strong>[Diffusion / DiT] 去噪路径复用与融合</strong>。动态 LoRA 复用 CFG 局部文本 K/V，形状去噪保持 Q/K token-major 布局并经 eager custom-op 调度 CuTeDSL norm，跨模态去噪复用 split RoPE Triton 启动并跳过无用门控。<strong>1× H200，PyTorch 2.15+cu134</strong> 实测动态 LoRA（1.3B）中位 E2E 823 → 701 ms（-14.7%）、形状去噪 1839 → 1649 ms（-10.3%）、HQ 去噪 17179 → 16396 ms（-4.6%），峰值显存分别变化 +0.10/-0.03/0 MiB；L4/A100/RTX PRO 6000 可逐路径复测。<a href="https://github.com/sgl-project/sglang/commit/85364a531a8d" target="_blank" rel="noopener noreferrer"><code>85364a531a8d</code></a>（<a href="https://github.com/sgl-project/sglang/pull/59178" target="_blank" rel="noopener noreferrer">#59178</a>）
+</li>
+<li><strong>[Diffusion / Offload] 驻留规划加入分配上限与带宽实测</strong>。<code>auto_residency.py</code> 增加请求/阶段级分配上限，多步热身按 <code>a + b*N</code> 拟合调用与耗时，懒层间 pin 探测由 340 压至 ≤64，并用 <code>measure_h2d_bandwidth</code> 实测 256 MiB 锁页/可分页 H2D 替代 H200 的 24 GiB/s 常数。当前仅规划库及单测合入，<code>gpu_worker</code> 接入待续，T4/L4/A100/RTX PRO 6000 可按各自 PCIe 带宽优化驻留决策。<a href="https://github.com/sgl-project/sglang/commit/2bac5cc28027" target="_blank" rel="noopener noreferrer"><code>2bac5cc28027</code></a>（<a href="https://github.com/sgl-project/sglang/pull/58535" target="_blank" rel="noopener noreferrer">#58535</a>）
+</li>
+</ul>
+<ul>
+<li><strong>[MLLM / Attention] 视觉塔按形状自动选核</strong>。<code>--mm-attention-backend auto</code> 加入 PyTorch <code>fa2</code> varlen 候选，启动热身按形状分桶测最大布局与极值端点，过滤不支持掩码的后端并设 5% 门槛，与 Diffusion 共用 <code>measured_choice.py</code>。<strong>1× RTX PRO 6000 SM120 / 1× RTX 5090</strong> 的 130×44×44 视频视觉塔分别由默认 <code>triton_attn</code> 的 2059.7 → 1080.7 ms（-47.5%）及 2481.5 → 1530.9 ms，<strong>1× H200</strong> 的 <code>fa3</code>/<code>fa4</code> 约为 SDPA 的 2×；本地 RTX PRO 6000 可同形状复测。<a href="https://github.com/sgl-project/sglang/commit/49ec63e79f40" target="_blank" rel="noopener noreferrer"><code>49ec63e79f40</code></a>（<a href="https://github.com/sgl-project/sglang/pull/57371" target="_blank" rel="noopener noreferrer">#57371</a>）
+</li>
+<li><strong>[CUDA Graph] 可中断 Prefill 图持久化与状态修复</strong>。<code>foundry-core</code> 的 <code>capture_one_breakable</code> 为 <code>--cuda-graph-backend-prefill breakable</code> 保存/恢复分段图，各 attention break 精确还原 MHA/MLA 状态以消除崩溃与错态。<strong>2× H100 / 2× H200</strong> 测试含 1.7B TP1 恢复 5 图 145 段，另在 <strong>B200/H100</strong> 的 TP1 测试中 7/7 轮位级一致；本地单卡可测恢复耗时与重捕获开销。<a href="https://github.com/sgl-project/sglang/commit/776e0268a4d2" target="_blank" rel="noopener noreferrer"><code>776e0268a4d2</code></a>（<a href="https://github.com/sgl-project/sglang/pull/54256" target="_blank" rel="noopener noreferrer">#54256</a>）、<a href="https://github.com/sgl-project/sglang/commit/ba4267cc39da" target="_blank" rel="noopener noreferrer"><code>ba4267cc39da</code></a>（<a href="https://github.com/sgl-project/sglang/pull/51186" target="_blank" rel="noopener noreferrer">#51186</a>）
+</li>
+</ul>
+<ul>
+<li><strong>[MoE / Paged Experts] 缺失专家拷贝融合进计算核</strong>。<code>--enable-paged-experts</code> 在 Triton BF16/FP16 与 Marlin NVFP4/MXFP4 核内交错调度主机读取与常驻专家计算，消除整批拷贝串行阻塞。<strong>1× GH200 NVLink-C2C</strong> 的 BF16 Triton 在 c8–c24 吞吐 +23.9%–28.8%（c1 +1.2%，c24 1194.1 → 1479.9 tok/s），另一负载 c8–c22 +26.1%–28.1%；RTX PRO 6000/A100 的 PCIe 搬运交叠收益需独立实测。<a href="https://github.com/sgl-project/sglang/commit/be4b223a00b3" target="_blank" rel="noopener noreferrer"><code>be4b223a00b3</code></a>（<a href="https://github.com/sgl-project/sglang/pull/51471" target="_blank" rel="noopener noreferrer">#51471</a>）
+</li>
+<li><strong>[SWA / KV Cache] 滑窗层跳过 KV 量化</strong>。<code>--kv-cache-dtype-skip-layers sliding_window</code> 当前支持 SM100 <code>trtllm_mha</code>，全注意力层采用 <code>fp8_e4m3</code> 而小窗口层保留 BF16。<strong>1× B300（20B）</strong> 相比全 FP8 平均 logprob 误差 0.40349 → 0.29206（-27.6%）、贪心匹配 90/384 → 146/384，较全 BF16 多约 38% KV token；<strong>8× B200/B300</strong> 测得 1.85× 容量、误差降 21%–26%，本地 SM80/SM89/SM120 需待后端扩展后验证。<a href="https://github.com/sgl-project/sglang/commit/ea6c013ab3f6" target="_blank" rel="noopener noreferrer"><code>ea6c013ab3f6</code></a>（<a href="https://github.com/sgl-project/sglang/pull/58432" target="_blank" rel="noopener noreferrer">#58432</a>）
+</li>
+</ul>
+<ul>
+<li><strong>[视频预处理 / 显存] GPU token-space 预处理按 512 MiB 分块</strong>。按完整时间 patch 做 resize/归一化，侧流异步回传 host buffer 并与下块计算重叠，单块 OOM 回退 CPU 且清理异常栈帧引用。<strong>1× RTX PRO 6000（96 GB）</strong> 的 65 秒 720×720 视频（260 帧）在 c1–c64 零 OOM、零 CPU 回退，<strong>1× H200</strong> 的 484 帧 720p 峰值预留显存 18 → 3.5 GiB、输出位级一致；可在 16–96 GB 单卡逐级复测长视频并发上限。<a href="https://github.com/sgl-project/sglang/commit/bccb72ee0df5" target="_blank" rel="noopener noreferrer"><code>bccb72ee0df5</code></a>（<a href="https://github.com/sgl-project/sglang/pull/57288" target="_blank" rel="noopener noreferrer">#57288</a>）
+</li>
+<li><strong>[OCR / Triton] 视觉全局块相对位置注意力融合</strong>。四个全局块的二维相对位置偏置融合进在线 softmax Triton 核（SM80+、BF16、head_dim=64），避免物化超过 64 MiB 的偏置矩阵及 64 次分块 SDPA。<strong>1× A40 SM86</strong> 的 2048×2048 视图（16384 token）单并发中位 TTFT 763.7 → 461.6 ms（-39.6%），另一 OCR 负载每请求 GPU 核耗时降 20.1 ms、基准准确率持平；A100/L4/RTX PRO 6000 符合核架构条件，可复测。<a href="https://github.com/sgl-project/sglang/commit/7cd5ccd2f75b" target="_blank" rel="noopener noreferrer"><code>7cd5ccd2f75b</code></a>（<a href="https://github.com/sgl-project/sglang/pull/56176" target="_blank" rel="noopener noreferrer">#56176</a>）
+</li>
+</ul>
+<h3 id="sglang-omni-sgl-project-sglang-omni-main-精选-4-项-共-24-条">SGLang-Omni（<code>sgl-project/sglang-omni@main</code>，精选 4 项 / 共 24 条）</h3>
+<ul>
+<li><strong>[ASR / Beam Search] 跨注意力 K/V 组内共享读取</strong>。<code>--asr.factory.enable_shared_beam_cross_attention true</code> 让分组 Triton 解码核跨活跃 beam 一次读取编码器 K/V，复用解码 CUDA 图并跳过 FlashInfer 每步规划及两次 <code>encoder_lens</code> host 同步。<strong>1× RTX PRO 5000（72 GB，SM120）</strong> 英文语音 beam=5 吞吐 +6.4%–10.6%，24–27 s 音频 c1/c12 吞吐 +14.0%/+13.4%、中位延迟 -13.2%/-11.6%，WER 与主干一致（0.0091–0.0137）；RTX PRO 6000 可同条件复测。<a href="https://github.com/sgl-project/sglang-omni/commit/b72a4597aa16" target="_blank" rel="noopener noreferrer"><code>b72a4597aa16</code></a>（<a href="https://github.com/sgl-project/sglang-omni/pull/5399" target="_blank" rel="noopener noreferrer">#5399</a>）
+</li>
+</ul>
+<ul>
+<li><strong>[CUDA Graph / 音频] 统一批量捕获抽象</strong>。<code>DeviceGraphBatchCapture</code> 共享一次 <code>freeze_gc</code>、预清空分配器、热身 3→1 次，并修复 GC 生命周期与 CPU 张量 IPC 序列化冲突，首批迁移 366 张 <code>token2wav</code> 图和 132 张声码器图。<strong>1× H20</strong> 捕获 29.42 → 16.25 s（-44.8%）、峰值预留 -32 MiB；<strong>1× H100</strong> 冷/热启动提前 16.57/8.41 s 就绪，两者 <code>max_abs_diff=0.0</code>，本地单卡可测启动与图池峰值。<a href="https://github.com/sgl-project/sglang-omni/commit/1e1452842ba6" target="_blank" rel="noopener noreferrer"><code>1e1452842ba6</code></a>（<a href="https://github.com/sgl-project/sglang-omni/pull/5360" target="_blank" rel="noopener noreferrer">#5360</a>）、<a href="https://github.com/sgl-project/sglang-omni/commit/a6039d99968d" target="_blank" rel="noopener noreferrer"><code>a6039d99968d</code></a>（<a href="https://github.com/sgl-project/sglang-omni/pull/5310" target="_blank" rel="noopener noreferrer">#5310</a>）、<a href="https://github.com/sgl-project/sglang-omni/commit/fa5ad40e7925" target="_blank" rel="noopener noreferrer"><code>fa5ad40e7925</code></a>（<a href="https://github.com/sgl-project/sglang-omni/pull/5429" target="_blank" rel="noopener noreferrer">#5429</a>）
+</li>
+</ul>
+<ul>
+<li><strong>[TTS / CUDA] 全管线异步交叠与波形批处理图</strong>。复用 CUDA 事件环替代逐请求同步，新增 6 行成组补位、说话人与多句波形图（1–8 句），PCM16 转换合并单次异步锁页拷贝。<strong>1× H200 / 1× B200</strong> 在 C128 的 WAV 吞吐分别 +62.8%（509.9 → 830.4×）与 +64.8%（P95 1400 → 865 ms），另一配置 +24.2%–25.2%；L4/A100/RTX PRO 6000 可测并发调度和 host 空等时间。<a href="https://github.com/sgl-project/sglang-omni/commit/1d1620d36593" target="_blank" rel="noopener noreferrer"><code>1d1620d36593</code></a>（<a href="https://github.com/sgl-project/sglang-omni/pull/5409" target="_blank" rel="noopener noreferrer">#5409</a>）
+</li>
+</ul>
+<ul>
+<li><strong>[Apple Silicon / MLX] 原生 C++ 语音合成与 DSpark 投机解码</strong>。单 C++ 进程承载多版本语音合成（默认 6-bit），另一 0.5B 语音合成路径加入 GPU 无损验证的 3 层 DSpark（<code>--draft-bits</code> 支持 4/6/8）。<strong>Apple M4 Air（32 GB）</strong> 两种配置达 29×/20× 实时率、峰值 2.0/2.3 GiB，6-bit 每步 1.79 ms、较 Python MLX FP16 快 2.7×；<strong>Apple M4（16 GB）</strong> 4-bit 草稿解码 258.2 → 428.4 tok/s（1.66×）、RTF 0.2864 → 0.2441、峰值 2.09 GB，Mac mini M6 16 GB 可据此开展部署验证。<a href="https://github.com/sgl-project/sglang-omni/commit/f1c8a233572a" target="_blank" rel="noopener noreferrer"><code>f1c8a233572a</code></a>（<a href="https://github.com/sgl-project/sglang-omni/pull/5343" target="_blank" rel="noopener noreferrer">#5343</a>）、<a href="https://github.com/sgl-project/sglang-omni/commit/7a23c15c6ae8" target="_blank" rel="noopener noreferrer"><code>7a23c15c6ae8</code></a>（<a href="https://github.com/sgl-project/sglang-omni/pull/5243" target="_blank" rel="noopener noreferrer">#5243</a>）
+</li>
+</ul>
+<h2 id="三-单卡可接手参与机会筛查">三、单卡可接手参与机会筛查</h2>
+<h3 id="新增官方明确待办-3">新增官方明确待办（3）</h3>
+<ol>
+<li><strong><a href="https://github.com/sgl-project/sglang/issues/59548" target="_blank" rel="noopener noreferrer">sgl-project/sglang#59548</a>：空批次 GPU 核早退守卫</strong>。延续 #56568，补齐 <code>sgl_kernel.fp8_scaled_mm</code>、<code>int8_scaled_mm</code>、<code>moe_sum_reduce</code>、<code>fused_qk_norm_rope</code> 的 <code>M == 0</code> 守卫（0 评、无认领/PR）；L4/A100/RTX PRO 6000 可复现并补核单测。
+</li>
+</ol>
+<ol start="2">
+<li><strong><a href="https://github.com/sgl-project/sglang/issues/59631" target="_blank" rel="noopener noreferrer">sgl-project/sglang#59631</a>：树形投机采样自适应草稿长度</strong>。<code>NgramVerifyInput</code> / <code>CustomSpecAlgo</code> 按批次调整 <code>draft_token_num</code>，原 1× RTX 4090 实测 c1–c8 存在吞吐拐点（0 评、无认领/PR）；L4 24 GB/A100 40 GB/RTX PRO 6000 96 GB 可复现并提交自适应调度 PR。
+</li>
+</ol>
+<ol start="3">
+<li><strong><a href="https://github.com/sgl-project/sglang-omni/issues/5403" target="_blank" rel="noopener noreferrer">sgl-project/sglang-omni#5403</a>：全双工运行时编码排队与 LM scheduler 等待优化</strong>。4 并发 p99 超过 80 ms 预算，LM 每步平均仅批入 1.32 新序列（0 评、无认领/PR）；可配合 <a href="https://github.com/sgl-project/sglang-omni/issues/3083" target="_blank" rel="noopener noreferrer">#3083</a> 单卡 profiling 后改进批处理。
+</li>
+</ol>
+<h3 id="昨日候选保留-2">昨日候选保留（2）</h3>
+<div class="table-wrap"><table class="daily-table"><thead><tr><th scope="col">仓库 / Issue</th><th scope="col">标题</th><th scope="col">目标单卡硬件</th><th scope="col">当前评估</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/sgl-project/sglang/issues/59235" target="_blank" rel="noopener noreferrer">sgl-project/sglang#59235</a></td><td>受限 UMA 配额探测与权重感知 KV 预算</td><td>Mac mini M6 16 GB</td><td>仍 OPEN、0 评、无认领/PR。</td></tr>
+<tr><td><a href="https://github.com/sgl-project/sglang/issues/58999" target="_blank" rel="noopener noreferrer">sgl-project/sglang#58999</a></td><td>跨图复用文本前缀</td><td>RTX PRO 6000 96 GB</td><td>仍 OPEN、无认领/PR，待 TP1 单卡验证。</td></tr>
+</tbody></table></div>
+<h3 id="昨日候选移出-1">昨日候选移出（1）</h3>
+<div class="table-wrap"><table class="daily-table"><thead><tr><th scope="col">仓库 / Issue</th><th scope="col">标题</th><th scope="col">最新状态 / 移出原因</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/sgl-project/sglang-omni/issues/5288" target="_blank" rel="noopener noreferrer">sgl-project/sglang-omni#5288</a></td><td>降低语音采样历史重建与同步开销</td><td>移出：SandishKumarHN 于 2026-12-18T22:36:11Z 评论明确认领推进。</td></tr>
+</tbody></table></div>
+<h2 id="四-核心路线图与重点在途-pr-跟踪">四、核心路线图与重点在途 PR 跟踪</h2>
+<h3 id="核心路线图">核心路线图</h3>
+<div class="table-wrap"><table class="daily-table"><thead><tr><th scope="col">仓库 / Issue</th><th scope="col">状态</th><th scope="col">标题</th><th scope="col">最新动态</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/sgl-project/sglang/issues/43313" target="_blank" rel="noopener noreferrer">sgl-project/sglang#43313</a></td><td>OPEN</td><td>SGLang-Diffusion Roadmap (2026 Q4)</td><td>本窗无新活动（9 评）</td></tr>
+<tr><td><a href="https://github.com/sgl-project/sglang/issues/43314" target="_blank" rel="noopener noreferrer">sgl-project/sglang#43314</a></td><td>OPEN</td><td>MLLM Roadmap (2026 q4)</td><td>本窗无新活动（8 评）</td></tr>
+<tr><td><a href="https://github.com/sgl-project/sglang/issues/50700" target="_blank" rel="noopener noreferrer">sgl-project/sglang#50700</a></td><td>OPEN</td><td>FlashStates Hybrid State Cache Roadmap</td><td>本窗无新活动（3 评）</td></tr>
+<tr><td><a href="https://github.com/sgl-project/sglang/issues/53203" target="_blank" rel="noopener noreferrer">sgl-project/sglang#53203</a></td><td>OPEN</td><td>Physical AI and Robotics Roadmap</td><td>本窗无新活动（33 评，机器人集成 <a href="https://github.com/sgl-project/sglang/pull/55708" target="_blank" rel="noopener noreferrer">#55708</a> 待审）</td></tr>
+</tbody></table></div>
+<h3 id="重点在途-open-pr-与退出情况">重点在途 OPEN PR 与退出情况</h3>
+<ul>
+<li><strong>SGLang</strong>：FlashInfer FA2/FA3 跳过冗余 <code>q.contiguous()</code>（<a href="https://github.com/sgl-project/sglang/pull/59643" target="_blank" rel="noopener noreferrer">#59643</a>，A100 实测该操作占 GPU 总时间 3.41%）、Blackwell/SM12x CuTe-DSL MXFP4 MoE 与 MXFP8 线性核（<a href="https://github.com/sgl-project/sglang/pull/59476" target="_blank" rel="noopener noreferrer">#59476</a>）、Diffusion 驻留切换 <code>apply/commit/rollback</code> 执行器（<a href="https://github.com/sgl-project/sglang/pull/58534" target="_blank" rel="noopener noreferrer">#58534</a>）、SM86/SM89（含 L4）QSA 路由 Triton packed decode（<a href="https://github.com/sgl-project/sglang/pull/54686" target="_blank" rel="noopener noreferrer">#54686</a>）、GDN Prefill 图融合 QKV split 与 Conv1D（<a href="https://github.com/sgl-project/sglang/pull/59377" target="_blank" rel="noopener noreferrer">#59377</a>）。
+</li>
+<li><strong>SGLang-Omni</strong>：离线音频编码器可选 CUDA 图（<a href="https://github.com/sgl-project/sglang-omni/pull/5380" target="_blank" rel="noopener noreferrer">#5380</a>，H100 c16 135 → 14 ms）、host encoder lengths 驱动 FlashInfer 解码图（<a href="https://github.com/sgl-project/sglang-omni/pull/5337" target="_blank" rel="noopener noreferrer">#5337</a>）、声码器按 1500 token 上限标定启动显存（<a href="https://github.com/sgl-project/sglang-omni/pull/5428" target="_blank" rel="noopener noreferrer">#5428</a>，标定耗时降约 90 s）。
+</li>
+<li>昨日重点追踪的 SGLang <a href="https://github.com/sgl-project/sglang/pull/59178" target="_blank" rel="noopener noreferrer">#59178</a> 与 SGLang-Omni <a href="https://github.com/sgl-project/sglang-omni/pull/5399" target="_blank" rel="noopener noreferrer">#5399</a>、<a href="https://github.com/sgl-project/sglang-omni/pull/5310" target="_blank" rel="noopener noreferrer">#5310</a>、<a href="https://github.com/sgl-project/sglang-omni/pull/5243" target="_blank" rel="noopener noreferrer">#5243</a> 已合入，移出在途清单。
+</li>
+</ul>
+<p>两仓昨日重点 PR 本窗共退出 151 项（94 MERGED / 57 CLOSED）。</p></div>
+</article>
+<nav class="daily-pagination" aria-label="往期导航"><a href="../2026-12-18/">上一期 · 2026-12-18</a></nav>
+<div class="share" data-share>
+  <button class="btn-sm" type="button" data-share-copy>复制链接</button>
+  <button class="btn-sm" type="button" data-share-native hidden>分享…</button>
+</div>
+<!-- build:comments -->
+
+    <!-- /build:comments -->
+  </main>
+  <footer class="site-footer"><div class="wrap"><span>© 2026 <!-- build:site-name -->
+Anaxagore
+    <!-- /build:site-name --></span><a href="../../about/">关于</a></div></footer>
+  <script src="../../site.js" defer></script>
+  <!-- build:analytics -->
+    <script data-goatcounter="https://anaxagore.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+    <script>(function(){
+  function gc(){return window.goatcounter&&window.goatcounter.count?window.goatcounter:null}
+  function send(path,title){var g=gc();if(g)g.count({path:path,title:title||path,event:true})}
+  document.addEventListener("click",function(e){
+    var ad=e.target.closest&&e.target.closest("[data-ad],.adsbygoogle");
+    if(ad){send("ad/"+(ad.getAttribute("data-ad")||"adsense"),"广告位 @ "+location.pathname);return}
+    var a=e.target.closest&&e.target.closest("a");
+    if(!a)return;
+    var offer=a.closest(".offer");
+    if(a.hasAttribute("data-aff-link")||a.hasAttribute("data-aff")||(a.rel||"").indexOf("sponsored")>-1){
+      var key=(offer&&offer.getAttribute("data-aff"))||a.getAttribute("data-aff")||"link";
+      send("aff/"+key,"推荐位："+key+" @ "+location.pathname);return}
+    if(a.host&&a.host!==location.host){send("out/"+a.host,"外链："+a.host+" @ "+location.pathname)}
+  });
+  document.addEventListener("click",function(e){
+    var b=e.target.closest&&e.target.closest("[data-share-copy],[data-share-native]");
+    if(b)send("share/"+(b.hasAttribute("data-share-copy")?"copy":"native"),"分享 @ "+location.pathname)
+  });
+})();</script>
+    <!-- /build:analytics -->
+</body>
+</html>
